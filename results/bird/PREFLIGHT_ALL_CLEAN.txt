@@ -1,0 +1,17 @@
+PREFLIGHT ALL CLEAN - eval-v3.2+bird-v1
+written 2026-08-05T23:34:07.742573+00:00
+items 500 | databases 11 | excluded_gold_error 0
+context bump MAX_SEQ_LENGTH=8192 | MAX_NEW_TOKENS=256
+
+bundle: 500 items, 11 databases local, DDL renders for all, difficulty labels all in ('simple', 'moderate', 'challenging')
+gold self-check: 500/500 executed clean and self-scored 1.0000; 0 item(s) will be excluded_gold_error
+prompt audit ministral3_8b: max 3013 + 256 <= MAX_SEQ_LENGTH=8192
+prompt audit qwen35_9b: max 2570 + 256 <= MAX_SEQ_LENGTH=8192
+context bump stamped: MAX_SEQ_LENGTH=8192 (eval-only; nothing trains here)
+adapter verified: Ministral-3-8B-Instruct-2512_english_full_lf (base matches unsloth/Ministral-3-8B-Instruct-2512)
+adapter verified: Ministral-3-8B-Instruct-2512_welsh_full_lf (base matches unsloth/Ministral-3-8B-Instruct-2512)
+base repo on record: unsloth/Ministral-3-8B-Instruct-2512
+adapter verified: Qwen3.5-9B_english_full_lf (base matches unsloth/Qwen3.5-9B)
+adapter verified: Qwen3.5-9B_welsh_full_lf (base matches unsloth/Qwen3.5-9B)
+base repo on record: unsloth/Qwen3.5-9B
+smoke: min8b loaded via unsloth, 3/3 generations produced SQL; loaded-tokenizer max prompt 3013 fits

@@ -1,0 +1,9020 @@
+[
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "product name"
+      ],
+      [
+        0,
+        "weight"
+      ],
+      [
+        0,
+        "price"
+      ],
+      [
+        0,
+        "material"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "heat"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "nation"
+      ],
+      [
+        1,
+        "result"
+      ],
+      [
+        2,
+        "cyclist id"
+      ],
+      [
+        2,
+        "bike id"
+      ],
+      [
+        2,
+        "purchase year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "product_name"
+      ],
+      [
+        0,
+        "weight"
+      ],
+      [
+        0,
+        "price"
+      ],
+      [
+        0,
+        "material"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "heat"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "nation"
+      ],
+      [
+        1,
+        "result"
+      ],
+      [
+        2,
+        "cyclist_id"
+      ],
+      [
+        2,
+        "bike_id"
+      ],
+      [
+        2,
+        "purchase_year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "bike_racing",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      11
+    ],
+    "table_names": [
+      "bike",
+      "cyclist",
+      "cyclists own bikes"
+    ],
+    "table_names_original": [
+      "bike",
+      "cyclist",
+      "cyclists_own_bikes"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "customer id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "nationality"
+      ],
+      [
+        0,
+        "card credit"
+      ],
+      [
+        0,
+        "level of membership"
+      ],
+      [
+        1,
+        "branch id"
+      ],
+      [
+        1,
+        "manager"
+      ],
+      [
+        1,
+        "years opened"
+      ],
+      [
+        1,
+        "location of office"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "branch id"
+      ],
+      [
+        2,
+        "dish name"
+      ],
+      [
+        2,
+        "quantity"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Customer_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Nationality"
+      ],
+      [
+        0,
+        "Card_Credit"
+      ],
+      [
+        0,
+        "Level_of_Membership"
+      ],
+      [
+        1,
+        "Branch_ID"
+      ],
+      [
+        1,
+        "Manager"
+      ],
+      [
+        1,
+        "Years_opened"
+      ],
+      [
+        1,
+        "Location_of_office"
+      ],
+      [
+        2,
+        "Customer_ID"
+      ],
+      [
+        2,
+        "Branch_ID"
+      ],
+      [
+        2,
+        "Dish_Name"
+      ],
+      [
+        2,
+        "Quantity"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "restaurant_bills",
+    "foreign_keys": [
+      [
+        11,
+        6
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      10
+    ],
+    "table_names": [
+      "customer",
+      "branch",
+      "customer order"
+    ],
+    "table_names_original": [
+      "customer",
+      "branch",
+      "customer_order"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "age category code"
+      ],
+      [
+        0,
+        "age category description"
+      ],
+      [
+        1,
+        "property type code"
+      ],
+      [
+        1,
+        "property type description"
+      ],
+      [
+        2,
+        "room type code"
+      ],
+      [
+        2,
+        "room type description"
+      ],
+      [
+        3,
+        "user category code"
+      ],
+      [
+        3,
+        "user category description"
+      ],
+      [
+        4,
+        "address id"
+      ],
+      [
+        4,
+        "line 1 number building"
+      ],
+      [
+        4,
+        "line 2 number street"
+      ],
+      [
+        4,
+        "line 3 area locality"
+      ],
+      [
+        4,
+        "town city"
+      ],
+      [
+        4,
+        "zip postcode"
+      ],
+      [
+        4,
+        "county state province"
+      ],
+      [
+        4,
+        "country"
+      ],
+      [
+        4,
+        "other address details"
+      ],
+      [
+        5,
+        "feature id"
+      ],
+      [
+        5,
+        "feature name"
+      ],
+      [
+        5,
+        "feature description"
+      ],
+      [
+        6,
+        "user id"
+      ],
+      [
+        6,
+        "age category code"
+      ],
+      [
+        6,
+        "user category code"
+      ],
+      [
+        6,
+        "user address id"
+      ],
+      [
+        6,
+        "is buyer"
+      ],
+      [
+        6,
+        "is seller"
+      ],
+      [
+        6,
+        "login name"
+      ],
+      [
+        6,
+        "password"
+      ],
+      [
+        6,
+        "date registered"
+      ],
+      [
+        6,
+        "first name"
+      ],
+      [
+        6,
+        "middle name"
+      ],
+      [
+        6,
+        "last name"
+      ],
+      [
+        6,
+        "other user details"
+      ],
+      [
+        7,
+        "property id"
+      ],
+      [
+        7,
+        "property address id"
+      ],
+      [
+        7,
+        "owner user id"
+      ],
+      [
+        7,
+        "property type code"
+      ],
+      [
+        7,
+        "date on market"
+      ],
+      [
+        7,
+        "date off market"
+      ],
+      [
+        7,
+        "property name"
+      ],
+      [
+        7,
+        "property description"
+      ],
+      [
+        7,
+        "garage yn"
+      ],
+      [
+        7,
+        "parking lots"
+      ],
+      [
+        7,
+        "room count"
+      ],
+      [
+        7,
+        "vendor requested price"
+      ],
+      [
+        7,
+        "price min"
+      ],
+      [
+        7,
+        "price max"
+      ],
+      [
+        7,
+        "other property details"
+      ],
+      [
+        8,
+        "property id"
+      ],
+      [
+        8,
+        "feature id"
+      ],
+      [
+        8,
+        "feature value"
+      ],
+      [
+        8,
+        "property feature description"
+      ],
+      [
+        9,
+        "property id"
+      ],
+      [
+        9,
+        "photo seq"
+      ],
+      [
+        9,
+        "photo title"
+      ],
+      [
+        9,
+        "photo description"
+      ],
+      [
+        9,
+        "photo filename"
+      ],
+      [
+        10,
+        "property id"
+      ],
+      [
+        10,
+        "room number"
+      ],
+      [
+        10,
+        "room type code"
+      ],
+      [
+        10,
+        "room size"
+      ],
+      [
+        10,
+        "other room details"
+      ],
+      [
+        11,
+        "user id"
+      ],
+      [
+        11,
+        "property id"
+      ],
+      [
+        11,
+        "datestamp"
+      ],
+      [
+        12,
+        "user id"
+      ],
+      [
+        12,
+        "search seq"
+      ],
+      [
+        12,
+        "search datetime"
+      ],
+      [
+        12,
+        "search string"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "age_category_code"
+      ],
+      [
+        0,
+        "age_category_description"
+      ],
+      [
+        1,
+        "property_type_code"
+      ],
+      [
+        1,
+        "property_type_description"
+      ],
+      [
+        2,
+        "room_type_code"
+      ],
+      [
+        2,
+        "room_type_description"
+      ],
+      [
+        3,
+        "user_category_code"
+      ],
+      [
+        3,
+        "user_category_description"
+      ],
+      [
+        4,
+        "address_id"
+      ],
+      [
+        4,
+        "line_1_number_building"
+      ],
+      [
+        4,
+        "line_2_number_street"
+      ],
+      [
+        4,
+        "line_3_area_locality"
+      ],
+      [
+        4,
+        "town_city"
+      ],
+      [
+        4,
+        "zip_postcode"
+      ],
+      [
+        4,
+        "county_state_province"
+      ],
+      [
+        4,
+        "country"
+      ],
+      [
+        4,
+        "other_address_details"
+      ],
+      [
+        5,
+        "feature_id"
+      ],
+      [
+        5,
+        "feature_name"
+      ],
+      [
+        5,
+        "feature_description"
+      ],
+      [
+        6,
+        "user_id"
+      ],
+      [
+        6,
+        "age_category_code"
+      ],
+      [
+        6,
+        "user_category_code"
+      ],
+      [
+        6,
+        "user_address_id"
+      ],
+      [
+        6,
+        "is_buyer"
+      ],
+      [
+        6,
+        "is_seller"
+      ],
+      [
+        6,
+        "login_name"
+      ],
+      [
+        6,
+        "password"
+      ],
+      [
+        6,
+        "date_registered"
+      ],
+      [
+        6,
+        "first_name"
+      ],
+      [
+        6,
+        "middle_name"
+      ],
+      [
+        6,
+        "last_name"
+      ],
+      [
+        6,
+        "other_user_details"
+      ],
+      [
+        7,
+        "property_id"
+      ],
+      [
+        7,
+        "property_address_id"
+      ],
+      [
+        7,
+        "owner_user_id"
+      ],
+      [
+        7,
+        "property_type_code"
+      ],
+      [
+        7,
+        "date_on_market"
+      ],
+      [
+        7,
+        "date_off_market"
+      ],
+      [
+        7,
+        "property_name"
+      ],
+      [
+        7,
+        "property_description"
+      ],
+      [
+        7,
+        "garage_yn"
+      ],
+      [
+        7,
+        "parking_lots"
+      ],
+      [
+        7,
+        "room_count"
+      ],
+      [
+        7,
+        "vendor_requested_price"
+      ],
+      [
+        7,
+        "price_min"
+      ],
+      [
+        7,
+        "price_max"
+      ],
+      [
+        7,
+        "other_property_details"
+      ],
+      [
+        8,
+        "property_id"
+      ],
+      [
+        8,
+        "feature_id"
+      ],
+      [
+        8,
+        "feature_value"
+      ],
+      [
+        8,
+        "property_feature_description"
+      ],
+      [
+        9,
+        "property_id"
+      ],
+      [
+        9,
+        "photo_seq"
+      ],
+      [
+        9,
+        "photo_title"
+      ],
+      [
+        9,
+        "photo_description"
+      ],
+      [
+        9,
+        "photo_filename"
+      ],
+      [
+        10,
+        "property_id"
+      ],
+      [
+        10,
+        "room_number"
+      ],
+      [
+        10,
+        "room_type_code"
+      ],
+      [
+        10,
+        "room_size"
+      ],
+      [
+        10,
+        "other_room_details"
+      ],
+      [
+        11,
+        "user_id"
+      ],
+      [
+        11,
+        "property_id"
+      ],
+      [
+        11,
+        "datestamp"
+      ],
+      [
+        12,
+        "user_id"
+      ],
+      [
+        12,
+        "search_seq"
+      ],
+      [
+        12,
+        "search_datetime"
+      ],
+      [
+        12,
+        "search_string"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "time",
+      "text"
+    ],
+    "db_id": "real_estate_rentals",
+    "foreign_keys": [
+      [
+        37,
+        3
+      ],
+      [
+        35,
+        9
+      ],
+      [
+        36,
+        21
+      ],
+      [
+        49,
+        34
+      ],
+      [
+        50,
+        18
+      ],
+      [
+        53,
+        34
+      ],
+      [
+        60,
+        5
+      ],
+      [
+        58,
+        34
+      ],
+      [
+        64,
+        34
+      ],
+      [
+        63,
+        21
+      ],
+      [
+        66,
+        21
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      18,
+      21,
+      34
+    ],
+    "table_names": [
+      "ref age categories",
+      "ref property types",
+      "ref room types",
+      "ref user categories",
+      "addresses",
+      "features",
+      "users",
+      "properties",
+      "property features",
+      "property photos",
+      "rooms",
+      "user property history",
+      "user searches"
+    ],
+    "table_names_original": [
+      "Ref_Age_Categories",
+      "Ref_Property_Types",
+      "Ref_Room_Types",
+      "Ref_User_Categories",
+      "Addresses",
+      "Features",
+      "Users",
+      "Properties",
+      "Property_Features",
+      "Property_Photos",
+      "Rooms",
+      "User_Property_History",
+      "User_Searches"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "conference id"
+      ],
+      [
+        0,
+        "conference name"
+      ],
+      [
+        0,
+        "year"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        1,
+        "institution id"
+      ],
+      [
+        1,
+        "institution name"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "founded"
+      ],
+      [
+        2,
+        "staff id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "age"
+      ],
+      [
+        2,
+        "nationality"
+      ],
+      [
+        2,
+        "institution id"
+      ],
+      [
+        3,
+        "conference id"
+      ],
+      [
+        3,
+        "staff id"
+      ],
+      [
+        3,
+        "role"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Conference_ID"
+      ],
+      [
+        0,
+        "Conference_Name"
+      ],
+      [
+        0,
+        "Year"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        1,
+        "Institution_ID"
+      ],
+      [
+        1,
+        "Institution_Name"
+      ],
+      [
+        1,
+        "Location"
+      ],
+      [
+        1,
+        "Founded"
+      ],
+      [
+        2,
+        "staff_ID"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "Age"
+      ],
+      [
+        2,
+        "Nationality"
+      ],
+      [
+        2,
+        "Institution_ID"
+      ],
+      [
+        3,
+        "Conference_ID"
+      ],
+      [
+        3,
+        "staff_ID"
+      ],
+      [
+        3,
+        "role"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "conference",
+    "foreign_keys": [
+      [
+        13,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9,
+      15
+    ],
+    "table_names": [
+      "conference",
+      "institution",
+      "staff",
+      "conference participation"
+    ],
+    "table_names_original": [
+      "conference",
+      "institution",
+      "staff",
+      "conference_participation"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "institution id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "team"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "province"
+      ],
+      [
+        0,
+        "founded"
+      ],
+      [
+        0,
+        "affiliation"
+      ],
+      [
+        0,
+        "enrollment"
+      ],
+      [
+        0,
+        "endowment"
+      ],
+      [
+        0,
+        "stadium"
+      ],
+      [
+        0,
+        "capacity"
+      ],
+      [
+        1,
+        "institution id"
+      ],
+      [
+        1,
+        "nickname"
+      ],
+      [
+        1,
+        "joined"
+      ],
+      [
+        1,
+        "number of championships"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Institution_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Team"
+      ],
+      [
+        0,
+        "City"
+      ],
+      [
+        0,
+        "Province"
+      ],
+      [
+        0,
+        "Founded"
+      ],
+      [
+        0,
+        "Affiliation"
+      ],
+      [
+        0,
+        "Enrollment"
+      ],
+      [
+        0,
+        "Endowment"
+      ],
+      [
+        0,
+        "Stadium"
+      ],
+      [
+        0,
+        "Capacity"
+      ],
+      [
+        1,
+        "Institution_ID"
+      ],
+      [
+        1,
+        "Nickname"
+      ],
+      [
+        1,
+        "Joined"
+      ],
+      [
+        1,
+        "Number_of_Championships"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "institution_sports",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      12
+    ],
+    "table_names": [
+      "institution",
+      "championship"
+    ],
+    "table_names_original": [
+      "institution",
+      "Championship"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "overall score"
+      ],
+      [
+        1,
+        "justice score"
+      ],
+      [
+        1,
+        "health score"
+      ],
+      [
+        1,
+        "education score"
+      ],
+      [
+        1,
+        "economics score"
+      ],
+      [
+        1,
+        "politics score"
+      ],
+      [
+        2,
+        "language id"
+      ],
+      [
+        2,
+        "country id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "overall_score"
+      ],
+      [
+        1,
+        "justice_score"
+      ],
+      [
+        1,
+        "health_score"
+      ],
+      [
+        1,
+        "education_score"
+      ],
+      [
+        1,
+        "economics_score"
+      ],
+      [
+        1,
+        "politics_score"
+      ],
+      [
+        2,
+        "language_id"
+      ],
+      [
+        2,
+        "country_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "country_language",
+    "foreign_keys": [
+      [
+        12,
+        3
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      11
+    ],
+    "table_names": [
+      "languages",
+      "countries",
+      "official languages"
+    ],
+    "table_names_original": [
+      "languages",
+      "countries",
+      "official_languages"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "code"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "rating"
+      ],
+      [
+        1,
+        "code"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "movie"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Code"
+      ],
+      [
+        0,
+        "Title"
+      ],
+      [
+        0,
+        "Rating"
+      ],
+      [
+        1,
+        "Code"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Movie"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "movie_2",
+    "foreign_keys": [
+      [
+        6,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "movies",
+      "movie theaters"
+    ],
+    "table_names_original": [
+      "Movies",
+      "MovieTheaters"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product id"
+      ],
+      [
+        0,
+        "product type code"
+      ],
+      [
+        0,
+        "product name"
+      ],
+      [
+        0,
+        "product price"
+      ],
+      [
+        1,
+        "address id"
+      ],
+      [
+        1,
+        "address details"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "address id"
+      ],
+      [
+        2,
+        "payment method code"
+      ],
+      [
+        2,
+        "customer number"
+      ],
+      [
+        2,
+        "customer name"
+      ],
+      [
+        2,
+        "customer address"
+      ],
+      [
+        2,
+        "customer phone"
+      ],
+      [
+        2,
+        "customer email"
+      ],
+      [
+        3,
+        "order id"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "order date"
+      ],
+      [
+        3,
+        "order status code"
+      ],
+      [
+        4,
+        "order item id"
+      ],
+      [
+        4,
+        "order id"
+      ],
+      [
+        4,
+        "product id"
+      ],
+      [
+        4,
+        "order quantity"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product_id"
+      ],
+      [
+        0,
+        "product_type_code"
+      ],
+      [
+        0,
+        "product_name"
+      ],
+      [
+        0,
+        "product_price"
+      ],
+      [
+        1,
+        "address_id"
+      ],
+      [
+        1,
+        "address_details"
+      ],
+      [
+        2,
+        "customer_id"
+      ],
+      [
+        2,
+        "address_id"
+      ],
+      [
+        2,
+        "payment_method_code"
+      ],
+      [
+        2,
+        "customer_number"
+      ],
+      [
+        2,
+        "customer_name"
+      ],
+      [
+        2,
+        "customer_address"
+      ],
+      [
+        2,
+        "customer_phone"
+      ],
+      [
+        2,
+        "customer_email"
+      ],
+      [
+        3,
+        "order_id"
+      ],
+      [
+        3,
+        "customer_id"
+      ],
+      [
+        3,
+        "order_date"
+      ],
+      [
+        3,
+        "order_status_code"
+      ],
+      [
+        4,
+        "order_item_id"
+      ],
+      [
+        4,
+        "order_id"
+      ],
+      [
+        4,
+        "product_id"
+      ],
+      [
+        4,
+        "order_quantity"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "customers_and_orders",
+    "foreign_keys": [
+      [
+        16,
+        7
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        20,
+        15
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      7,
+      15
+    ],
+    "table_names": [
+      "products",
+      "addresses",
+      "customers",
+      "customer orders",
+      "order items"
+    ],
+    "table_names_original": [
+      "Products",
+      "Addresses",
+      "Customers",
+      "Customer_Orders",
+      "Order_Items"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product id"
+      ],
+      [
+        0,
+        "parent product id"
+      ],
+      [
+        0,
+        "product name"
+      ],
+      [
+        0,
+        "product price"
+      ],
+      [
+        0,
+        "product color"
+      ],
+      [
+        0,
+        "product size"
+      ],
+      [
+        0,
+        "product description"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "gender code"
+      ],
+      [
+        1,
+        "customer first name"
+      ],
+      [
+        1,
+        "customer middle initial"
+      ],
+      [
+        1,
+        "customer last name"
+      ],
+      [
+        1,
+        "email address"
+      ],
+      [
+        1,
+        "login name"
+      ],
+      [
+        1,
+        "login password"
+      ],
+      [
+        1,
+        "phone number"
+      ],
+      [
+        1,
+        "address line 1"
+      ],
+      [
+        1,
+        "town city"
+      ],
+      [
+        1,
+        "county"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        2,
+        "customer id"
+      ],
+      [
+        2,
+        "payment method code"
+      ],
+      [
+        3,
+        "invoice number"
+      ],
+      [
+        3,
+        "invoice status code"
+      ],
+      [
+        3,
+        "invoice date"
+      ],
+      [
+        4,
+        "order id"
+      ],
+      [
+        4,
+        "customer id"
+      ],
+      [
+        4,
+        "order status code"
+      ],
+      [
+        4,
+        "date order placed"
+      ],
+      [
+        5,
+        "order item id"
+      ],
+      [
+        5,
+        "product id"
+      ],
+      [
+        5,
+        "order id"
+      ],
+      [
+        5,
+        "order item status code"
+      ],
+      [
+        6,
+        "shipment id"
+      ],
+      [
+        6,
+        "order id"
+      ],
+      [
+        6,
+        "invoice number"
+      ],
+      [
+        6,
+        "shipment tracking number"
+      ],
+      [
+        6,
+        "shipment date"
+      ],
+      [
+        7,
+        "shipment id"
+      ],
+      [
+        7,
+        "order item id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "product_id"
+      ],
+      [
+        0,
+        "parent_product_id"
+      ],
+      [
+        0,
+        "product_name"
+      ],
+      [
+        0,
+        "product_price"
+      ],
+      [
+        0,
+        "product_color"
+      ],
+      [
+        0,
+        "product_size"
+      ],
+      [
+        0,
+        "product_description"
+      ],
+      [
+        1,
+        "customer_id"
+      ],
+      [
+        1,
+        "gender_code"
+      ],
+      [
+        1,
+        "customer_first_name"
+      ],
+      [
+        1,
+        "customer_middle_initial"
+      ],
+      [
+        1,
+        "customer_last_name"
+      ],
+      [
+        1,
+        "email_address"
+      ],
+      [
+        1,
+        "login_name"
+      ],
+      [
+        1,
+        "login_password"
+      ],
+      [
+        1,
+        "phone_number"
+      ],
+      [
+        1,
+        "address_line_1"
+      ],
+      [
+        1,
+        "town_city"
+      ],
+      [
+        1,
+        "county"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        2,
+        "customer_id"
+      ],
+      [
+        2,
+        "payment_method_code"
+      ],
+      [
+        3,
+        "invoice_number"
+      ],
+      [
+        3,
+        "invoice_status_code"
+      ],
+      [
+        3,
+        "invoice_date"
+      ],
+      [
+        4,
+        "order_id"
+      ],
+      [
+        4,
+        "customer_id"
+      ],
+      [
+        4,
+        "order_status_code"
+      ],
+      [
+        4,
+        "date_order_placed"
+      ],
+      [
+        5,
+        "order_item_id"
+      ],
+      [
+        5,
+        "product_id"
+      ],
+      [
+        5,
+        "order_id"
+      ],
+      [
+        5,
+        "order_item_status_code"
+      ],
+      [
+        6,
+        "shipment_id"
+      ],
+      [
+        6,
+        "order_id"
+      ],
+      [
+        6,
+        "invoice_number"
+      ],
+      [
+        6,
+        "shipment_tracking_number"
+      ],
+      [
+        6,
+        "shipment_date"
+      ],
+      [
+        7,
+        "shipment_id"
+      ],
+      [
+        7,
+        "order_item_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number"
+    ],
+    "db_id": "e_commerce",
+    "foreign_keys": [
+      [
+        21,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        32,
+        26
+      ],
+      [
+        31,
+        1
+      ],
+      [
+        35,
+        26
+      ],
+      [
+        36,
+        23
+      ],
+      [
+        40,
+        30
+      ],
+      [
+        39,
+        34
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      23,
+      26,
+      30,
+      34,
+      39
+    ],
+    "table_names": [
+      "products",
+      "customers",
+      "customer payment methods",
+      "invoices",
+      "orders",
+      "order items",
+      "shipments",
+      "shipment items"
+    ],
+    "table_names_original": [
+      "Products",
+      "Customers",
+      "Customer_Payment_Methods",
+      "Invoices",
+      "Orders",
+      "Order_Items",
+      "Shipments",
+      "Shipment_Items"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "agency id"
+      ],
+      [
+        0,
+        "agency details"
+      ],
+      [
+        1,
+        "staff id"
+      ],
+      [
+        1,
+        "agency id"
+      ],
+      [
+        1,
+        "staff details"
+      ],
+      [
+        2,
+        "client id"
+      ],
+      [
+        2,
+        "agency id"
+      ],
+      [
+        2,
+        "sic code"
+      ],
+      [
+        2,
+        "client details"
+      ],
+      [
+        3,
+        "invoice id"
+      ],
+      [
+        3,
+        "client id"
+      ],
+      [
+        3,
+        "invoice status"
+      ],
+      [
+        3,
+        "invoice details"
+      ],
+      [
+        4,
+        "meeting id"
+      ],
+      [
+        4,
+        "client id"
+      ],
+      [
+        4,
+        "meeting outcome"
+      ],
+      [
+        4,
+        "meeting type"
+      ],
+      [
+        4,
+        "billable yn"
+      ],
+      [
+        4,
+        "start date time"
+      ],
+      [
+        4,
+        "end date time"
+      ],
+      [
+        4,
+        "purpose of meeting"
+      ],
+      [
+        4,
+        "other details"
+      ],
+      [
+        5,
+        "payment id"
+      ],
+      [
+        5,
+        "invoice id"
+      ],
+      [
+        5,
+        "payment details"
+      ],
+      [
+        6,
+        "meeting id"
+      ],
+      [
+        6,
+        "staff id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "agency_id"
+      ],
+      [
+        0,
+        "agency_details"
+      ],
+      [
+        1,
+        "staff_id"
+      ],
+      [
+        1,
+        "agency_id"
+      ],
+      [
+        1,
+        "staff_details"
+      ],
+      [
+        2,
+        "client_id"
+      ],
+      [
+        2,
+        "agency_id"
+      ],
+      [
+        2,
+        "sic_code"
+      ],
+      [
+        2,
+        "client_details"
+      ],
+      [
+        3,
+        "invoice_id"
+      ],
+      [
+        3,
+        "client_id"
+      ],
+      [
+        3,
+        "invoice_status"
+      ],
+      [
+        3,
+        "invoice_details"
+      ],
+      [
+        4,
+        "meeting_id"
+      ],
+      [
+        4,
+        "client_id"
+      ],
+      [
+        4,
+        "meeting_outcome"
+      ],
+      [
+        4,
+        "meeting_type"
+      ],
+      [
+        4,
+        "billable_yn"
+      ],
+      [
+        4,
+        "start_date_time"
+      ],
+      [
+        4,
+        "end_date_time"
+      ],
+      [
+        4,
+        "purpose_of_meeting"
+      ],
+      [
+        4,
+        "other_details"
+      ],
+      [
+        5,
+        "payment_id"
+      ],
+      [
+        5,
+        "invoice_id"
+      ],
+      [
+        5,
+        "payment_details"
+      ],
+      [
+        6,
+        "meeting_id"
+      ],
+      [
+        6,
+        "staff_id"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "advertising_agencies",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        24,
+        10
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        26,
+        14
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      6,
+      10,
+      14
+    ],
+    "table_names": [
+      "agencies",
+      "staff",
+      "clients",
+      "invoices",
+      "meetings",
+      "payments",
+      "staff in meetings"
+    ],
+    "table_names_original": [
+      "Agencies",
+      "Staff",
+      "Clients",
+      "Invoices",
+      "Meetings",
+      "Payments",
+      "Staff_in_Meetings"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "pilot name"
+      ],
+      [
+        0,
+        "plane name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "plane name"
+      ],
+      [
+        1,
+        "location"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "pilot_name"
+      ],
+      [
+        0,
+        "plane_name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "plane_name"
+      ],
+      [
+        1,
+        "location"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "pilot_1",
+    "foreign_keys": [
+      [
+        2,
+        4
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "pilot skills",
+      "hangar"
+    ],
+    "table_names_original": [
+      "PilotSkills",
+      "Hangar"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "popularity"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "language"
+      ],
+      [
+        1,
+        "original artist"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "english translation"
+      ],
+      [
+        2,
+        "participant id"
+      ],
+      [
+        2,
+        "songs id"
+      ],
+      [
+        2,
+        "voice sound quality"
+      ],
+      [
+        2,
+        "rhythm tempo"
+      ],
+      [
+        2,
+        "stage presence"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "popularity"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "language"
+      ],
+      [
+        1,
+        "original_artist"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "english_translation"
+      ],
+      [
+        2,
+        "participant_id"
+      ],
+      [
+        2,
+        "songs_id"
+      ],
+      [
+        2,
+        "voice_sound_quality"
+      ],
+      [
+        2,
+        "rhythm_tempo"
+      ],
+      [
+        2,
+        "stage_presence"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "sing_contest",
+    "foreign_keys": [
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      9
+    ],
+    "table_names": [
+      "participants",
+      "songs",
+      "performance score"
+    ],
+    "table_names_original": [
+      "participants",
+      "songs",
+      "performance_score"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "country id"
+      ],
+      [
+        0,
+        "country"
+      ],
+      [
+        0,
+        "capital"
+      ],
+      [
+        0,
+        "official native language"
+      ],
+      [
+        0,
+        "regoin"
+      ],
+      [
+        1,
+        "team id"
+      ],
+      [
+        1,
+        "team"
+      ],
+      [
+        1,
+        "make"
+      ],
+      [
+        1,
+        "manager"
+      ],
+      [
+        1,
+        "sponsor"
+      ],
+      [
+        1,
+        "car owner"
+      ],
+      [
+        2,
+        "driver id"
+      ],
+      [
+        2,
+        "driver"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "age"
+      ],
+      [
+        2,
+        "car #"
+      ],
+      [
+        2,
+        "make"
+      ],
+      [
+        2,
+        "points"
+      ],
+      [
+        2,
+        "laps"
+      ],
+      [
+        2,
+        "winnings"
+      ],
+      [
+        3,
+        "team id"
+      ],
+      [
+        3,
+        "driver id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Country_Id"
+      ],
+      [
+        0,
+        "Country"
+      ],
+      [
+        0,
+        "Capital"
+      ],
+      [
+        0,
+        "Official_native_language"
+      ],
+      [
+        0,
+        "Regoin"
+      ],
+      [
+        1,
+        "Team_ID"
+      ],
+      [
+        1,
+        "Team"
+      ],
+      [
+        1,
+        "Make"
+      ],
+      [
+        1,
+        "Manager"
+      ],
+      [
+        1,
+        "Sponsor"
+      ],
+      [
+        1,
+        "Car_Owner"
+      ],
+      [
+        2,
+        "Driver_ID"
+      ],
+      [
+        2,
+        "Driver"
+      ],
+      [
+        2,
+        "Country"
+      ],
+      [
+        2,
+        "Age"
+      ],
+      [
+        2,
+        "Car_#"
+      ],
+      [
+        2,
+        "Make"
+      ],
+      [
+        2,
+        "Points"
+      ],
+      [
+        2,
+        "Laps"
+      ],
+      [
+        2,
+        "Winnings"
+      ],
+      [
+        3,
+        "Team_ID"
+      ],
+      [
+        3,
+        "Driver_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "car_racing",
+    "foreign_keys": [
+      [
+        22,
+        12
+      ],
+      [
+        21,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      12,
+      21
+    ],
+    "table_names": [
+      "country",
+      "team",
+      "driver",
+      "team driver"
+    ],
+    "table_names_original": [
+      "country",
+      "team",
+      "driver",
+      "team_driver"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "staff id"
+      ],
+      [
+        0,
+        "staff details"
+      ],
+      [
+        1,
+        "staff role code"
+      ],
+      [
+        1,
+        "staff role description"
+      ],
+      [
+        2,
+        "process outcome code"
+      ],
+      [
+        2,
+        "process outcome description"
+      ],
+      [
+        3,
+        "process status code"
+      ],
+      [
+        3,
+        "process status description"
+      ],
+      [
+        4,
+        "author name"
+      ],
+      [
+        4,
+        "other details"
+      ],
+      [
+        5,
+        "document id"
+      ],
+      [
+        5,
+        "author name"
+      ],
+      [
+        5,
+        "document name"
+      ],
+      [
+        5,
+        "document description"
+      ],
+      [
+        5,
+        "other details"
+      ],
+      [
+        6,
+        "process id"
+      ],
+      [
+        6,
+        "next process id"
+      ],
+      [
+        6,
+        "process name"
+      ],
+      [
+        6,
+        "process description"
+      ],
+      [
+        6,
+        "other details"
+      ],
+      [
+        7,
+        "document id"
+      ],
+      [
+        7,
+        "process id"
+      ],
+      [
+        7,
+        "process outcome code"
+      ],
+      [
+        7,
+        "process status code"
+      ],
+      [
+        8,
+        "document id"
+      ],
+      [
+        8,
+        "process id"
+      ],
+      [
+        8,
+        "staff id"
+      ],
+      [
+        8,
+        "staff role code"
+      ],
+      [
+        8,
+        "date from"
+      ],
+      [
+        8,
+        "date to"
+      ],
+      [
+        8,
+        "other details"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "staff_id"
+      ],
+      [
+        0,
+        "staff_details"
+      ],
+      [
+        1,
+        "staff_role_code"
+      ],
+      [
+        1,
+        "staff_role_description"
+      ],
+      [
+        2,
+        "process_outcome_code"
+      ],
+      [
+        2,
+        "process_outcome_description"
+      ],
+      [
+        3,
+        "process_status_code"
+      ],
+      [
+        3,
+        "process_status_description"
+      ],
+      [
+        4,
+        "author_name"
+      ],
+      [
+        4,
+        "other_details"
+      ],
+      [
+        5,
+        "document_id"
+      ],
+      [
+        5,
+        "author_name"
+      ],
+      [
+        5,
+        "document_name"
+      ],
+      [
+        5,
+        "document_description"
+      ],
+      [
+        5,
+        "other_details"
+      ],
+      [
+        6,
+        "process_id"
+      ],
+      [
+        6,
+        "next_process_id"
+      ],
+      [
+        6,
+        "process_name"
+      ],
+      [
+        6,
+        "process_description"
+      ],
+      [
+        6,
+        "other_details"
+      ],
+      [
+        7,
+        "document_id"
+      ],
+      [
+        7,
+        "process_id"
+      ],
+      [
+        7,
+        "process_outcome_code"
+      ],
+      [
+        7,
+        "process_status_code"
+      ],
+      [
+        8,
+        "document_id"
+      ],
+      [
+        8,
+        "process_id"
+      ],
+      [
+        8,
+        "staff_id"
+      ],
+      [
+        8,
+        "staff_role_code"
+      ],
+      [
+        8,
+        "date_from"
+      ],
+      [
+        8,
+        "date_to"
+      ],
+      [
+        8,
+        "other_details"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text"
+    ],
+    "db_id": "cre_Doc_Workflow",
+    "foreign_keys": [
+      [
+        12,
+        9
+      ],
+      [
+        24,
+        7
+      ],
+      [
+        23,
+        5
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        21,
+        11
+      ],
+      [
+        28,
+        3
+      ],
+      [
+        25,
+        21
+      ],
+      [
+        26,
+        22
+      ],
+      [
+        27,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      16,
+      21,
+      25
+    ],
+    "table_names": [
+      "staff",
+      "reference staff roles",
+      "process outcomes",
+      "process status",
+      "authors",
+      "documents",
+      "business processes",
+      "documents processes",
+      "staff in processes"
+    ],
+    "table_names_original": [
+      "Staff",
+      "Ref_Staff_Roles",
+      "Process_Outcomes",
+      "Process_Status",
+      "Authors",
+      "Documents",
+      "Business_Processes",
+      "Documents_Processes",
+      "Staff_in_Processes"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "student id"
+      ],
+      [
+        0,
+        "bio data"
+      ],
+      [
+        0,
+        "student details"
+      ],
+      [
+        1,
+        "transcript id"
+      ],
+      [
+        1,
+        "student id"
+      ],
+      [
+        1,
+        "date of transcript"
+      ],
+      [
+        1,
+        "transcript details"
+      ],
+      [
+        2,
+        "behaviour monitoring id"
+      ],
+      [
+        2,
+        "student id"
+      ],
+      [
+        2,
+        "behaviour monitoring details"
+      ],
+      [
+        3,
+        "address id"
+      ],
+      [
+        3,
+        "address details"
+      ],
+      [
+        4,
+        "event type code"
+      ],
+      [
+        4,
+        "event type description"
+      ],
+      [
+        5,
+        "achievement type code"
+      ],
+      [
+        5,
+        "achievement type description"
+      ],
+      [
+        6,
+        "address type code"
+      ],
+      [
+        6,
+        "address type description"
+      ],
+      [
+        7,
+        "detention type code"
+      ],
+      [
+        7,
+        "detention type description"
+      ],
+      [
+        8,
+        "event id"
+      ],
+      [
+        8,
+        "event type code"
+      ],
+      [
+        8,
+        "student id"
+      ],
+      [
+        8,
+        "event date"
+      ],
+      [
+        8,
+        "other details"
+      ],
+      [
+        9,
+        "teacher id"
+      ],
+      [
+        9,
+        "teacher details"
+      ],
+      [
+        10,
+        "student loan id"
+      ],
+      [
+        10,
+        "student id"
+      ],
+      [
+        10,
+        "date of loan"
+      ],
+      [
+        10,
+        "amount of loan"
+      ],
+      [
+        10,
+        "other details"
+      ],
+      [
+        11,
+        "class id"
+      ],
+      [
+        11,
+        "student id"
+      ],
+      [
+        11,
+        "teacher id"
+      ],
+      [
+        11,
+        "class details"
+      ],
+      [
+        12,
+        "student address id"
+      ],
+      [
+        12,
+        "address id"
+      ],
+      [
+        12,
+        "address type code"
+      ],
+      [
+        12,
+        "student id"
+      ],
+      [
+        12,
+        "date from"
+      ],
+      [
+        12,
+        "date to"
+      ],
+      [
+        13,
+        "detention id"
+      ],
+      [
+        13,
+        "detention type code"
+      ],
+      [
+        13,
+        "student id"
+      ],
+      [
+        13,
+        "datetime detention start"
+      ],
+      [
+        13,
+        "datetime detention end"
+      ],
+      [
+        13,
+        "detention summary"
+      ],
+      [
+        13,
+        "other details"
+      ],
+      [
+        14,
+        "achievement id"
+      ],
+      [
+        14,
+        "achievement type code"
+      ],
+      [
+        14,
+        "student id"
+      ],
+      [
+        14,
+        "date achievement"
+      ],
+      [
+        14,
+        "achievement details"
+      ],
+      [
+        14,
+        "other details"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "student_id"
+      ],
+      [
+        0,
+        "bio_data"
+      ],
+      [
+        0,
+        "student_details"
+      ],
+      [
+        1,
+        "transcript_id"
+      ],
+      [
+        1,
+        "student_id"
+      ],
+      [
+        1,
+        "date_of_transcript"
+      ],
+      [
+        1,
+        "transcript_details"
+      ],
+      [
+        2,
+        "behaviour_monitoring_id"
+      ],
+      [
+        2,
+        "student_id"
+      ],
+      [
+        2,
+        "behaviour_monitoring_details"
+      ],
+      [
+        3,
+        "address_id"
+      ],
+      [
+        3,
+        "address_details"
+      ],
+      [
+        4,
+        "event_type_code"
+      ],
+      [
+        4,
+        "event_type_description"
+      ],
+      [
+        5,
+        "achievement_type_code"
+      ],
+      [
+        5,
+        "achievement_type_description"
+      ],
+      [
+        6,
+        "address_type_code"
+      ],
+      [
+        6,
+        "address_type_description"
+      ],
+      [
+        7,
+        "detention_type_code"
+      ],
+      [
+        7,
+        "detention_type_description"
+      ],
+      [
+        8,
+        "event_id"
+      ],
+      [
+        8,
+        "event_type_code"
+      ],
+      [
+        8,
+        "student_id"
+      ],
+      [
+        8,
+        "event_date"
+      ],
+      [
+        8,
+        "other_details"
+      ],
+      [
+        9,
+        "teacher_id"
+      ],
+      [
+        9,
+        "teacher_details"
+      ],
+      [
+        10,
+        "student_loan_id"
+      ],
+      [
+        10,
+        "student_id"
+      ],
+      [
+        10,
+        "date_of_loan"
+      ],
+      [
+        10,
+        "amount_of_loan"
+      ],
+      [
+        10,
+        "other_details"
+      ],
+      [
+        11,
+        "class_id"
+      ],
+      [
+        11,
+        "student_id"
+      ],
+      [
+        11,
+        "teacher_id"
+      ],
+      [
+        11,
+        "class_details"
+      ],
+      [
+        12,
+        "student_address_id"
+      ],
+      [
+        12,
+        "address_id"
+      ],
+      [
+        12,
+        "address_type_code"
+      ],
+      [
+        12,
+        "student_id"
+      ],
+      [
+        12,
+        "date_from"
+      ],
+      [
+        12,
+        "date_to"
+      ],
+      [
+        13,
+        "detention_id"
+      ],
+      [
+        13,
+        "detention_type_code"
+      ],
+      [
+        13,
+        "student_id"
+      ],
+      [
+        13,
+        "datetime_detention_start"
+      ],
+      [
+        13,
+        "datetime_detention_end"
+      ],
+      [
+        13,
+        "detention_summary"
+      ],
+      [
+        13,
+        "other_details"
+      ],
+      [
+        14,
+        "achievement_id"
+      ],
+      [
+        14,
+        "achievement_type_code"
+      ],
+      [
+        14,
+        "student_id"
+      ],
+      [
+        14,
+        "date_achievement"
+      ],
+      [
+        14,
+        "achievement_details"
+      ],
+      [
+        14,
+        "other_details"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "time",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "time",
+      "time",
+      "number",
+      "text",
+      "number",
+      "time",
+      "time",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "time",
+      "text",
+      "text"
+    ],
+    "db_id": "cre_Students_Information_Systems",
+    "foreign_keys": [
+      [
+        5,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        22,
+        13
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        35,
+        26
+      ],
+      [
+        34,
+        1
+      ],
+      [
+        39,
+        17
+      ],
+      [
+        38,
+        11
+      ],
+      [
+        40,
+        1
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        45,
+        1
+      ],
+      [
+        51,
+        15
+      ],
+      [
+        52,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      26,
+      28,
+      33,
+      37,
+      43,
+      50
+    ],
+    "table_names": [
+      "students",
+      "transcripts",
+      "behaviour monitoring",
+      "addresses",
+      "reference event types",
+      "reference achievement type",
+      "reference address types",
+      "reference detention type",
+      "student events",
+      "teachers",
+      "student loans",
+      "classes",
+      "students addresses",
+      "detention",
+      "achievements"
+    ],
+    "table_names_original": [
+      "Students",
+      "Transcripts",
+      "Behaviour_Monitoring",
+      "Addresses",
+      "Ref_Event_Types",
+      "Ref_Achievement_Type",
+      "Ref_Address_Types",
+      "Ref_Detention_Type",
+      "Student_Events",
+      "Teachers",
+      "Student_Loans",
+      "Classes",
+      "Students_Addresses",
+      "Detention",
+      "Achievements"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "club id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "manager"
+      ],
+      [
+        0,
+        "captain"
+      ],
+      [
+        0,
+        "manufacturer"
+      ],
+      [
+        0,
+        "sponsor"
+      ],
+      [
+        1,
+        "player id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "country"
+      ],
+      [
+        1,
+        "earnings"
+      ],
+      [
+        1,
+        "events number"
+      ],
+      [
+        1,
+        "wins count"
+      ],
+      [
+        1,
+        "club id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Club_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Manager"
+      ],
+      [
+        0,
+        "Captain"
+      ],
+      [
+        0,
+        "Manufacturer"
+      ],
+      [
+        0,
+        "Sponsor"
+      ],
+      [
+        1,
+        "Player_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Country"
+      ],
+      [
+        1,
+        "Earnings"
+      ],
+      [
+        1,
+        "Events_number"
+      ],
+      [
+        1,
+        "Wins_count"
+      ],
+      [
+        1,
+        "Club_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "soccer_3",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "club",
+      "player"
+    ],
+    "table_names_original": [
+      "club",
+      "player"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "member id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "nationality"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "club id"
+      ],
+      [
+        1,
+        "overall ranking"
+      ],
+      [
+        1,
+        "team leader"
+      ],
+      [
+        1,
+        "club name"
+      ],
+      [
+        2,
+        "club id"
+      ],
+      [
+        2,
+        "member id"
+      ],
+      [
+        2,
+        "year join"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Member_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Nationality"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        1,
+        "Club_ID"
+      ],
+      [
+        1,
+        "Overall_Ranking"
+      ],
+      [
+        1,
+        "Team_Leader"
+      ],
+      [
+        1,
+        "Club_Name"
+      ],
+      [
+        2,
+        "Club_ID"
+      ],
+      [
+        2,
+        "Member_ID"
+      ],
+      [
+        2,
+        "Year_Join"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "club_leader",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9
+    ],
+    "table_names": [
+      "member",
+      "club",
+      "club leader"
+    ],
+    "table_names_original": [
+      "member",
+      "club",
+      "club_leader"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "sailor id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "rating"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "boat id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "color"
+      ],
+      [
+        2,
+        "sailor id"
+      ],
+      [
+        2,
+        "boat id"
+      ],
+      [
+        2,
+        "day"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "sid"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "rating"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "bid"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "color"
+      ],
+      [
+        2,
+        "sid"
+      ],
+      [
+        2,
+        "bid"
+      ],
+      [
+        2,
+        "day"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "boat_1",
+    "foreign_keys": [
+      [
+        9,
+        5
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5
+    ],
+    "table_names": [
+      "sailors",
+      "boats",
+      "reserves"
+    ],
+    "table_names_original": [
+      "Sailors",
+      "Boats",
+      "Reserves"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "employee id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "position"
+      ],
+      [
+        0,
+        "salary"
+      ],
+      [
+        0,
+        "remarks"
+      ],
+      [
+        1,
+        "planet id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "coordinates"
+      ],
+      [
+        2,
+        "shipment id"
+      ],
+      [
+        2,
+        "date"
+      ],
+      [
+        2,
+        "manager"
+      ],
+      [
+        2,
+        "planet"
+      ],
+      [
+        3,
+        "employee"
+      ],
+      [
+        3,
+        "planet"
+      ],
+      [
+        3,
+        "level"
+      ],
+      [
+        4,
+        "account number"
+      ],
+      [
+        4,
+        "name"
+      ],
+      [
+        5,
+        "shipment"
+      ],
+      [
+        5,
+        "package number"
+      ],
+      [
+        5,
+        "contents"
+      ],
+      [
+        5,
+        "weight"
+      ],
+      [
+        5,
+        "sender"
+      ],
+      [
+        5,
+        "recipient"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "EmployeeID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Position"
+      ],
+      [
+        0,
+        "Salary"
+      ],
+      [
+        0,
+        "Remarks"
+      ],
+      [
+        1,
+        "PlanetID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Coordinates"
+      ],
+      [
+        2,
+        "ShipmentID"
+      ],
+      [
+        2,
+        "Date"
+      ],
+      [
+        2,
+        "Manager"
+      ],
+      [
+        2,
+        "Planet"
+      ],
+      [
+        3,
+        "Employee"
+      ],
+      [
+        3,
+        "Planet"
+      ],
+      [
+        3,
+        "Level"
+      ],
+      [
+        4,
+        "AccountNumber"
+      ],
+      [
+        4,
+        "Name"
+      ],
+      [
+        5,
+        "Shipment"
+      ],
+      [
+        5,
+        "PackageNumber"
+      ],
+      [
+        5,
+        "Contents"
+      ],
+      [
+        5,
+        "Weight"
+      ],
+      [
+        5,
+        "Sender"
+      ],
+      [
+        5,
+        "Recipient"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "planet_1",
+    "foreign_keys": [
+      [
+        12,
+        6
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        23,
+        16
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        18,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9,
+      13,
+      16,
+      18
+    ],
+    "table_names": [
+      "employee",
+      "planet",
+      "shipment",
+      "has clearance",
+      "client",
+      "package"
+    ],
+    "table_names_original": [
+      "Employee",
+      "Planet",
+      "Shipment",
+      "Has_Clearance",
+      "Client",
+      "Package"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "document subset id"
+      ],
+      [
+        0,
+        "document subset name"
+      ],
+      [
+        0,
+        "document subset details"
+      ],
+      [
+        1,
+        "collection subset id"
+      ],
+      [
+        1,
+        "collection subset name"
+      ],
+      [
+        1,
+        "collecrtion subset details"
+      ],
+      [
+        2,
+        "document object id"
+      ],
+      [
+        2,
+        "parent document object id"
+      ],
+      [
+        2,
+        "owner"
+      ],
+      [
+        2,
+        "description"
+      ],
+      [
+        2,
+        "other details"
+      ],
+      [
+        3,
+        "collection id"
+      ],
+      [
+        3,
+        "parent collection id"
+      ],
+      [
+        3,
+        "collection name"
+      ],
+      [
+        3,
+        "collection description"
+      ],
+      [
+        4,
+        "document object id"
+      ],
+      [
+        4,
+        "collection id"
+      ],
+      [
+        5,
+        "document object id"
+      ],
+      [
+        5,
+        "related document object id"
+      ],
+      [
+        5,
+        "document subset id"
+      ],
+      [
+        6,
+        "collection id"
+      ],
+      [
+        6,
+        "related collection id"
+      ],
+      [
+        6,
+        "collection subset id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Document_Subset_ID"
+      ],
+      [
+        0,
+        "Document_Subset_Name"
+      ],
+      [
+        0,
+        "Document_Subset_Details"
+      ],
+      [
+        1,
+        "Collection_Subset_ID"
+      ],
+      [
+        1,
+        "Collection_Subset_Name"
+      ],
+      [
+        1,
+        "Collecrtion_Subset_Details"
+      ],
+      [
+        2,
+        "Document_Object_ID"
+      ],
+      [
+        2,
+        "Parent_Document_Object_ID"
+      ],
+      [
+        2,
+        "Owner"
+      ],
+      [
+        2,
+        "Description"
+      ],
+      [
+        2,
+        "Other_Details"
+      ],
+      [
+        3,
+        "Collection_ID"
+      ],
+      [
+        3,
+        "Parent_Collection_ID"
+      ],
+      [
+        3,
+        "Collection_Name"
+      ],
+      [
+        3,
+        "Collection_Description"
+      ],
+      [
+        4,
+        "Document_Object_ID"
+      ],
+      [
+        4,
+        "Collection_ID"
+      ],
+      [
+        5,
+        "Document_Object_ID"
+      ],
+      [
+        5,
+        "Related_Document_Object_ID"
+      ],
+      [
+        5,
+        "Document_Subset_ID"
+      ],
+      [
+        6,
+        "Collection_ID"
+      ],
+      [
+        6,
+        "Related_Collection_ID"
+      ],
+      [
+        6,
+        "Collection_Subset_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "cre_Doc_and_collections",
+    "foreign_keys": [
+      [
+        17,
+        12
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        19,
+        7
+      ],
+      [
+        18,
+        7
+      ],
+      [
+        23,
+        4
+      ],
+      [
+        22,
+        12
+      ],
+      [
+        21,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      7,
+      12,
+      16,
+      18,
+      21
+    ],
+    "table_names": [
+      "document subsets",
+      "collection subsets",
+      "document objects",
+      "collections",
+      "documents in collections",
+      "document subset members",
+      "collection subset members"
+    ],
+    "table_names_original": [
+      "Document_Subsets",
+      "Collection_Subsets",
+      "Document_Objects",
+      "Collections",
+      "Documents_in_Collections",
+      "Document_Subset_Members",
+      "Collection_Subset_Members"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "university id"
+      ],
+      [
+        0,
+        "university name"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "state"
+      ],
+      [
+        0,
+        "team name"
+      ],
+      [
+        0,
+        "affiliation"
+      ],
+      [
+        0,
+        "enrollment"
+      ],
+      [
+        0,
+        "home conference"
+      ],
+      [
+        1,
+        "rank"
+      ],
+      [
+        1,
+        "university id"
+      ],
+      [
+        1,
+        "reputation point"
+      ],
+      [
+        1,
+        "research point"
+      ],
+      [
+        1,
+        "citation point"
+      ],
+      [
+        1,
+        "total"
+      ],
+      [
+        2,
+        "major id"
+      ],
+      [
+        2,
+        "major name"
+      ],
+      [
+        2,
+        "major code"
+      ],
+      [
+        3,
+        "rank"
+      ],
+      [
+        3,
+        "university id"
+      ],
+      [
+        3,
+        "major id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "University_ID"
+      ],
+      [
+        0,
+        "University_Name"
+      ],
+      [
+        0,
+        "City"
+      ],
+      [
+        0,
+        "State"
+      ],
+      [
+        0,
+        "Team_Name"
+      ],
+      [
+        0,
+        "Affiliation"
+      ],
+      [
+        0,
+        "Enrollment"
+      ],
+      [
+        0,
+        "Home_Conference"
+      ],
+      [
+        1,
+        "Rank"
+      ],
+      [
+        1,
+        "University_ID"
+      ],
+      [
+        1,
+        "Reputation_point"
+      ],
+      [
+        1,
+        "Research_point"
+      ],
+      [
+        1,
+        "Citation_point"
+      ],
+      [
+        1,
+        "Total"
+      ],
+      [
+        2,
+        "Major_ID"
+      ],
+      [
+        2,
+        "Major_Name"
+      ],
+      [
+        2,
+        "Major_Code"
+      ],
+      [
+        3,
+        "Rank"
+      ],
+      [
+        3,
+        "University_ID"
+      ],
+      [
+        3,
+        "Major_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "university_rank",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        19,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      15,
+      18
+    ],
+    "table_names": [
+      "university",
+      "overall ranking",
+      "major",
+      "major ranking"
+    ],
+    "table_names_original": [
+      "university",
+      "overall_ranking",
+      "major",
+      "major_ranking"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "flavor"
+      ],
+      [
+        1,
+        "food"
+      ],
+      [
+        1,
+        "price"
+      ],
+      [
+        2,
+        "receipt"
+      ],
+      [
+        2,
+        "ordinal"
+      ],
+      [
+        2,
+        "item"
+      ],
+      [
+        3,
+        "receipt number"
+      ],
+      [
+        3,
+        "date"
+      ],
+      [
+        3,
+        "customer id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Id"
+      ],
+      [
+        0,
+        "LastName"
+      ],
+      [
+        0,
+        "FirstName"
+      ],
+      [
+        1,
+        "Id"
+      ],
+      [
+        1,
+        "Flavor"
+      ],
+      [
+        1,
+        "Food"
+      ],
+      [
+        1,
+        "Price"
+      ],
+      [
+        2,
+        "Receipt"
+      ],
+      [
+        2,
+        "Ordinal"
+      ],
+      [
+        2,
+        "Item"
+      ],
+      [
+        3,
+        "ReceiptNumber"
+      ],
+      [
+        3,
+        "Date"
+      ],
+      [
+        3,
+        "CustomerId"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "bakery_1",
+    "foreign_keys": [
+      [
+        10,
+        4
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      8,
+      11
+    ],
+    "table_names": [
+      "customers",
+      "goods",
+      "items",
+      "receipts"
+    ],
+    "table_names_original": [
+      "customers",
+      "goods",
+      "items",
+      "receipts"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "channel id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "analogue terrestrial channel"
+      ],
+      [
+        0,
+        "digital terrestrial channel"
+      ],
+      [
+        0,
+        "internet"
+      ],
+      [
+        1,
+        "director id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "age"
+      ],
+      [
+        2,
+        "program id"
+      ],
+      [
+        2,
+        "start year"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        2,
+        "director id"
+      ],
+      [
+        2,
+        "channel id"
+      ],
+      [
+        3,
+        "director id"
+      ],
+      [
+        3,
+        "channel id"
+      ],
+      [
+        3,
+        "is first director"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Channel_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Analogue_terrestrial_channel"
+      ],
+      [
+        0,
+        "Digital_terrestrial_channel"
+      ],
+      [
+        0,
+        "Internet"
+      ],
+      [
+        1,
+        "Director_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Age"
+      ],
+      [
+        2,
+        "Program_ID"
+      ],
+      [
+        2,
+        "Start_Year"
+      ],
+      [
+        2,
+        "Title"
+      ],
+      [
+        2,
+        "Director_ID"
+      ],
+      [
+        2,
+        "Channel_ID"
+      ],
+      [
+        3,
+        "Director_ID"
+      ],
+      [
+        3,
+        "Channel_ID"
+      ],
+      [
+        3,
+        "Is_first_director"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "others"
+    ],
+    "db_id": "bbc_channels",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9,
+      14
+    ],
+    "table_names": [
+      "channel",
+      "director",
+      "program",
+      "director admin"
+    ],
+    "table_names_original": [
+      "channel",
+      "director",
+      "program",
+      "director_admin"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "membership credit"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "membership credit"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "model year"
+      ],
+      [
+        2,
+        "type of powertrain"
+      ],
+      [
+        2,
+        "combined fuel economy rate"
+      ],
+      [
+        2,
+        "city fuel economy rate"
+      ],
+      [
+        2,
+        "highway fuel economy rate"
+      ],
+      [
+        2,
+        "cost per 25 miles"
+      ],
+      [
+        2,
+        "annual fuel cost"
+      ],
+      [
+        2,
+        "notes"
+      ],
+      [
+        3,
+        "id"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "discount id"
+      ],
+      [
+        3,
+        "vehicles id"
+      ],
+      [
+        3,
+        "total hours"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "membership_credit"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "membership_credit"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        2,
+        "Model_year"
+      ],
+      [
+        2,
+        "Type_of_powertrain"
+      ],
+      [
+        2,
+        "Combined_fuel_economy_rate"
+      ],
+      [
+        2,
+        "City_fuel_economy_rate"
+      ],
+      [
+        2,
+        "Highway_fuel_economy_rate"
+      ],
+      [
+        2,
+        "Cost_per_25_miles"
+      ],
+      [
+        2,
+        "Annual_fuel_cost"
+      ],
+      [
+        2,
+        "Notes"
+      ],
+      [
+        3,
+        "id"
+      ],
+      [
+        3,
+        "customer_id"
+      ],
+      [
+        3,
+        "discount_id"
+      ],
+      [
+        3,
+        "vehicles_id"
+      ],
+      [
+        3,
+        "total_hours"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "vehicle_rent",
+    "foreign_keys": [
+      [
+        20,
+        5
+      ],
+      [
+        21,
+        8
+      ],
+      [
+        19,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      8,
+      18
+    ],
+    "table_names": [
+      "customers",
+      "discount",
+      "vehicles",
+      "renting history"
+    ],
+    "table_names_original": [
+      "Customers",
+      "Discount",
+      "Vehicles",
+      "Renting_history"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "city"
+      ],
+      [
+        0,
+        "station name"
+      ],
+      [
+        0,
+        "owned since"
+      ],
+      [
+        0,
+        "affiliation"
+      ],
+      [
+        1,
+        "radio id"
+      ],
+      [
+        1,
+        "transmitter"
+      ],
+      [
+        1,
+        "radio mhz"
+      ],
+      [
+        1,
+        "2fm mhz"
+      ],
+      [
+        1,
+        "rnag mhz"
+      ],
+      [
+        1,
+        "lyric fm mhz"
+      ],
+      [
+        1,
+        "erp kw"
+      ],
+      [
+        2,
+        "tv show id"
+      ],
+      [
+        2,
+        "tv show name"
+      ],
+      [
+        2,
+        "sub tittle"
+      ],
+      [
+        2,
+        "next show name"
+      ],
+      [
+        2,
+        "original airdate"
+      ],
+      [
+        3,
+        "city channel id"
+      ],
+      [
+        3,
+        "radio id"
+      ],
+      [
+        3,
+        "is online"
+      ],
+      [
+        4,
+        "city channel id"
+      ],
+      [
+        4,
+        "tv show id"
+      ],
+      [
+        4,
+        "is online"
+      ],
+      [
+        4,
+        "is free"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "ID"
+      ],
+      [
+        0,
+        "City"
+      ],
+      [
+        0,
+        "Station_name"
+      ],
+      [
+        0,
+        "Owned_Since"
+      ],
+      [
+        0,
+        "Affiliation"
+      ],
+      [
+        1,
+        "Radio_ID"
+      ],
+      [
+        1,
+        "Transmitter"
+      ],
+      [
+        1,
+        "Radio_MHz"
+      ],
+      [
+        1,
+        "2FM_MHz"
+      ],
+      [
+        1,
+        "RnaG_MHz"
+      ],
+      [
+        1,
+        "Lyric_FM_MHz"
+      ],
+      [
+        1,
+        "ERP_kW"
+      ],
+      [
+        2,
+        "tv_show_ID"
+      ],
+      [
+        2,
+        "tv_show_name"
+      ],
+      [
+        2,
+        "Sub_tittle"
+      ],
+      [
+        2,
+        "Next_show_name"
+      ],
+      [
+        2,
+        "Original_Airdate"
+      ],
+      [
+        3,
+        "City_channel_ID"
+      ],
+      [
+        3,
+        "Radio_ID"
+      ],
+      [
+        3,
+        "Is_online"
+      ],
+      [
+        4,
+        "City_channel_ID"
+      ],
+      [
+        4,
+        "tv_show_ID"
+      ],
+      [
+        4,
+        "Is_online"
+      ],
+      [
+        4,
+        "Is_free"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "others",
+      "number",
+      "number",
+      "others",
+      "others"
+    ],
+    "db_id": "tv_shows",
+    "foreign_keys": [
+      [
+        19,
+        6
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        22,
+        13
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      13,
+      18,
+      21
+    ],
+    "table_names": [
+      "city channel",
+      "radio",
+      "tv show",
+      "city channel radio",
+      "city channel tv show"
+    ],
+    "table_names_original": [
+      "city_channel",
+      "radio",
+      "tv_show",
+      "city_channel_radio",
+      "city_channel_tv_show"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "client id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "address"
+      ],
+      [
+        0,
+        "numcc"
+      ],
+      [
+        1,
+        "order id"
+      ],
+      [
+        1,
+        "client id"
+      ],
+      [
+        1,
+        "order date"
+      ],
+      [
+        1,
+        "date expired"
+      ],
+      [
+        2,
+        "author id"
+      ],
+      [
+        2,
+        "name"
+      ],
+      [
+        3,
+        "isbn"
+      ],
+      [
+        3,
+        "title"
+      ],
+      [
+        3,
+        "author"
+      ],
+      [
+        3,
+        "purchase price"
+      ],
+      [
+        3,
+        "sale price"
+      ],
+      [
+        4,
+        "isbn"
+      ],
+      [
+        4,
+        "author"
+      ],
+      [
+        5,
+        "isbn"
+      ],
+      [
+        5,
+        "order id"
+      ],
+      [
+        5,
+        "amount"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "IdClient"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Address"
+      ],
+      [
+        0,
+        "NumCC"
+      ],
+      [
+        1,
+        "IdOrder"
+      ],
+      [
+        1,
+        "IdClient"
+      ],
+      [
+        1,
+        "DateOrder"
+      ],
+      [
+        1,
+        "DateExped"
+      ],
+      [
+        2,
+        "idAuthor"
+      ],
+      [
+        2,
+        "Name"
+      ],
+      [
+        3,
+        "ISBN"
+      ],
+      [
+        3,
+        "Title"
+      ],
+      [
+        3,
+        "Author"
+      ],
+      [
+        3,
+        "PurchasePrice"
+      ],
+      [
+        3,
+        "SalePrice"
+      ],
+      [
+        4,
+        "ISBN"
+      ],
+      [
+        4,
+        "Author"
+      ],
+      [
+        5,
+        "ISBN"
+      ],
+      [
+        5,
+        "IdOrder"
+      ],
+      [
+        5,
+        "amount"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "book_1",
+    "foreign_keys": [
+      [
+        16,
+        11
+      ],
+      [
+        19,
+        5
+      ],
+      [
+        18,
+        11
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9,
+      11,
+      16,
+      18
+    ],
+    "table_names": [
+      "client",
+      "orders",
+      "author",
+      "book",
+      "author book",
+      "books order"
+    ],
+    "table_names_original": [
+      "Client",
+      "Orders",
+      "Author",
+      "Book",
+      "Author_Book",
+      "Books_Order"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "building id"
+      ],
+      [
+        0,
+        "region id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "address"
+      ],
+      [
+        0,
+        "number of stories"
+      ],
+      [
+        0,
+        "completed year"
+      ],
+      [
+        1,
+        "region id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "capital"
+      ],
+      [
+        1,
+        "area"
+      ],
+      [
+        1,
+        "population"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Building_ID"
+      ],
+      [
+        0,
+        "Region_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Address"
+      ],
+      [
+        0,
+        "Number_of_Stories"
+      ],
+      [
+        0,
+        "Completed_Year"
+      ],
+      [
+        1,
+        "Region_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Capital"
+      ],
+      [
+        1,
+        "Area"
+      ],
+      [
+        1,
+        "Population"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "region_building",
+    "foreign_keys": [
+      [
+        2,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "building",
+      "region"
+    ],
+    "table_names_original": [
+      "building",
+      "region"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "driver id"
+      ],
+      [
+        0,
+        "driver name"
+      ],
+      [
+        0,
+        "entrant"
+      ],
+      [
+        0,
+        "constructor"
+      ],
+      [
+        0,
+        "chassis"
+      ],
+      [
+        0,
+        "engine"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        1,
+        "road"
+      ],
+      [
+        1,
+        "driver id"
+      ],
+      [
+        1,
+        "race name"
+      ],
+      [
+        1,
+        "pole position"
+      ],
+      [
+        1,
+        "fastest lap"
+      ],
+      [
+        1,
+        "winning driver"
+      ],
+      [
+        1,
+        "winning team"
+      ],
+      [
+        1,
+        "report"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Driver_ID"
+      ],
+      [
+        0,
+        "Driver_Name"
+      ],
+      [
+        0,
+        "Entrant"
+      ],
+      [
+        0,
+        "Constructor"
+      ],
+      [
+        0,
+        "Chassis"
+      ],
+      [
+        0,
+        "Engine"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        1,
+        "Road"
+      ],
+      [
+        1,
+        "Driver_ID"
+      ],
+      [
+        1,
+        "Race_Name"
+      ],
+      [
+        1,
+        "Pole_Position"
+      ],
+      [
+        1,
+        "Fastest_Lap"
+      ],
+      [
+        1,
+        "Winning_driver"
+      ],
+      [
+        1,
+        "Winning_team"
+      ],
+      [
+        1,
+        "Report"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "car_road_race",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "driver",
+      "race"
+    ],
+    "table_names_original": [
+      "driver",
+      "race"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "district id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "area km"
+      ],
+      [
+        0,
+        "population"
+      ],
+      [
+        0,
+        "density km"
+      ],
+      [
+        0,
+        "government website"
+      ],
+      [
+        1,
+        "spokesman id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "age"
+      ],
+      [
+        1,
+        "speach title"
+      ],
+      [
+        1,
+        "rank position"
+      ],
+      [
+        1,
+        "points"
+      ],
+      [
+        2,
+        "spokesman id"
+      ],
+      [
+        2,
+        "district id"
+      ],
+      [
+        2,
+        "start year"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "District_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Area_km"
+      ],
+      [
+        0,
+        "Population"
+      ],
+      [
+        0,
+        "Density_km"
+      ],
+      [
+        0,
+        "Government_website"
+      ],
+      [
+        1,
+        "Spokesman_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Age"
+      ],
+      [
+        1,
+        "Speach_title"
+      ],
+      [
+        1,
+        "Rank_position"
+      ],
+      [
+        1,
+        "Points"
+      ],
+      [
+        2,
+        "Spokesman_ID"
+      ],
+      [
+        2,
+        "District_ID"
+      ],
+      [
+        2,
+        "Start_year"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "district_spokesman",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      13
+    ],
+    "table_names": [
+      "district",
+      "spokesman",
+      "spokesman district"
+    ],
+    "table_names_original": [
+      "district",
+      "spokesman",
+      "spokesman_district"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "platform id"
+      ],
+      [
+        0,
+        "platform name"
+      ],
+      [
+        0,
+        "market district"
+      ],
+      [
+        0,
+        "download rank"
+      ],
+      [
+        1,
+        "game id"
+      ],
+      [
+        1,
+        "title"
+      ],
+      [
+        1,
+        "release date"
+      ],
+      [
+        1,
+        "franchise"
+      ],
+      [
+        1,
+        "developers"
+      ],
+      [
+        1,
+        "platform id"
+      ],
+      [
+        1,
+        "units sold millions"
+      ],
+      [
+        2,
+        "player id"
+      ],
+      [
+        2,
+        "rank of the year"
+      ],
+      [
+        2,
+        "player name"
+      ],
+      [
+        2,
+        "position"
+      ],
+      [
+        2,
+        "college"
+      ],
+      [
+        3,
+        "player id"
+      ],
+      [
+        3,
+        "game id"
+      ],
+      [
+        3,
+        "if active"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Platform_ID"
+      ],
+      [
+        0,
+        "Platform_name"
+      ],
+      [
+        0,
+        "Market_district"
+      ],
+      [
+        0,
+        "Download_rank"
+      ],
+      [
+        1,
+        "Game_ID"
+      ],
+      [
+        1,
+        "Title"
+      ],
+      [
+        1,
+        "Release_Date"
+      ],
+      [
+        1,
+        "Franchise"
+      ],
+      [
+        1,
+        "Developers"
+      ],
+      [
+        1,
+        "Platform_ID"
+      ],
+      [
+        1,
+        "Units_sold_Millions"
+      ],
+      [
+        2,
+        "Player_ID"
+      ],
+      [
+        2,
+        "Rank_of_the_year"
+      ],
+      [
+        2,
+        "Player_name"
+      ],
+      [
+        2,
+        "Position"
+      ],
+      [
+        2,
+        "College"
+      ],
+      [
+        3,
+        "Player_ID"
+      ],
+      [
+        3,
+        "Game_ID"
+      ],
+      [
+        3,
+        "If_active"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "others"
+    ],
+    "db_id": "video_game",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        17,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      12,
+      17
+    ],
+    "table_names": [
+      "platform",
+      "game",
+      "player",
+      "game player"
+    ],
+    "table_names_original": [
+      "platform",
+      "game",
+      "player",
+      "game_player"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "code"
+      ],
+      [
+        0,
+        "location"
+      ],
+      [
+        0,
+        "capacity"
+      ],
+      [
+        1,
+        "code"
+      ],
+      [
+        1,
+        "contents"
+      ],
+      [
+        1,
+        "value"
+      ],
+      [
+        1,
+        "warehouse"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Code"
+      ],
+      [
+        0,
+        "Location"
+      ],
+      [
+        0,
+        "Capacity"
+      ],
+      [
+        1,
+        "Code"
+      ],
+      [
+        1,
+        "Contents"
+      ],
+      [
+        1,
+        "Value"
+      ],
+      [
+        1,
+        "Warehouse"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "warehouse_1",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "warehouses",
+      "boxes"
+    ],
+    "table_names_original": [
+      "Warehouses",
+      "Boxes"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "student id"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "middle name"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "gender mfu"
+      ],
+      [
+        0,
+        "student address"
+      ],
+      [
+        0,
+        "email adress"
+      ],
+      [
+        0,
+        "cell mobile phone"
+      ],
+      [
+        0,
+        "home phone"
+      ],
+      [
+        1,
+        "question id"
+      ],
+      [
+        1,
+        "type of question code"
+      ],
+      [
+        1,
+        "question text"
+      ],
+      [
+        2,
+        "exam id"
+      ],
+      [
+        2,
+        "subject code"
+      ],
+      [
+        2,
+        "exam date"
+      ],
+      [
+        2,
+        "exam name"
+      ],
+      [
+        3,
+        "exam id"
+      ],
+      [
+        3,
+        "question id"
+      ],
+      [
+        4,
+        "valid answer id"
+      ],
+      [
+        4,
+        "question id"
+      ],
+      [
+        4,
+        "valid answer text"
+      ],
+      [
+        5,
+        "student answer id"
+      ],
+      [
+        5,
+        "exam id"
+      ],
+      [
+        5,
+        "question id"
+      ],
+      [
+        5,
+        "student id"
+      ],
+      [
+        5,
+        "date of answer"
+      ],
+      [
+        5,
+        "comments"
+      ],
+      [
+        5,
+        "satisfactory yn"
+      ],
+      [
+        5,
+        "student answer text"
+      ],
+      [
+        6,
+        "student answer id"
+      ],
+      [
+        6,
+        "valid answer id"
+      ],
+      [
+        6,
+        "student answer text"
+      ],
+      [
+        6,
+        "satisfactory yn"
+      ],
+      [
+        6,
+        "assessment"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Student_ID"
+      ],
+      [
+        0,
+        "First_Name"
+      ],
+      [
+        0,
+        "Middle_Name"
+      ],
+      [
+        0,
+        "Last_Name"
+      ],
+      [
+        0,
+        "Gender_MFU"
+      ],
+      [
+        0,
+        "Student_Address"
+      ],
+      [
+        0,
+        "Email_Adress"
+      ],
+      [
+        0,
+        "Cell_Mobile_Phone"
+      ],
+      [
+        0,
+        "Home_Phone"
+      ],
+      [
+        1,
+        "Question_ID"
+      ],
+      [
+        1,
+        "Type_of_Question_Code"
+      ],
+      [
+        1,
+        "Question_Text"
+      ],
+      [
+        2,
+        "Exam_ID"
+      ],
+      [
+        2,
+        "Subject_Code"
+      ],
+      [
+        2,
+        "Exam_Date"
+      ],
+      [
+        2,
+        "Exam_Name"
+      ],
+      [
+        3,
+        "Exam_ID"
+      ],
+      [
+        3,
+        "Question_ID"
+      ],
+      [
+        4,
+        "Valid_Answer_ID"
+      ],
+      [
+        4,
+        "Question_ID"
+      ],
+      [
+        4,
+        "Valid_Answer_Text"
+      ],
+      [
+        5,
+        "Student_Answer_ID"
+      ],
+      [
+        5,
+        "Exam_ID"
+      ],
+      [
+        5,
+        "Question_ID"
+      ],
+      [
+        5,
+        "Student_ID"
+      ],
+      [
+        5,
+        "Date_of_Answer"
+      ],
+      [
+        5,
+        "Comments"
+      ],
+      [
+        5,
+        "Satisfactory_YN"
+      ],
+      [
+        5,
+        "Student_Answer_Text"
+      ],
+      [
+        6,
+        "Student_Answer_ID"
+      ],
+      [
+        6,
+        "Valid_Answer_ID"
+      ],
+      [
+        6,
+        "Student_Answer_Text"
+      ],
+      [
+        6,
+        "Satisfactory_YN"
+      ],
+      [
+        6,
+        "Assessment"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "online_exams",
+    "foreign_keys": [
+      [
+        17,
+        13
+      ],
+      [
+        18,
+        10
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        23,
+        17
+      ],
+      [
+        24,
+        18
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        31,
+        19
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      13,
+      17,
+      19,
+      22,
+      30
+    ],
+    "table_names": [
+      "students",
+      "questions",
+      "exams",
+      "questions in exams",
+      "valid answers",
+      "student answers",
+      "student assessments"
+    ],
+    "table_names_original": [
+      "Students",
+      "Questions",
+      "Exams",
+      "Questions_in_Exams",
+      "Valid_Answers",
+      "Student_Answers",
+      "Student_Assessments"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "service id"
+      ],
+      [
+        0,
+        "service details"
+      ],
+      [
+        1,
+        "customer id"
+      ],
+      [
+        1,
+        "customer details"
+      ],
+      [
+        2,
+        "channel id"
+      ],
+      [
+        2,
+        "channel details"
+      ],
+      [
+        3,
+        "customers and services id"
+      ],
+      [
+        3,
+        "customer id"
+      ],
+      [
+        3,
+        "service id"
+      ],
+      [
+        3,
+        "customers and services details"
+      ],
+      [
+        4,
+        "customer interaction id"
+      ],
+      [
+        4,
+        "channel id"
+      ],
+      [
+        4,
+        "customer id"
+      ],
+      [
+        4,
+        "service id"
+      ],
+      [
+        4,
+        "status code"
+      ],
+      [
+        4,
+        "services and channels details"
+      ],
+      [
+        5,
+        "integration platform id"
+      ],
+      [
+        5,
+        "customer interaction id"
+      ],
+      [
+        5,
+        "integration platform details"
+      ],
+      [
+        6,
+        "analytical id"
+      ],
+      [
+        6,
+        "customers and services id"
+      ],
+      [
+        6,
+        "pattern recognition"
+      ],
+      [
+        6,
+        "analytical layer type code"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Service_ID"
+      ],
+      [
+        0,
+        "Service_Details"
+      ],
+      [
+        1,
+        "Customer_ID"
+      ],
+      [
+        1,
+        "Customer_Details"
+      ],
+      [
+        2,
+        "Channel_ID"
+      ],
+      [
+        2,
+        "Channel_Details"
+      ],
+      [
+        3,
+        "Customers_and_Services_ID"
+      ],
+      [
+        3,
+        "Customer_ID"
+      ],
+      [
+        3,
+        "Service_ID"
+      ],
+      [
+        3,
+        "Customers_and_Services_Details"
+      ],
+      [
+        4,
+        "Customer_Interaction_ID"
+      ],
+      [
+        4,
+        "Channel_ID"
+      ],
+      [
+        4,
+        "Customer_ID"
+      ],
+      [
+        4,
+        "Service_ID"
+      ],
+      [
+        4,
+        "Status_Code"
+      ],
+      [
+        4,
+        "Services_and_Channels_Details"
+      ],
+      [
+        5,
+        "Integration_Platform_ID"
+      ],
+      [
+        5,
+        "Customer_Interaction_ID"
+      ],
+      [
+        5,
+        "Integration_Platform_Details"
+      ],
+      [
+        6,
+        "Analytical_ID"
+      ],
+      [
+        6,
+        "Customers_and_Services_ID"
+      ],
+      [
+        6,
+        "Pattern_Recognition"
+      ],
+      [
+        6,
+        "Analytical_Layer_Type_Code"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "government_shift",
+    "foreign_keys": [
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        18,
+        11
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      11,
+      17,
+      20
+    ],
+    "table_names": [
+      "services",
+      "customers",
+      "channels",
+      "customers and services",
+      "customer interactions",
+      "integration platform",
+      "analytical layer"
+    ],
+    "table_names_original": [
+      "Services",
+      "Customers",
+      "Channels",
+      "Customers_and_Services",
+      "Customer_Interactions",
+      "Integration_Platform",
+      "Analytical_Layer"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "artist id"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "birth year"
+      ],
+      [
+        0,
+        "death year"
+      ],
+      [
+        1,
+        "painting id"
+      ],
+      [
+        1,
+        "title"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "height mm"
+      ],
+      [
+        1,
+        "width mm"
+      ],
+      [
+        1,
+        "medium"
+      ],
+      [
+        1,
+        "medium on"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "painter id"
+      ],
+      [
+        2,
+        "sculpture id"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        2,
+        "year"
+      ],
+      [
+        2,
+        "medium"
+      ],
+      [
+        2,
+        "location"
+      ],
+      [
+        2,
+        "sculptor id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "artistID"
+      ],
+      [
+        0,
+        "lname"
+      ],
+      [
+        0,
+        "fname"
+      ],
+      [
+        0,
+        "birthYear"
+      ],
+      [
+        0,
+        "deathYear"
+      ],
+      [
+        1,
+        "paintingID"
+      ],
+      [
+        1,
+        "title"
+      ],
+      [
+        1,
+        "year"
+      ],
+      [
+        1,
+        "height_mm"
+      ],
+      [
+        1,
+        "width_mm"
+      ],
+      [
+        1,
+        "medium"
+      ],
+      [
+        1,
+        "mediumOn"
+      ],
+      [
+        1,
+        "location"
+      ],
+      [
+        1,
+        "painterID"
+      ],
+      [
+        2,
+        "sculptureID"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        2,
+        "year"
+      ],
+      [
+        2,
+        "medium"
+      ],
+      [
+        2,
+        "location"
+      ],
+      [
+        2,
+        "sculptorID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "art_1",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      15
+    ],
+    "table_names": [
+      "artists",
+      "paintings",
+      "sculptures"
+    ],
+    "table_names_original": [
+      "Artists",
+      "Paintings",
+      "Sculptures"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "student id"
+      ],
+      [
+        0,
+        "last name"
+      ],
+      [
+        0,
+        "first name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "sex"
+      ],
+      [
+        0,
+        "major"
+      ],
+      [
+        0,
+        "advisor"
+      ],
+      [
+        0,
+        "city code"
+      ],
+      [
+        1,
+        "city1 code"
+      ],
+      [
+        1,
+        "city2 code"
+      ],
+      [
+        1,
+        "distance"
+      ],
+      [
+        2,
+        "city code"
+      ],
+      [
+        2,
+        "city name"
+      ],
+      [
+        2,
+        "state"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "latitude"
+      ],
+      [
+        2,
+        "longitude"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "StuID"
+      ],
+      [
+        0,
+        "LName"
+      ],
+      [
+        0,
+        "Fname"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        0,
+        "Sex"
+      ],
+      [
+        0,
+        "Major"
+      ],
+      [
+        0,
+        "Advisor"
+      ],
+      [
+        0,
+        "city_code"
+      ],
+      [
+        1,
+        "city1_code"
+      ],
+      [
+        1,
+        "city2_code"
+      ],
+      [
+        1,
+        "distance"
+      ],
+      [
+        2,
+        "city_code"
+      ],
+      [
+        2,
+        "city_name"
+      ],
+      [
+        2,
+        "state"
+      ],
+      [
+        2,
+        "country"
+      ],
+      [
+        2,
+        "latitude"
+      ],
+      [
+        2,
+        "longitude"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "address_1",
+    "foreign_keys": [
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      12
+    ],
+    "table_names": [
+      "student",
+      "direct distance",
+      "city"
+    ],
+    "table_names_original": [
+      "Student",
+      "Direct_distance",
+      "City"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "author id"
+      ],
+      [
+        0,
+        "name"
+      ],
+      [
+        0,
+        "age"
+      ],
+      [
+        0,
+        "gender"
+      ],
+      [
+        1,
+        "press id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "month profits billion"
+      ],
+      [
+        1,
+        "year profits billion"
+      ],
+      [
+        2,
+        "book id"
+      ],
+      [
+        2,
+        "title"
+      ],
+      [
+        2,
+        "book series"
+      ],
+      [
+        2,
+        "author id"
+      ],
+      [
+        2,
+        "press id"
+      ],
+      [
+        2,
+        "sale amount"
+      ],
+      [
+        2,
+        "release date"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Author_ID"
+      ],
+      [
+        0,
+        "Name"
+      ],
+      [
+        0,
+        "Age"
+      ],
+      [
+        0,
+        "Gender"
+      ],
+      [
+        1,
+        "Press_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Month_Profits_billion"
+      ],
+      [
+        1,
+        "Year_Profits_billion"
+      ],
+      [
+        2,
+        "Book_ID"
+      ],
+      [
+        2,
+        "Title"
+      ],
+      [
+        2,
+        "Book_Series"
+      ],
+      [
+        2,
+        "Author_ID"
+      ],
+      [
+        2,
+        "Press_ID"
+      ],
+      [
+        2,
+        "Sale_Amount"
+      ],
+      [
+        2,
+        "Release_date"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "book_press",
+    "foreign_keys": [
+      [
+        13,
+        5
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9
+    ],
+    "table_names": [
+      "author",
+      "press",
+      "book"
+    ],
+    "table_names_original": [
+      "author",
+      "press",
+      "book"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "vehicle id"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "build year"
+      ],
+      [
+        0,
+        "top speed"
+      ],
+      [
+        0,
+        "power"
+      ],
+      [
+        0,
+        "builder"
+      ],
+      [
+        0,
+        "total production"
+      ],
+      [
+        1,
+        "driver id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "citizenship"
+      ],
+      [
+        1,
+        "racing series"
+      ],
+      [
+        2,
+        "driver id"
+      ],
+      [
+        2,
+        "vehicle id"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Vehicle_ID"
+      ],
+      [
+        0,
+        "Model"
+      ],
+      [
+        0,
+        "Build_Year"
+      ],
+      [
+        0,
+        "Top_Speed"
+      ],
+      [
+        0,
+        "Power"
+      ],
+      [
+        0,
+        "Builder"
+      ],
+      [
+        0,
+        "Total_Production"
+      ],
+      [
+        1,
+        "Driver_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Citizenship"
+      ],
+      [
+        1,
+        "Racing_Series"
+      ],
+      [
+        2,
+        "Driver_ID"
+      ],
+      [
+        2,
+        "Vehicle_ID"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "vehicle_driver",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      12
+    ],
+    "table_names": [
+      "vehicle",
+      "driver",
+      "vehicle driver"
+    ],
+    "table_names_original": [
+      "vehicle",
+      "driver",
+      "vehicle_driver"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "headphone id"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "class"
+      ],
+      [
+        0,
+        "driver-matched db"
+      ],
+      [
+        0,
+        "construction"
+      ],
+      [
+        0,
+        "earpads"
+      ],
+      [
+        0,
+        "price"
+      ],
+      [
+        1,
+        "store id"
+      ],
+      [
+        1,
+        "name"
+      ],
+      [
+        1,
+        "neighborhood"
+      ],
+      [
+        1,
+        "parking"
+      ],
+      [
+        1,
+        "date opened"
+      ],
+      [
+        2,
+        "store id"
+      ],
+      [
+        2,
+        "headphone id"
+      ],
+      [
+        2,
+        "quantity"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Headphone_ID"
+      ],
+      [
+        0,
+        "Model"
+      ],
+      [
+        0,
+        "Class"
+      ],
+      [
+        0,
+        "Driver-matched_dB"
+      ],
+      [
+        0,
+        "Construction"
+      ],
+      [
+        0,
+        "Earpads"
+      ],
+      [
+        0,
+        "Price"
+      ],
+      [
+        1,
+        "Store_ID"
+      ],
+      [
+        1,
+        "Name"
+      ],
+      [
+        1,
+        "Neighborhood"
+      ],
+      [
+        1,
+        "Parking"
+      ],
+      [
+        1,
+        "Date_Opened"
+      ],
+      [
+        2,
+        "Store_ID"
+      ],
+      [
+        2,
+        "Headphone_ID"
+      ],
+      [
+        2,
+        "Quantity"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "headphone_store",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      13
+    ],
+    "table_names": [
+      "headphone",
+      "store",
+      "stock"
+    ],
+    "table_names_original": [
+      "headphone",
+      "store",
+      "stock"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "book id"
+      ],
+      [
+        0,
+        "title"
+      ],
+      [
+        0,
+        "type"
+      ],
+      [
+        0,
+        "pages"
+      ],
+      [
+        0,
+        "chapters"
+      ],
+      [
+        0,
+        "audio"
+      ],
+      [
+        0,
+        "release"
+      ],
+      [
+        1,
+        "review id"
+      ],
+      [
+        1,
+        "book id"
+      ],
+      [
+        1,
+        "rating"
+      ],
+      [
+        1,
+        "readers in million"
+      ],
+      [
+        1,
+        "rank"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "Book_ID"
+      ],
+      [
+        0,
+        "Title"
+      ],
+      [
+        0,
+        "Type"
+      ],
+      [
+        0,
+        "Pages"
+      ],
+      [
+        0,
+        "Chapters"
+      ],
+      [
+        0,
+        "Audio"
+      ],
+      [
+        0,
+        "Release"
+      ],
+      [
+        1,
+        "Review_ID"
+      ],
+      [
+        1,
+        "Book_ID"
+      ],
+      [
+        1,
+        "Rating"
+      ],
+      [
+        1,
+        "Readers_in_Million"
+      ],
+      [
+        1,
+        "Rank"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "book_review",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "book",
+      "review"
+    ],
+    "table_names_original": [
+      "book",
+      "review"
+    ]
+  }
+]

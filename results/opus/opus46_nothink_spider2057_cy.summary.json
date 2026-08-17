@@ -1,0 +1,49 @@
+{
+  "run": "opus46_nothink_spider2057_cy",
+  "bench": "spider_welsh",
+  "model": "claude-opus-4-6",
+  "api": "batch",
+  "thinking": "off",
+  "effort": null,
+  "decoding": "temperature_0",
+  "prompt_version": "p1",
+  "notebook_version": "frontier-v1",
+  "evidence_used": false,
+  "max_new_tokens": 512,
+  "query_timeout_s": 30,
+  "n_items": 2057,
+  "excluded_gold_error": 0,
+  "excluded_list": [],
+  "n_scored": 2057,
+  "n_correct": 1594,
+  "n_valid": 2055,
+  "execution_accuracy": 0.7749,
+  "valid_rate": 0.999,
+  "by_hardness": {
+    "easy": {
+      "n": 460,
+      "correct": 416,
+      "acc": 0.9043
+    },
+    "extra": {
+      "n": 325,
+      "correct": 217,
+      "acc": 0.6677
+    },
+    "hard": {
+      "n": 433,
+      "correct": 334,
+      "acc": 0.7714
+    },
+    "medium": {
+      "n": 839,
+      "correct": 627,
+      "acc": 0.7473
+    }
+  },
+  "spend_usd": 4.0371,
+  "stop_reasons": {
+    "end_turn": 2057
+  },
+  "finished_at": "2026-08-06T21:35:48.838850+00:00"
+}

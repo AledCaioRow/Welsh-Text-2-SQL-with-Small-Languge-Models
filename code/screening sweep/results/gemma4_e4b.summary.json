@@ -1,0 +1,48 @@
+{
+ "armid": "gemma4_e4b",
+ "key": "gemma4_e4b",
+ "mode": "direct",
+ "repo_used": "google/gemma-4-E4B-it",
+ "loader": "unsloth",
+ "adapter_base": null,
+ "params_b": 8.0,
+ "precision": "4bit",
+ "gpu": "NVIDIA L4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.5 (eval-v3.2 harness, oom-backoff, adapter-aware, leak-proof cleanup)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "newest Gemma small; Apache+ungated; FT-in-LF pending GO/NO-GO",
+ "welsh": {
+  "execution_accuracy": 0.3859,
+  "valid_sql_rate": 0.8755,
+  "accuracy_by_hardness": {
+   "easy": 0.4727,
+   "extra": 0.2632,
+   "hard": 0.3333,
+   "medium": 0.4124
+  },
+  "med_tokens": 35,
+  "p90_tokens": 89,
+  "med_s_item": 2.862,
+  "truncated": 0,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 4,
+  "batch_size_start": 4
+ },
+ "scored_utc": "2026-07-27T23:45:52.383617Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.38,
+  "from": "new/baseline_sweep/gemma4_e4b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

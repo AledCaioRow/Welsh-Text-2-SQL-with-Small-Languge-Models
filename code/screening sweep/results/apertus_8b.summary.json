@@ -1,0 +1,10 @@
+{
+ "armid": "apertus_8b",
+ "repo_used": "unsloth/Apertus-8B-Instruct-2509-unsloth-bnb-4bit",
+ "loader": "unsloth",
+ "error": "CANARY: canary: no runnable SQL - aborting this arm.",
+ "rescore": {
+  "note": "no items file, arm incomplete, not rescored",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

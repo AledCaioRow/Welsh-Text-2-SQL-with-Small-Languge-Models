@@ -1,0 +1,8 @@
+{
+ "armid": "nemotron3_nano_4b",
+ "error": "LOAD: ImportError('mamba-ssm is required by the Mamba model but cannot be imported')",
+ "rescore": {
+  "note": "no items file, arm incomplete, not rescored",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

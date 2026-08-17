@@ -1,0 +1,4 @@
+run,bench,model,thinking,effort,n_scored,excluded_gold_error,execution_accuracy,valid_rate,spend_usd
+opus46_nothink_bird500,bird,claude-opus-4-6,off,,500,0,0.4840,0.9960,1.80
+opus46_nothink_spider2057_en,spider_english,claude-opus-4-6,off,,2057,0,0.7987,0.9995,3.05
+opus46_nothink_spider2057_cy,spider_welsh,claude-opus-4-6,off,,2057,0,0.7749,0.9990,4.04

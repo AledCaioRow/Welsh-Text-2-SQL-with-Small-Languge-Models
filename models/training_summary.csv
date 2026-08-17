@@ -1,0 +1,14 @@
+run_name,condition,model_id,dose,n_rows,epochs,learning_rate,lora_r,load_in_4bit,train_loss,train_runtime_s,saved_utc,adapter_path,merged_16bit,notebook_version
+Ministral-3-3B-Instruct-2512_english_full_lf,english,unsloth/Ministral-3-3B-Instruct-2512,full,6948,2.0,0.0002,16,True,0.013689696994557616,9689.671,2026-08-04T09:25:06.162832+00:00,Ministral-3-3B-Instruct-2512_english_full_lf/adapter,,train-v3-lf3
+Ministral-3-3B-Instruct-2512_welsh_full_lf,welsh,unsloth/Ministral-3-3B-Instruct-2512,full,6948,2.0,0.0002,16,True,0.01085191247373888,10995.2712,2026-08-04T05:51:55.165112+00:00,Ministral-3-3B-Instruct-2512_welsh_full_lf/adapter,,train-v3-lf3
+Ministral-3-8B-Instruct-2512_english_full_lf,english,unsloth/Ministral-3-8B-Instruct-2512,full,6948,2.0,0.0002,16,True,0.012401104205951386,15684.2331,2026-08-05T01:42:32.087309+00:00,Ministral-3-8B-Instruct-2512_english_full_lf/adapter,,train-v3-lf3
+Ministral-3-8B-Instruct-2512_welsh_full_lf,welsh,unsloth/Ministral-3-8B-Instruct-2512,full,6948,2.0,0.0002,16,True,0.009693514537473474,18909.6135,2026-08-04T19:43:53.607225+00:00,Ministral-3-8B-Instruct-2512_welsh_full_lf/adapter,,train-v3-lf3
+Qwen3.5-4B_english_full_lf,english,unsloth/Qwen3.5-4B,full,6948,2.0,0.0002,16,True,0.028501616222880378,7712.1937,2026-08-04T16:45:23.157738+00:00,Qwen3.5-4B_english_full_lf/adapter,,train-v3-lf3
+Qwen3.5-4B_welsh_full_lf,welsh,unsloth/Qwen3.5-4B,full,6948,2.0,0.0002,16,True,0.08168271676100301,15351.4237,2026-08-04T11:35:50.938648+00:00,Qwen3.5-4B_welsh_full_lf/adapter,,train-v3-lf3
+Qwen3.5-9B_english_full_lf,english,unsloth/Qwen3.5-9B,full,6948,2.0,0.0002,16,True,0.09656419400961681,17909.8032,2026-08-04T04:33:35.439154+00:00,Qwen3.5-9B_english_full_lf/adapter,,train-v3-lf3
+Qwen3.5-9B_welsh_full_lf,welsh,unsloth/Qwen3.5-9B,full,6948,2.0,0.0002,16,True,0.07514798696934148,25303.6125,2026-08-02T06:10:11.559884+00:00,Qwen3.5-9B_welsh_full_lf/adapter,,train-v3-lf3
+gemma-3-12b-it_english_full_lf,english,unsloth/gemma-3-12b-it,full,6948,2.0,0.0002,16,True,0.09662253164415117,21177.3168,2026-08-02T20:27:50.324092+00:00,gemma-3-12b-it_english_full_lf/adapter,,train-v3-lf3
+gemma-3-12b-it_welsh_full_lf,welsh,unsloth/gemma-3-12b-it,full,6948,2.0,0.0002,16,True,0.07838781196859819,23238.3083,2026-08-02T14:32:09.036614+00:00,gemma-3-12b-it_welsh_full_lf/adapter,,train-v3-lf3
+gemma-3-4b-it_english_full_lf,english,unsloth/gemma-3-4b-it,full,6948,2.0,0.0002,16,True,0.09057024988947035,14576.0077,2026-08-03T04:51:18.551457+00:00,gemma-3-4b-it_english_full_lf/adapter,,train-v3-lf3
+gemma-3-4b-it_welsh_full_lf,welsh,unsloth/gemma-3-4b-it,full,6948,2.0,0.0002,16,True,0.1089309345592152,15358.9555,2026-08-03T00:46:01.638741+00:00,gemma-3-4b-it_welsh_full_lf/adapter,,train-v3-lf3
+Qwen3.5-4B_welsh_full_lf_s3408,welsh,unsloth/Qwen3.5-4B,full,6948,2.0,0.0002,16,True,0.08111574092689125,15209.53,2026-08-06T21:41:23.328183+00:00,Qwen3.5-4B_welsh_full_lf_s3408/adapter,,seedvar-train-v3-lf3

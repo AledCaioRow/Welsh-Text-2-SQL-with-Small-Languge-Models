@@ -1,0 +1,8 @@
+BIRD_RUN.ipynb block report, written 2026-08-06T17:22:29.255548+00:00
+gemma3_12b:
+  base evals: bird: done (unsloth_gemma-3-12b-it_bird500_4bit)
+  train english: skip (EVAL_ONLY: bird runner never trains)
+  eval english adapter: bird: done (gemma-3-12b-it_english_full_lf_bird500)
+  train welsh: skip (EVAL_ONLY: bird runner never trains)
+  eval welsh adapter: bird: done (gemma-3-12b-it_welsh_full_lf_bird500)
+ALL CLEAN

@@ -1,0 +1,6 @@
+{
+ "armid": "falcon_h1_3b",
+ "repo_used": "unsloth/Falcon-H1-3B-Instruct",
+ "loader": "unsloth",
+ "error": "RUN: RuntimeError('The expanded size of the tensor (224) must match the existing size (217) at non-singleton dimension 3.  Target sizes: [8, 10, 8, 224].  Tensor sizes: [8, 1, 1, 217]')"
+}

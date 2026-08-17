@@ -1,0 +1,29 @@
+armid,error,key,mode,params_b,cy_acc,en_acc,cy_valid,med_tok_cy,s_item,verdict,proj_eval_cu,proj_train_cu
+gemma3_12b,,gemma3_12b,direct,12.2,0.6349,,0.9046,36.0,13.177,welsh-capable,101.0,75
+qwen35_9b,,qwen35_9b,direct,9.0,0.5975,,0.8963,43.0,2.925,welsh-capable,22.0,55
+qwen35_9b@think,,qwen35_9b,think,9.0,0.5436,,0.6888,1280.0,42.052,welsh-capable,321.0,55
+qwen35_4b@think,,qwen35_4b,think,4.7,0.5311,,0.7635,1280.0,53.78,welsh-capable,411.0,35
+glm4_9b,,glm4_9b,direct,9.4,0.527,,0.8963,38.0,1.995,welsh-capable,15.0,75
+ministral3_8b,,ministral3_8b,direct,8.9,0.5228,,0.9336,50.0,8.074,welsh-capable,62.0,55
+qwen35_4b,,qwen35_4b,direct,4.7,0.5145,,0.917,47.0,1.781,welsh-capable,14.0,35
+qwen3_8b@think,,qwen3_8b,think,8.2,0.5104,,0.6971,745.0,74.717,welsh-capable,570.0,55
+llama31_8b,,llama31_8b,direct,8.0,0.4979,,0.8838,36.0,2.833,welsh-capable,22.0,55
+qwen3_8b,,qwen3_8b,direct,8.2,0.4772,,0.9253,38.0,2.945,welsh-capable,22.0,55
+gemma4_12b,,gemma4_12b,direct,12.0,0.444,,0.8963,28.0,3.243,welsh-capable,25.0,75
+gemma4_e4b,,gemma4_e4b,direct,8.0,0.3859,,0.8755,35.0,2.862,welsh-capable,22.0,55
+qwen3_4b,,qwen3_4b,direct,4.0,0.3776,,0.8755,48.0,1.987,welsh-capable,15.0,35
+gemma3_4b,,gemma3_4b,direct,4.3,0.3693,,0.8216,40.0,4.725,welsh-capable,36.0,35
+ministral3_3b,,ministral3_3b,direct,3.8,0.3195,,0.8133,68.0,3.679,welsh-capable,28.0,35
+falcon3_7b,,falcon3_7b,direct,7.5,0.3029,,0.8963,52.0,3.676,welsh-capable,28.0,55
+llama32_3b,,llama32_3b,direct,3.2,0.2614,,0.7801,36.0,1.498,welsh-capable,11.0,35
+qwen25_coder_3b,,qwen25_coder_3b,direct,3.1,0.2282,,0.7842,59.0,1.939,welsh-capable,15.0,35
+qwen3_4b_think@think,,qwen3_4b_think,think,4.0,0.1992,,0.2739,1280.0,46.577,welsh-capable,356.0,35
+seed_coder_8b,,seed_coder_8b,direct,8.25,0.1743,,0.9004,65.0,2.013,welsh-capable,15.0,55
+smollm3_3b,,smollm3_3b,direct,3.1,0.1618,,0.9253,32.0,1.65,welsh-capable,13.0,35
+smollm3_3b@think,,smollm3_3b,think,3.1,0.1494,,0.5643,637.0,50.203,FLAG (rescue zone),383.0,35
+phi4_mini,,phi4_mini,direct,3.8,0.1286,,0.5436,67.0,1.902,FLAG (rescue zone),15.0,35
+eurollm_9b_cy_sft,,eurollm_9b_cy_sft,direct,9.15,0.1162,,0.4896,102.0,9.974,FLAG (rescue zone),76.0,75
+eurollm_9b,,eurollm_9b,direct,9.15,0.112,,0.5934,95.0,11.13,FLAG (rescue zone),85.0,75
+olmo3_7b,,olmo3_7b,direct,7.3,0.0705,,0.4979,42.0,4.451,FLAG (rescue zone),34.0,55
+salamandra_7b,,salamandra_7b,direct,7.8,0.029,,0.2282,17.0,2.483,EXCLUDE (welsh floor),19.0,55
+salamandra_2b,,salamandra_2b,direct,2.25,0.0,,0.0996,15.0,0.57,EXCLUDE (welsh floor),4.0,35

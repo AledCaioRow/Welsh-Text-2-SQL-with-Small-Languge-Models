@@ -1,0 +1,46 @@
+{
+ "armid": "smollm3_3b",
+ "key": "smollm3_3b",
+ "mode": "direct",
+ "repo_used": "unsloth/SmolLM3-3B",
+ "loader": "unsloth",
+ "params_b": 3.1,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.1 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "fully open recipe; /no_think",
+ "welsh": {
+  "execution_accuracy": 0.1618,
+  "valid_sql_rate": 0.9253,
+  "accuracy_by_hardness": {
+   "easy": 0.2545,
+   "extra": 0.0789,
+   "hard": 0.1176,
+   "medium": 0.1649
+  },
+  "med_tokens": 32,
+  "p90_tokens": 69,
+  "med_s_item": 1.65,
+  "truncated": 2,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "scored_utc": "2026-07-23T01:37:28.852705Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.164,
+  "from": "new/baseline_sweep/smollm3_3b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

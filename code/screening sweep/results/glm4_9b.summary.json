@@ -1,0 +1,42 @@
+{
+ "armid": "glm4_9b",
+ "key": "glm4_9b",
+ "mode": "direct",
+ "repo_used": "zai-org/GLM-4-9B-0414",
+ "loader": "unsloth",
+ "adapter_base": null,
+ "params_b": 9.4,
+ "precision": "4bit",
+ "gpu": "NVIDIA L4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v2.0 (eval-v3.2 harness, oom-backoff, adapter-aware, leak-proof cleanup, v1-data-pin)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "strong general 9B, MIT",
+ "welsh": {
+  "execution_accuracy": 0.527,
+  "valid_sql_rate": 0.8963,
+  "accuracy_by_hardness": {
+   "easy": 0.6909,
+   "extra": 0.3421,
+   "hard": 0.4118,
+   "medium": 0.567
+  },
+  "med_tokens": 38,
+  "p90_tokens": 95,
+  "med_s_item": 1.995,
+  "truncated": 0,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 4,
+  "batch_size_start": 4
+ },
+ "scored_utc": "2026-07-31T09:49:32.294261Z"
+}

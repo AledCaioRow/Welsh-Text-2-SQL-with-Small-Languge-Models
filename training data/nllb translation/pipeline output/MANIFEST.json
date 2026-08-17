@@ -1,0 +1,79 @@
+{
+  "pipeline": "spider_train_cy all-in-one MT localization",
+  "created_utc": "2026-07-14T19:57:30.887539+00:00",
+  "seed": 3407,
+  "model": "facebook/nllb-200-distilled-1.3B",
+  "model_revision": "main (direct curl download)",
+  "include_train_others": false,
+  "value_convention": "DB string values are WELSH DATA: translatable literals get one Welsh form applied mechanically to SQL literal + DB cells + question; kept-English values are flagged by reason in values.csv (kept_like_pattern / kept_code / kept_nonalpha / kept_long_title / kept_loanword_or_name / kept_collision / kept_mt_failed); execution gate compares results through the value map",
+  "db_naming": "cy_database folders + sqlite files use manually curated Welsh names from db_id_cy.json; db_id stays the English join key in all data files (matches the Welsh test benchmark, which also keeps English db_ids)",
+  "reserved_identifier_fallbacks": "columns named from/end ARE renamed in schema+DB (no gold query references them; execution gate verifies)",
+  "counts": {
+    "input_rows": 7000,
+    "execution_ok": 6991,
+    "source_broken_excluded": 3,
+    "tie_ambiguous_excluded": 2,
+    "mt_dropped": 43,
+    "final_rows": 6948,
+    "hardness": {
+      "medium": 3161,
+      "easy": 1679,
+      "hard": 1216,
+      "extra": 892
+    }
+  },
+  "audit": {
+    "rows": 6948,
+    "literal_preservation": 0.9876,
+    "rows_with_literals": 1936,
+    "number_preservation": 1.0,
+    "rows_with_numbers": 1067,
+    "value_tri_consistency": 0.9806,
+    "translated_value_mentions": 981,
+    "value_decisions": {
+      "kept_loanword_or_name": 369,
+      "kept_like_pattern": 92,
+      "kept_like_scanned_column": 94,
+      "translate": 391,
+      "kept_code": 106,
+      "kept_long_title": 6,
+      "kept_collision": 2,
+      "kept_mt_failed": 1,
+      "kept_nonalpha": 4
+    },
+    "lexicon_alignment": 0.8193,
+    "alignment_mentions": 14486,
+    "cap_hits": 0
+  },
+  "gates": {
+    "G1_complete_rows": true,
+    "G2_execution_equivalence_value_mapped": true,
+    "G3_drop_rate": true,
+    "G4_value_number_preservation": false,
+    "G5_finetune_files": true,
+    "G6_value_tri_consistency": false
+  },
+  "finetune_sets": {
+    "1k": {
+      "rows": 1000,
+      "cy_sha256": "e978cb0cb1f8222c43cd3e65e588fb9dec57091de9f99ae0b98b07b53a40c09e",
+      "en_sha256": "58683d98144537a056f26d7cbbcd7a86476a614df38fd9ef8276bb97e1bc88f7"
+    },
+    "2k": {
+      "rows": 2000,
+      "cy_sha256": "4e44471f988694ec057a58deef01fd5aa7db81a970fbd1440de71d2ed133e3eb",
+      "en_sha256": "3974b92548c9fd03ca6c093f9a61e93b0270b47bc6c7c44aacbf6ce68760ccc4"
+    },
+    "4k": {
+      "rows": 4000,
+      "cy_sha256": "65603d6a07939b1653e70fbd4e136ac5d8a46bcb0a9b3e1b2cba5a1fc80eff7a",
+      "en_sha256": "35c2fdd24b23186d45833c0fea660a8ff4a9bba01670bddd508c8cc0f351ae4a"
+    },
+    "6948": {
+      "rows": 6948,
+      "cy_sha256": "2ace2c4216562d39e303f5c39d13b59a2b7d804cc7e96ad683d0aebc2cafc02f",
+      "en_sha256": "7501e0f48233635aeb9a9eb7c927a7bf0fa50ac50d275266defbb5ffda269cf7"
+    }
+  },
+  "extension_note": "Add datasets via DATASETS in Cell 3 (needs data json + tables.json + sqlite dir)."
+}

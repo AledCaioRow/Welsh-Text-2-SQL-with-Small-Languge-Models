@@ -1,0 +1,16 @@
+TRANSFER_qwen35.ipynb block report, written 2026-08-05T20:37:40.985958+00:00
+qwen35_9b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (Qwen3.5-9B_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (Qwen3.5-9B_english_full_lf_welsh)
+qwen35_4b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (Qwen3.5-4B_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (Qwen3.5-4B_english_full_lf_welsh)
+ALL CLEAN

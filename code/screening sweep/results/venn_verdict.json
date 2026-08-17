@@ -1,0 +1,35 @@
+{
+ "rule": "exclude cy<0.05; flag cy<0.15; sql-capable en>=0.3",
+ "intersection": [
+  "gemma3_12b",
+  "qwen35_9b",
+  "qwen35_9b@think",
+  "qwen35_4b@think",
+  "glm4_9b",
+  "ministral3_8b",
+  "qwen35_4b",
+  "qwen3_8b@think",
+  "llama31_8b",
+  "qwen3_8b",
+  "gemma4_12b",
+  "gemma4_e4b",
+  "qwen3_4b",
+  "gemma3_4b",
+  "ministral3_3b",
+  "falcon3_7b",
+  "llama32_3b",
+  "qwen25_coder_3b",
+  "qwen3_4b_think@think",
+  "seed_coder_8b",
+  "smollm3_3b",
+  "smollm3_3b@think",
+  "phi4_mini",
+  "eurollm_9b_cy_sft",
+  "eurollm_9b",
+  "olmo3_7b"
+ ],
+ "excluded": [
+  "salamandra_7b",
+  "salamandra_2b"
+ ]
+}

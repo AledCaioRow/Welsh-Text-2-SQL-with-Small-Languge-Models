@@ -1,0 +1,16 @@
+TRANSFER_gemma3.ipynb block report, written 2026-08-06T09:23:36.063295+00:00
+gemma3_12b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (gemma-3-12b-it_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (gemma-3-12b-it_english_full_lf_welsh)
+gemma3_4b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (gemma-3-4b-it_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (gemma-3-4b-it_english_full_lf_welsh)
+ALL CLEAN

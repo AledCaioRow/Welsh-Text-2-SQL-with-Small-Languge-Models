@@ -1,0 +1,16 @@
+RUN_ministral3.ipynb block report, written 2026-08-05T02:57:28.279590+00:00
+ministral3_8b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: trained (loss 0.0097)
+  eval welsh adapter: welsh: done (Ministral-3-8B-Instruct-2512_welsh_full_lf_welsh)
+  train english: trained (loss 0.0124)
+  eval english adapter: english: done (Ministral-3-8B-Instruct-2512_english_full_lf_english)
+ministral3_3b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (already has training_summary.json)
+  eval welsh adapter: welsh: skip (already evaluated)
+  train english: skip (already has training_summary.json)
+  eval english adapter: english: skip (already evaluated)
+ALL CLEAN

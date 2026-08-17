@@ -1,0 +1,46 @@
+{
+ "armid": "gemma3_4b",
+ "key": "gemma3_4b",
+ "mode": "direct",
+ "repo_used": "unsloth/gemma-3-4b-it",
+ "loader": "unsloth",
+ "params_b": 4.3,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.2 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "prior baseline en .642 / cy .391",
+ "welsh": {
+  "execution_accuracy": 0.3693,
+  "valid_sql_rate": 0.8216,
+  "accuracy_by_hardness": {
+   "easy": 0.4364,
+   "extra": 0.2632,
+   "hard": 0.3529,
+   "medium": 0.3814
+  },
+  "med_tokens": 40,
+  "p90_tokens": 90,
+  "med_s_item": 4.725,
+  "truncated": 0,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "scored_utc": "2026-07-23T14:35:30.159391Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.36,
+  "from": "new/baseline_sweep/gemma3_4b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

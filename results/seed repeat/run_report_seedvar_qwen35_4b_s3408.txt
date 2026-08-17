@@ -1,0 +1,17 @@
+SEED_qwen35_4b_welsh_s3408.ipynb block report, written 2026-08-06T22:47:00.339393+00:00
+s3408:
+  train welsh s3408: trained (loss 0.0811)
+  eval s3408 adapter: welsh: done (Qwen3.5-4B_welsh_full_lf_s3408_welsh)
+
+seed variance, qwen35_4b welsh (execution accuracy, 2057-item welsh benchmark):
+  seed 3407: EX 0.7078  valid 0.9684  train loss 0.0817  (canonical banked run)
+  seed 3408: EX 0.7297  valid 0.9703  train loss 0.0811
+  still to land: seed(s) 3409 (sibling notebook not finished yet; rerun this one afterwards to reprint the full section)
+  n 2  mean 0.7188  sd 0.0155  range 0.0219 (0.7078 to 0.7297)
+  easy   mean 0.8750  sd 0.0323
+  medium mean 0.7288  sd 0.0194
+  hard   mean 0.6513  sd 0.0163
+  extra  mean 0.5615  sd 0.0196
+  items flipping between seed 3407 and seed 3408: 229 of 2057
+
+ALL CLEAN

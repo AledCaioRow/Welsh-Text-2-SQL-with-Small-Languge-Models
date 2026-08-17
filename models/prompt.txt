@@ -1,0 +1,22 @@
+The prompt every model saw. It never changed. This is prompt version p1.
+
+Instruction line (sha256 of this line, first 16 hex characters: c7e8631a429b9e8e):
+
+You are a text-to-SQL system. Given a database schema and a question, write one valid SQLite query that answers the question. Output only the SQL query, with no explanation and no markdown.
+
+Full prompt as sent, for one item:
+
+<instruction line>
+
+### Database schema:
+<CREATE TABLE statements for every table in the database, built from test_tables.json>
+
+### Question:
+<the question, English or Welsh>
+
+### SQL:
+
+The Welsh condition used the same instruction with a Welsh schema and a Welsh question,
+so the instruction was the only English text in a Welsh prompt. Every result file
+records the instruction hash as instruction_sha256, and the eval notebooks stop if it
+does not match. results/figures/fig_F3_2.png shows one real prompt in full.

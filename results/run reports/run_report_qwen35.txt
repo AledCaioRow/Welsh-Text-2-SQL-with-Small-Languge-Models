@@ -1,0 +1,16 @@
+RUN_qwen35.ipynb block report, written 2026-08-04T17:45:33.895003+00:00
+qwen35_9b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (already has training_summary.json)
+  eval welsh adapter: welsh: skip (already evaluated)
+  train english: skip (already has training_summary.json)
+  eval english adapter: english: skip (already evaluated)
+qwen35_4b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (already has training_summary.json)
+  eval welsh adapter: welsh: skip (already evaluated)
+  train english: trained (loss 0.0285)
+  eval english adapter: english: done (Qwen3.5-4B_english_full_lf_english)
+ALL CLEAN

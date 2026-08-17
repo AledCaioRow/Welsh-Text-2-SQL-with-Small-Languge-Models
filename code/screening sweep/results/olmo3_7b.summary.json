@@ -1,0 +1,47 @@
+{
+ "armid": "olmo3_7b",
+ "key": "olmo3_7b",
+ "mode": "direct",
+ "repo_used": "allenai/Olmo-3-7B-Instruct",
+ "loader": "unsloth",
+ "params_b": 7.3,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.3 (eval-v3.2 harness, oom-backoff)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "fully open lab, Nov 2025",
+ "welsh": {
+  "execution_accuracy": 0.0705,
+  "valid_sql_rate": 0.4979,
+  "accuracy_by_hardness": {
+   "easy": 0.1273,
+   "extra": 0.0,
+   "hard": 0.0196,
+   "medium": 0.0928
+  },
+  "med_tokens": 42,
+  "p90_tokens": 87,
+  "med_s_item": 4.451,
+  "truncated": 1,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 4,
+  "batch_size_start": 4
+ },
+ "scored_utc": "2026-07-25T01:23:38.045604Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.068,
+  "from": "new/baseline_sweep/olmo3_7b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

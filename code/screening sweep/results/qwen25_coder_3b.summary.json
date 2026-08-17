@@ -1,0 +1,46 @@
+{
+ "armid": "qwen25_coder_3b",
+ "key": "qwen25_coder_3b",
+ "mode": "direct",
+ "repo_used": "unsloth/Qwen2.5-Coder-3B-Instruct",
+ "loader": "unsloth",
+ "params_b": 3.1,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.1 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "SQL-specialist; qwen-research licence (academic ok)",
+ "welsh": {
+  "execution_accuracy": 0.2282,
+  "valid_sql_rate": 0.7842,
+  "accuracy_by_hardness": {
+   "easy": 0.2727,
+   "extra": 0.1316,
+   "hard": 0.2745,
+   "medium": 0.2165
+  },
+  "med_tokens": 59,
+  "p90_tokens": 93,
+  "med_s_item": 1.939,
+  "truncated": 1,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "scored_utc": "2026-07-22T23:32:53.798485Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.224,
+  "from": "new/baseline_sweep/qwen25_coder_3b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.session_lock
+.session_lock*
+*.gsheet
+*.gdoc
+code/localiser/packages/
+code/localiser/applied/
+code/localiser/assembled/

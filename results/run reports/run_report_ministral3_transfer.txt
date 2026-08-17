@@ -1,0 +1,16 @@
+TRANSFER_ministral3.ipynb block report, written 2026-08-05T19:29:32.978950+00:00
+ministral3_8b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (Ministral-3-8B-Instruct-2512_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (Ministral-3-8B-Instruct-2512_english_full_lf_welsh)
+ministral3_3b:
+  base evals: welsh: skip (already evaluated)
+  base evals: english: skip (already evaluated)
+  train welsh: skip (EVAL_ONLY: transfer runner never trains)
+  eval welsh adapter: english: done (Ministral-3-3B-Instruct-2512_welsh_full_lf_english)
+  train english: skip (EVAL_ONLY: transfer runner never trains)
+  eval english adapter: welsh: done (Ministral-3-3B-Instruct-2512_english_full_lf_welsh)
+ALL CLEAN

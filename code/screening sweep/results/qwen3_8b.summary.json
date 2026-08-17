@@ -1,0 +1,46 @@
+{
+ "armid": "qwen3_8b",
+ "key": "qwen3_8b",
+ "mode": "direct",
+ "repo_used": "unsloth/Qwen3-8B",
+ "loader": "unsloth",
+ "params_b": 8.2,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.1 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "Qwen scale arm, no-think mode",
+ "welsh": {
+  "execution_accuracy": 0.4772,
+  "valid_sql_rate": 0.9253,
+  "accuracy_by_hardness": {
+   "easy": 0.6182,
+   "extra": 0.3158,
+   "hard": 0.451,
+   "medium": 0.4742
+  },
+  "med_tokens": 38,
+  "p90_tokens": 89,
+  "med_s_item": 2.945,
+  "truncated": 1,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "scored_utc": "2026-07-22T14:36:39.609680Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.476,
+  "from": "new/baseline_sweep/qwen3_8b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

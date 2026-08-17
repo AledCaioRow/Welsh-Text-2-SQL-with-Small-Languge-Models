@@ -1,0 +1,7 @@
+# The localiser
+
+The small browser tool the Welsh benchmark was checked and finished in. It shows one Spider database at a time, English on the left and Welsh on the right, in three tabs: the database rows, the questions and the gold SQL. Click any word and it lists every place that word appears across the three, so a term can be settled everywhere it lives and nothing is renamed in bulk. No suggested translations, no apply-to-all.
+
+The tool only records decisions; the scripts do the writing, and nothing is written in place. wl_extract.py builds one work package per database from the English and Welsh test sets in ../../benchmark. wl_apply.py takes the export the tool downloads and writes a new copy of that database, its questions and its gold SQL into applied/ (it refuses if the benchmark files have changed since the export). wl_verify.py is the check: it runs every gold query on the English database and on the new Welsh one, maps the Welsh rows back through the value map, and compares; a database is accepted only if this passes. wl_assemble.py overlays every applied database on the Welsh test set to give a complete new one.
+
+To open it: run extract.bat (or python wl_extract.py) once to build the packages, then serve.bat (or python -m http.server 8123 in this folder), which starts a local web server on port 8123 and opens the page. Needs Python 3 and nothing else. The comments in the code refer to a design brief that is not included.

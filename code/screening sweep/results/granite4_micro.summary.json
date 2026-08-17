@@ -1,0 +1,10 @@
+{
+ "armid": "granite4_micro",
+ "repo_used": "unsloth/granite-4.0-micro",
+ "loader": "unsloth",
+ "error": "RUN: ValueError('`has_previous_state` can only be called on LinearAttention layers, and the current Cache seem to only contain Attention layers.')",
+ "rescore": {
+  "note": "no items file, arm incomplete, not rescored",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

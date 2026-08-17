@@ -1,0 +1,9020 @@
+[
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw cynnyrch"
+      ],
+      [
+        0,
+        "pwysau"
+      ],
+      [
+        0,
+        "pris"
+      ],
+      [
+        0,
+        "deunydd"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "rhagras"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cenedl"
+      ],
+      [
+        1,
+        "canlyniad"
+      ],
+      [
+        2,
+        "id beiciwr"
+      ],
+      [
+        2,
+        "id beic"
+      ],
+      [
+        2,
+        "blwyddyn brynu"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw_cynnyrch"
+      ],
+      [
+        0,
+        "pwysau"
+      ],
+      [
+        0,
+        "pris"
+      ],
+      [
+        0,
+        "deunydd"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "rhagras"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cenedl"
+      ],
+      [
+        1,
+        "canlyniad"
+      ],
+      [
+        2,
+        "id_beiciwr"
+      ],
+      [
+        2,
+        "id_beic"
+      ],
+      [
+        2,
+        "blwyddyn_brynu"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "rasio_beiciau",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      11
+    ],
+    "table_names": [
+      "beic",
+      "beiciwr",
+      "beicwyr yn berchen ar feiciau"
+    ],
+    "table_names_original": [
+      "beic",
+      "beiciwr",
+      "beicwyr_yn_berchen_ar_feiciau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cwsmer"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cenedligrwydd"
+      ],
+      [
+        0,
+        "credyd cerdyn"
+      ],
+      [
+        0,
+        "lefel aelodaeth"
+      ],
+      [
+        1,
+        "id cangen"
+      ],
+      [
+        1,
+        "rheolwr"
+      ],
+      [
+        1,
+        "blynyddoedd ar agor"
+      ],
+      [
+        1,
+        "lleoliad y swyddfa"
+      ],
+      [
+        2,
+        "id cwsmer"
+      ],
+      [
+        2,
+        "id cangen"
+      ],
+      [
+        2,
+        "enw saig"
+      ],
+      [
+        2,
+        "maint"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cwsmer"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cenedligrwydd"
+      ],
+      [
+        0,
+        "credyd_cerdyn"
+      ],
+      [
+        0,
+        "lefel_aelodaeth"
+      ],
+      [
+        1,
+        "id_cangen"
+      ],
+      [
+        1,
+        "rheolwr"
+      ],
+      [
+        1,
+        "blynyddoedd_ar_agor"
+      ],
+      [
+        1,
+        "lleoliad_y_swyddfa"
+      ],
+      [
+        2,
+        "id_cwsmer"
+      ],
+      [
+        2,
+        "id_cangen"
+      ],
+      [
+        2,
+        "enw_saig"
+      ],
+      [
+        2,
+        "maint"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "biliau_bwyty",
+    "foreign_keys": [
+      [
+        11,
+        6
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      10
+    ],
+    "table_names": [
+      "cwsmer",
+      "cangen",
+      "archeb cwsmer"
+    ],
+    "table_names_original": [
+      "cwsmer",
+      "cangen",
+      "archeb_cwsmer"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod categori oedran"
+      ],
+      [
+        0,
+        "disgrifiad categori oedran"
+      ],
+      [
+        1,
+        "cod math eiddo"
+      ],
+      [
+        1,
+        "disgrifiad math eiddo"
+      ],
+      [
+        2,
+        "cod math ystafell"
+      ],
+      [
+        2,
+        "disgrifiad math ystafell"
+      ],
+      [
+        3,
+        "cod categori defnyddiwr"
+      ],
+      [
+        3,
+        "disgrifiad categori defnyddiwr"
+      ],
+      [
+        4,
+        "id cyfeiriad"
+      ],
+      [
+        4,
+        "llinell 1 rhif adeilad"
+      ],
+      [
+        4,
+        "llinell 2 rhif stryd"
+      ],
+      [
+        4,
+        "llinell 3 ardal lleoliad"
+      ],
+      [
+        4,
+        "tref dinas"
+      ],
+      [
+        4,
+        "cod post zip"
+      ],
+      [
+        4,
+        "sir talaith rhanbarth"
+      ],
+      [
+        4,
+        "gwlad"
+      ],
+      [
+        4,
+        "manylion cyfeiriad eraill"
+      ],
+      [
+        5,
+        "id nodwedd"
+      ],
+      [
+        5,
+        "enw nodwedd"
+      ],
+      [
+        5,
+        "disgrifiad nodwedd"
+      ],
+      [
+        6,
+        "id defnyddiwr"
+      ],
+      [
+        6,
+        "cod categori oedran"
+      ],
+      [
+        6,
+        "cod categori defnyddiwr"
+      ],
+      [
+        6,
+        "id cyfeiriad defnyddiwr"
+      ],
+      [
+        6,
+        "yn brynwr"
+      ],
+      [
+        6,
+        "yn werthwr"
+      ],
+      [
+        6,
+        "enw mewngofnodi"
+      ],
+      [
+        6,
+        "cyfrinair"
+      ],
+      [
+        6,
+        "dyddiad cofrestru"
+      ],
+      [
+        6,
+        "enw cyntaf"
+      ],
+      [
+        6,
+        "enw canol"
+      ],
+      [
+        6,
+        "cyfenw"
+      ],
+      [
+        6,
+        "manylion defnyddiwr eraill"
+      ],
+      [
+        7,
+        "id eiddo"
+      ],
+      [
+        7,
+        "id cyfeiriad eiddo"
+      ],
+      [
+        7,
+        "id defnyddiwr perchennog"
+      ],
+      [
+        7,
+        "cod math eiddo"
+      ],
+      [
+        7,
+        "dyddiad ar y farchnad"
+      ],
+      [
+        7,
+        "dyddiad oddi ar y farchnad"
+      ],
+      [
+        7,
+        "enw eiddo"
+      ],
+      [
+        7,
+        "disgrifiad eiddo"
+      ],
+      [
+        7,
+        "garej ie na"
+      ],
+      [
+        7,
+        "mannau parcio"
+      ],
+      [
+        7,
+        "nifer ystafelloedd"
+      ],
+      [
+        7,
+        "pris gofynnol gwerthwr"
+      ],
+      [
+        7,
+        "pris isaf"
+      ],
+      [
+        7,
+        "pris uchaf"
+      ],
+      [
+        7,
+        "manylion eiddo eraill"
+      ],
+      [
+        8,
+        "id eiddo"
+      ],
+      [
+        8,
+        "id nodwedd"
+      ],
+      [
+        8,
+        "gwerth nodwedd"
+      ],
+      [
+        8,
+        "disgrifiad nodwedd eiddo"
+      ],
+      [
+        9,
+        "id eiddo"
+      ],
+      [
+        9,
+        "dilyniant llun"
+      ],
+      [
+        9,
+        "teitl llun"
+      ],
+      [
+        9,
+        "disgrifiad llun"
+      ],
+      [
+        9,
+        "enw ffeil llun"
+      ],
+      [
+        10,
+        "id eiddo"
+      ],
+      [
+        10,
+        "rhif ystafell"
+      ],
+      [
+        10,
+        "cod math ystafell"
+      ],
+      [
+        10,
+        "maint ystafell"
+      ],
+      [
+        10,
+        "manylion ystafell eraill"
+      ],
+      [
+        11,
+        "id defnyddiwr"
+      ],
+      [
+        11,
+        "id eiddo"
+      ],
+      [
+        11,
+        "stamp dyddiad"
+      ],
+      [
+        12,
+        "id defnyddiwr"
+      ],
+      [
+        12,
+        "dilyniant chwilio"
+      ],
+      [
+        12,
+        "dyddiad ac amser chwilio"
+      ],
+      [
+        12,
+        "llinyn chwilio"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod_categori_oedran"
+      ],
+      [
+        0,
+        "disgrifiad_categori_oedran"
+      ],
+      [
+        1,
+        "cod_math_eiddo"
+      ],
+      [
+        1,
+        "disgrifiad_math_eiddo"
+      ],
+      [
+        2,
+        "cod_math_ystafell"
+      ],
+      [
+        2,
+        "disgrifiad_math_ystafell"
+      ],
+      [
+        3,
+        "cod_categori_defnyddiwr"
+      ],
+      [
+        3,
+        "disgrifiad_categori_defnyddiwr"
+      ],
+      [
+        4,
+        "id_cyfeiriad"
+      ],
+      [
+        4,
+        "llinell_1_rhif_adeilad"
+      ],
+      [
+        4,
+        "llinell_2_rhif_stryd"
+      ],
+      [
+        4,
+        "llinell_3_ardal_lleoliad"
+      ],
+      [
+        4,
+        "tref_dinas"
+      ],
+      [
+        4,
+        "cod_post_zip"
+      ],
+      [
+        4,
+        "sir_talaith_rhanbarth"
+      ],
+      [
+        4,
+        "gwlad"
+      ],
+      [
+        4,
+        "manylion_cyfeiriad_eraill"
+      ],
+      [
+        5,
+        "id_nodwedd"
+      ],
+      [
+        5,
+        "enw_nodwedd"
+      ],
+      [
+        5,
+        "disgrifiad_nodwedd"
+      ],
+      [
+        6,
+        "id_defnyddiwr"
+      ],
+      [
+        6,
+        "cod_categori_oedran"
+      ],
+      [
+        6,
+        "cod_categori_defnyddiwr"
+      ],
+      [
+        6,
+        "id_cyfeiriad_defnyddiwr"
+      ],
+      [
+        6,
+        "yn_brynwr"
+      ],
+      [
+        6,
+        "yn_werthwr"
+      ],
+      [
+        6,
+        "enw_mewngofnodi"
+      ],
+      [
+        6,
+        "cyfrinair"
+      ],
+      [
+        6,
+        "dyddiad_cofrestru"
+      ],
+      [
+        6,
+        "enw_cyntaf"
+      ],
+      [
+        6,
+        "enw_canol"
+      ],
+      [
+        6,
+        "cyfenw"
+      ],
+      [
+        6,
+        "manylion_defnyddiwr_eraill"
+      ],
+      [
+        7,
+        "id_eiddo"
+      ],
+      [
+        7,
+        "id_cyfeiriad_eiddo"
+      ],
+      [
+        7,
+        "id_defnyddiwr_perchennog"
+      ],
+      [
+        7,
+        "cod_math_eiddo"
+      ],
+      [
+        7,
+        "dyddiad_ar_y_farchnad"
+      ],
+      [
+        7,
+        "dyddiad_oddi_ar_y_farchnad"
+      ],
+      [
+        7,
+        "enw_eiddo"
+      ],
+      [
+        7,
+        "disgrifiad_eiddo"
+      ],
+      [
+        7,
+        "garej_ie_na"
+      ],
+      [
+        7,
+        "mannau_parcio"
+      ],
+      [
+        7,
+        "nifer_ystafelloedd"
+      ],
+      [
+        7,
+        "pris_gofynnol_gwerthwr"
+      ],
+      [
+        7,
+        "pris_isaf"
+      ],
+      [
+        7,
+        "pris_uchaf"
+      ],
+      [
+        7,
+        "manylion_eiddo_eraill"
+      ],
+      [
+        8,
+        "id_eiddo"
+      ],
+      [
+        8,
+        "id_nodwedd"
+      ],
+      [
+        8,
+        "gwerth_nodwedd"
+      ],
+      [
+        8,
+        "disgrifiad_nodwedd_eiddo"
+      ],
+      [
+        9,
+        "id_eiddo"
+      ],
+      [
+        9,
+        "dilyniant_llun"
+      ],
+      [
+        9,
+        "teitl_llun"
+      ],
+      [
+        9,
+        "disgrifiad_llun"
+      ],
+      [
+        9,
+        "enw_ffeil_llun"
+      ],
+      [
+        10,
+        "id_eiddo"
+      ],
+      [
+        10,
+        "rhif_ystafell"
+      ],
+      [
+        10,
+        "cod_math_ystafell"
+      ],
+      [
+        10,
+        "maint_ystafell"
+      ],
+      [
+        10,
+        "manylion_ystafell_eraill"
+      ],
+      [
+        11,
+        "id_defnyddiwr"
+      ],
+      [
+        11,
+        "id_eiddo"
+      ],
+      [
+        11,
+        "stamp_dyddiad"
+      ],
+      [
+        12,
+        "id_defnyddiwr"
+      ],
+      [
+        12,
+        "dilyniant_chwilio"
+      ],
+      [
+        12,
+        "dyddiad_ac_amser_chwilio"
+      ],
+      [
+        12,
+        "llinyn_chwilio"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "time",
+      "text"
+    ],
+    "db_id": "rhentu_eiddo",
+    "foreign_keys": [
+      [
+        37,
+        3
+      ],
+      [
+        35,
+        9
+      ],
+      [
+        36,
+        21
+      ],
+      [
+        49,
+        34
+      ],
+      [
+        50,
+        18
+      ],
+      [
+        53,
+        34
+      ],
+      [
+        60,
+        5
+      ],
+      [
+        58,
+        34
+      ],
+      [
+        64,
+        34
+      ],
+      [
+        63,
+        21
+      ],
+      [
+        66,
+        21
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      18,
+      21,
+      34
+    ],
+    "table_names": [
+      "categorïau oedran cyf",
+      "mathau eiddo cyf",
+      "mathau ystafell cyf",
+      "categorïau defnyddiwr cyf",
+      "cyfeiriadau",
+      "nodweddion",
+      "defnyddwyr",
+      "eiddo",
+      "nodweddion eiddo",
+      "lluniau eiddo",
+      "ystafelloedd",
+      "hanes eiddo defnyddiwr",
+      "chwiliadau defnyddiwr"
+    ],
+    "table_names_original": [
+      "categoriau_oedran_cyf",
+      "mathau_eiddo_cyf",
+      "mathau_ystafell_cyf",
+      "categoriau_defnyddiwr_cyf",
+      "cyfeiriadau",
+      "nodweddion",
+      "defnyddwyr",
+      "eiddo",
+      "nodweddion_eiddo",
+      "lluniau_eiddo",
+      "ystafelloedd",
+      "hanes_eiddo_defnyddiwr",
+      "chwiliadau_defnyddiwr"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cynhadledd"
+      ],
+      [
+        0,
+        "enw cynhadledd"
+      ],
+      [
+        0,
+        "blwyddyn"
+      ],
+      [
+        0,
+        "lleoliad"
+      ],
+      [
+        1,
+        "id sefydliad"
+      ],
+      [
+        1,
+        "enw sefydliad"
+      ],
+      [
+        1,
+        "lleoliad"
+      ],
+      [
+        1,
+        "sefydlwyd"
+      ],
+      [
+        2,
+        "id staff"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        2,
+        "oedran"
+      ],
+      [
+        2,
+        "cenedligrwydd"
+      ],
+      [
+        2,
+        "id sefydliad"
+      ],
+      [
+        3,
+        "id cynhadledd"
+      ],
+      [
+        3,
+        "id staff"
+      ],
+      [
+        3,
+        "rôl"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cynhadledd"
+      ],
+      [
+        0,
+        "enw_cynhadledd"
+      ],
+      [
+        0,
+        "blwyddyn"
+      ],
+      [
+        0,
+        "lleoliad"
+      ],
+      [
+        1,
+        "id_sefydliad"
+      ],
+      [
+        1,
+        "enw_sefydliad"
+      ],
+      [
+        1,
+        "lleoliad"
+      ],
+      [
+        1,
+        "sefydlwyd"
+      ],
+      [
+        2,
+        "id_staff"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        2,
+        "oedran"
+      ],
+      [
+        2,
+        "cenedligrwydd"
+      ],
+      [
+        2,
+        "id_sefydliad"
+      ],
+      [
+        3,
+        "id_cynhadledd"
+      ],
+      [
+        3,
+        "id_staff"
+      ],
+      [
+        3,
+        "rol"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "cynhadledd",
+    "foreign_keys": [
+      [
+        13,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9,
+      15
+    ],
+    "table_names": [
+      "cynhadledd",
+      "sefydliad",
+      "staff",
+      "cyfranogiad cynhadledd"
+    ],
+    "table_names_original": [
+      "cynhadledd",
+      "sefydliad",
+      "staff",
+      "cyfranogiad_cynhadledd"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id sefydliad"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "tîm"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "talaith"
+      ],
+      [
+        0,
+        "sefydlwyd"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        0,
+        "cofrestriad"
+      ],
+      [
+        0,
+        "gwaddol"
+      ],
+      [
+        0,
+        "stadiwm"
+      ],
+      [
+        0,
+        "capasiti"
+      ],
+      [
+        1,
+        "id sefydliad"
+      ],
+      [
+        1,
+        "llysenw"
+      ],
+      [
+        1,
+        "ymunwyd"
+      ],
+      [
+        1,
+        "nifer pencampwriaethau"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_sefydliad"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "tim"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "talaith"
+      ],
+      [
+        0,
+        "sefydlwyd"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        0,
+        "cofrestriad"
+      ],
+      [
+        0,
+        "gwaddol"
+      ],
+      [
+        0,
+        "stadiwm"
+      ],
+      [
+        0,
+        "capasiti"
+      ],
+      [
+        1,
+        "id_sefydliad"
+      ],
+      [
+        1,
+        "llysenw"
+      ],
+      [
+        1,
+        "ymunwyd"
+      ],
+      [
+        1,
+        "nifer_pencampwriaethau"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "chwaraeon_sefydliad",
+    "foreign_keys": [
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      12
+    ],
+    "table_names": [
+      "sefydliad",
+      "pencampwriaeth"
+    ],
+    "table_names_original": [
+      "sefydliad",
+      "pencampwriaeth"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "sgôr gyffredinol"
+      ],
+      [
+        1,
+        "sgôr cyfiawnder"
+      ],
+      [
+        1,
+        "sgôr iechyd"
+      ],
+      [
+        1,
+        "sgôr addysg"
+      ],
+      [
+        1,
+        "sgôr economeg"
+      ],
+      [
+        1,
+        "sgôr gwleidyddiaeth"
+      ],
+      [
+        2,
+        "id iaith"
+      ],
+      [
+        2,
+        "id gwlad"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "sgor_gyffredinol"
+      ],
+      [
+        1,
+        "sgor_cyfiawnder"
+      ],
+      [
+        1,
+        "sgor_iechyd"
+      ],
+      [
+        1,
+        "sgor_addysg"
+      ],
+      [
+        1,
+        "sgor_economeg"
+      ],
+      [
+        1,
+        "sgor_gwleidyddiaeth"
+      ],
+      [
+        2,
+        "id_iaith"
+      ],
+      [
+        2,
+        "id_gwlad"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "gwlad_iaith",
+    "foreign_keys": [
+      [
+        12,
+        3
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      11
+    ],
+    "table_names": [
+      "ieithoedd",
+      "gwledydd",
+      "ieithoedd swyddogol"
+    ],
+    "table_names_original": [
+      "ieithoedd",
+      "gwledydd",
+      "ieithoedd_swyddogol"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod"
+      ],
+      [
+        0,
+        "teitl"
+      ],
+      [
+        0,
+        "gradd"
+      ],
+      [
+        1,
+        "cod"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "ffilm"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod"
+      ],
+      [
+        0,
+        "teitl"
+      ],
+      [
+        0,
+        "gradd"
+      ],
+      [
+        1,
+        "cod"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "ffilm"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "ffilm_2",
+    "foreign_keys": [
+      [
+        6,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "ffilmiau",
+      "sinemâu"
+    ],
+    "table_names_original": [
+      "ffilmiau",
+      "sinemau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cynnyrch"
+      ],
+      [
+        0,
+        "cod math cynnyrch"
+      ],
+      [
+        0,
+        "enw cynnyrch"
+      ],
+      [
+        0,
+        "pris cynnyrch"
+      ],
+      [
+        1,
+        "id cyfeiriad"
+      ],
+      [
+        1,
+        "manylion cyfeiriad"
+      ],
+      [
+        2,
+        "id cwsmer"
+      ],
+      [
+        2,
+        "id cyfeiriad"
+      ],
+      [
+        2,
+        "cod dull talu"
+      ],
+      [
+        2,
+        "rhif cwsmer"
+      ],
+      [
+        2,
+        "enw cwsmer"
+      ],
+      [
+        2,
+        "cyfeiriad cwsmer"
+      ],
+      [
+        2,
+        "ffôn cwsmer"
+      ],
+      [
+        2,
+        "e-bost cwsmer"
+      ],
+      [
+        3,
+        "id archeb"
+      ],
+      [
+        3,
+        "id cwsmer"
+      ],
+      [
+        3,
+        "dyddiad archeb"
+      ],
+      [
+        3,
+        "cod statws archeb"
+      ],
+      [
+        4,
+        "id eitem archeb"
+      ],
+      [
+        4,
+        "id archeb"
+      ],
+      [
+        4,
+        "id cynnyrch"
+      ],
+      [
+        4,
+        "maint archeb"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cynnyrch"
+      ],
+      [
+        0,
+        "cod_math_cynnyrch"
+      ],
+      [
+        0,
+        "enw_cynnyrch"
+      ],
+      [
+        0,
+        "pris_cynnyrch"
+      ],
+      [
+        1,
+        "id_cyfeiriad"
+      ],
+      [
+        1,
+        "manylion_cyfeiriad"
+      ],
+      [
+        2,
+        "id_cwsmer"
+      ],
+      [
+        2,
+        "id_cyfeiriad"
+      ],
+      [
+        2,
+        "cod_dull_talu"
+      ],
+      [
+        2,
+        "rhif_cwsmer"
+      ],
+      [
+        2,
+        "enw_cwsmer"
+      ],
+      [
+        2,
+        "cyfeiriad_cwsmer"
+      ],
+      [
+        2,
+        "ffon_cwsmer"
+      ],
+      [
+        2,
+        "e_bost_cwsmer"
+      ],
+      [
+        3,
+        "id_archeb"
+      ],
+      [
+        3,
+        "id_cwsmer"
+      ],
+      [
+        3,
+        "dyddiad_archeb"
+      ],
+      [
+        3,
+        "cod_statws_archeb"
+      ],
+      [
+        4,
+        "id_eitem_archeb"
+      ],
+      [
+        4,
+        "id_archeb"
+      ],
+      [
+        4,
+        "id_cynnyrch"
+      ],
+      [
+        4,
+        "maint_archeb"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "cwsmeriaid_ac_archebion",
+    "foreign_keys": [
+      [
+        16,
+        7
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        20,
+        15
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      7,
+      15
+    ],
+    "table_names": [
+      "cynhyrchion",
+      "cyfeiriadau",
+      "cwsmeriaid",
+      "archebion cwsmeriaid",
+      "eitemau archeb"
+    ],
+    "table_names_original": [
+      "cynhyrchion",
+      "cyfeiriadau",
+      "cwsmeriaid",
+      "archebion_cwsmeriaid",
+      "eitemau_archeb"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cynnyrch"
+      ],
+      [
+        0,
+        "id cynnyrch rhiant"
+      ],
+      [
+        0,
+        "enw cynnyrch"
+      ],
+      [
+        0,
+        "pris cynnyrch"
+      ],
+      [
+        0,
+        "lliw cynnyrch"
+      ],
+      [
+        0,
+        "maint cynnyrch"
+      ],
+      [
+        0,
+        "disgrifiad cynnyrch"
+      ],
+      [
+        1,
+        "id cwsmer"
+      ],
+      [
+        1,
+        "cod rhyw"
+      ],
+      [
+        1,
+        "enw cyntaf cwsmer"
+      ],
+      [
+        1,
+        "llythyren ganol cwsmer"
+      ],
+      [
+        1,
+        "cyfenw cwsmer"
+      ],
+      [
+        1,
+        "cyfeiriad e-bost"
+      ],
+      [
+        1,
+        "enw mewngofnodi"
+      ],
+      [
+        1,
+        "cyfrinair mewngofnodi"
+      ],
+      [
+        1,
+        "rhif ffôn"
+      ],
+      [
+        1,
+        "llinell gyfeiriad 1"
+      ],
+      [
+        1,
+        "tref dinas"
+      ],
+      [
+        1,
+        "sir"
+      ],
+      [
+        1,
+        "gwlad"
+      ],
+      [
+        2,
+        "id cwsmer"
+      ],
+      [
+        2,
+        "cod dull talu"
+      ],
+      [
+        3,
+        "rhif anfoneb"
+      ],
+      [
+        3,
+        "cod statws anfoneb"
+      ],
+      [
+        3,
+        "dyddiad anfoneb"
+      ],
+      [
+        4,
+        "id archeb"
+      ],
+      [
+        4,
+        "id cwsmer"
+      ],
+      [
+        4,
+        "cod statws archeb"
+      ],
+      [
+        4,
+        "dyddiad gosod archeb"
+      ],
+      [
+        5,
+        "id eitem archeb"
+      ],
+      [
+        5,
+        "id cynnyrch"
+      ],
+      [
+        5,
+        "id archeb"
+      ],
+      [
+        5,
+        "cod statws eitem archeb"
+      ],
+      [
+        6,
+        "id llwyth"
+      ],
+      [
+        6,
+        "id archeb"
+      ],
+      [
+        6,
+        "rhif anfoneb"
+      ],
+      [
+        6,
+        "rhif olrhain llwyth"
+      ],
+      [
+        6,
+        "dyddiad llwyth"
+      ],
+      [
+        7,
+        "id llwyth"
+      ],
+      [
+        7,
+        "id eitem archeb"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cynnyrch"
+      ],
+      [
+        0,
+        "id_cynnyrch_rhiant"
+      ],
+      [
+        0,
+        "enw_cynnyrch"
+      ],
+      [
+        0,
+        "pris_cynnyrch"
+      ],
+      [
+        0,
+        "lliw_cynnyrch"
+      ],
+      [
+        0,
+        "maint_cynnyrch"
+      ],
+      [
+        0,
+        "disgrifiad_cynnyrch"
+      ],
+      [
+        1,
+        "id_cwsmer"
+      ],
+      [
+        1,
+        "cod_rhyw"
+      ],
+      [
+        1,
+        "enw_cyntaf_cwsmer"
+      ],
+      [
+        1,
+        "llythyren_ganol_cwsmer"
+      ],
+      [
+        1,
+        "cyfenw_cwsmer"
+      ],
+      [
+        1,
+        "cyfeiriad_e_bost"
+      ],
+      [
+        1,
+        "enw_mewngofnodi"
+      ],
+      [
+        1,
+        "cyfrinair_mewngofnodi"
+      ],
+      [
+        1,
+        "rhif_ffon"
+      ],
+      [
+        1,
+        "llinell_gyfeiriad_1"
+      ],
+      [
+        1,
+        "tref_dinas"
+      ],
+      [
+        1,
+        "sir"
+      ],
+      [
+        1,
+        "gwlad"
+      ],
+      [
+        2,
+        "id_cwsmer"
+      ],
+      [
+        2,
+        "cod_dull_talu"
+      ],
+      [
+        3,
+        "rhif_anfoneb"
+      ],
+      [
+        3,
+        "cod_statws_anfoneb"
+      ],
+      [
+        3,
+        "dyddiad_anfoneb"
+      ],
+      [
+        4,
+        "id_archeb"
+      ],
+      [
+        4,
+        "id_cwsmer"
+      ],
+      [
+        4,
+        "cod_statws_archeb"
+      ],
+      [
+        4,
+        "dyddiad_gosod_archeb"
+      ],
+      [
+        5,
+        "id_eitem_archeb"
+      ],
+      [
+        5,
+        "id_cynnyrch"
+      ],
+      [
+        5,
+        "id_archeb"
+      ],
+      [
+        5,
+        "cod_statws_eitem_archeb"
+      ],
+      [
+        6,
+        "id_llwyth"
+      ],
+      [
+        6,
+        "id_archeb"
+      ],
+      [
+        6,
+        "rhif_anfoneb"
+      ],
+      [
+        6,
+        "rhif_olrhain_llwyth"
+      ],
+      [
+        6,
+        "dyddiad_llwyth"
+      ],
+      [
+        7,
+        "id_llwyth"
+      ],
+      [
+        7,
+        "id_eitem_archeb"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "number",
+      "number"
+    ],
+    "db_id": "e_fasnach",
+    "foreign_keys": [
+      [
+        21,
+        8
+      ],
+      [
+        27,
+        8
+      ],
+      [
+        32,
+        26
+      ],
+      [
+        31,
+        1
+      ],
+      [
+        35,
+        26
+      ],
+      [
+        36,
+        23
+      ],
+      [
+        40,
+        30
+      ],
+      [
+        39,
+        34
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      23,
+      26,
+      30,
+      34,
+      39
+    ],
+    "table_names": [
+      "cynhyrchion",
+      "cwsmeriaid",
+      "dulliau talu cwsmer",
+      "anfonebau",
+      "archebion",
+      "eitemau archeb",
+      "llwythi",
+      "eitemau llwyth"
+    ],
+    "table_names_original": [
+      "cynhyrchion",
+      "cwsmeriaid",
+      "dulliau_talu_cwsmer",
+      "anfonebau",
+      "archebion",
+      "eitemau_archeb",
+      "llwythi",
+      "eitemau_llwyth"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id asiantaeth"
+      ],
+      [
+        0,
+        "manylion asiantaeth"
+      ],
+      [
+        1,
+        "id staff"
+      ],
+      [
+        1,
+        "id asiantaeth"
+      ],
+      [
+        1,
+        "manylion staff"
+      ],
+      [
+        2,
+        "id cleient"
+      ],
+      [
+        2,
+        "id asiantaeth"
+      ],
+      [
+        2,
+        "cod sic"
+      ],
+      [
+        2,
+        "manylion cleient"
+      ],
+      [
+        3,
+        "id anfoneb"
+      ],
+      [
+        3,
+        "id cleient"
+      ],
+      [
+        3,
+        "statws anfoneb"
+      ],
+      [
+        3,
+        "manylion anfoneb"
+      ],
+      [
+        4,
+        "id cyfarfod"
+      ],
+      [
+        4,
+        "id cleient"
+      ],
+      [
+        4,
+        "canlyniad cyfarfod"
+      ],
+      [
+        4,
+        "math cyfarfod"
+      ],
+      [
+        4,
+        "biladwy ie na"
+      ],
+      [
+        4,
+        "dyddiad ac amser dechrau"
+      ],
+      [
+        4,
+        "dyddiad ac amser gorffen"
+      ],
+      [
+        4,
+        "pwrpas cyfarfod"
+      ],
+      [
+        4,
+        "manylion eraill"
+      ],
+      [
+        5,
+        "id taliad"
+      ],
+      [
+        5,
+        "id anfoneb"
+      ],
+      [
+        5,
+        "manylion taliad"
+      ],
+      [
+        6,
+        "id cyfarfod"
+      ],
+      [
+        6,
+        "id staff"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_asiantaeth"
+      ],
+      [
+        0,
+        "manylion_asiantaeth"
+      ],
+      [
+        1,
+        "id_staff"
+      ],
+      [
+        1,
+        "id_asiantaeth"
+      ],
+      [
+        1,
+        "manylion_staff"
+      ],
+      [
+        2,
+        "id_cleient"
+      ],
+      [
+        2,
+        "id_asiantaeth"
+      ],
+      [
+        2,
+        "cod_sic"
+      ],
+      [
+        2,
+        "manylion_cleient"
+      ],
+      [
+        3,
+        "id_anfoneb"
+      ],
+      [
+        3,
+        "id_cleient"
+      ],
+      [
+        3,
+        "statws_anfoneb"
+      ],
+      [
+        3,
+        "manylion_anfoneb"
+      ],
+      [
+        4,
+        "id_cyfarfod"
+      ],
+      [
+        4,
+        "id_cleient"
+      ],
+      [
+        4,
+        "canlyniad_cyfarfod"
+      ],
+      [
+        4,
+        "math_cyfarfod"
+      ],
+      [
+        4,
+        "biladwy_ie_na"
+      ],
+      [
+        4,
+        "dyddiad_ac_amser_dechrau"
+      ],
+      [
+        4,
+        "dyddiad_ac_amser_gorffen"
+      ],
+      [
+        4,
+        "pwrpas_cyfarfod"
+      ],
+      [
+        4,
+        "manylion_eraill"
+      ],
+      [
+        5,
+        "id_taliad"
+      ],
+      [
+        5,
+        "id_anfoneb"
+      ],
+      [
+        5,
+        "manylion_taliad"
+      ],
+      [
+        6,
+        "id_cyfarfod"
+      ],
+      [
+        6,
+        "id_staff"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "asiantaethau_hysbysebu",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        15,
+        6
+      ],
+      [
+        24,
+        10
+      ],
+      [
+        27,
+        3
+      ],
+      [
+        26,
+        14
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      6,
+      10,
+      14
+    ],
+    "table_names": [
+      "asiantaethau",
+      "staff",
+      "cleientiaid",
+      "anfonebau",
+      "cyfarfodydd",
+      "taliadau",
+      "staff mewn cyfarfodydd"
+    ],
+    "table_names_original": [
+      "asiantaethau",
+      "staff",
+      "cleientiaid",
+      "anfonebau",
+      "cyfarfodydd",
+      "taliadau",
+      "staff_mewn_cyfarfodydd"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "enw peilot"
+      ],
+      [
+        0,
+        "enw awyren"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "enw awyren"
+      ],
+      [
+        1,
+        "lleoliad"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "enw_peilot"
+      ],
+      [
+        0,
+        "enw_awyren"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "enw_awyren"
+      ],
+      [
+        1,
+        "lleoliad"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "peilot_1",
+    "foreign_keys": [
+      [
+        2,
+        4
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "sgiliau peilot",
+      "awyrendy"
+    ],
+    "table_names_original": [
+      "sgiliau_peilot",
+      "awyrendy"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "poblogrwydd"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "iaith"
+      ],
+      [
+        1,
+        "artist gwreiddiol"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cyfieithiad saesneg"
+      ],
+      [
+        2,
+        "id cyfranogwr"
+      ],
+      [
+        2,
+        "id caneuon"
+      ],
+      [
+        2,
+        "ansawdd sain llais"
+      ],
+      [
+        2,
+        "tempo rhythm"
+      ],
+      [
+        2,
+        "presenoldeb llwyfan"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "poblogrwydd"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "iaith"
+      ],
+      [
+        1,
+        "artist_gwreiddiol"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cyfieithiad_saesneg"
+      ],
+      [
+        2,
+        "id_cyfranogwr"
+      ],
+      [
+        2,
+        "id_caneuon"
+      ],
+      [
+        2,
+        "ansawdd_sain_llais"
+      ],
+      [
+        2,
+        "tempo_rhythm"
+      ],
+      [
+        2,
+        "presenoldeb_llwyfan"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "cystadleuaeth_canu",
+    "foreign_keys": [
+      [
+        10,
+        4
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      9
+    ],
+    "table_names": [
+      "cyfranogwyr",
+      "caneuon",
+      "sgôr perfformiad"
+    ],
+    "table_names_original": [
+      "cyfranogwyr",
+      "caneuon",
+      "sgor_perfformiad"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id gwlad"
+      ],
+      [
+        0,
+        "gwlad"
+      ],
+      [
+        0,
+        "prifddinas"
+      ],
+      [
+        0,
+        "iaith frodorol swyddogol"
+      ],
+      [
+        0,
+        "rhanbarth"
+      ],
+      [
+        1,
+        "id tîm"
+      ],
+      [
+        1,
+        "tîm"
+      ],
+      [
+        1,
+        "gwneuthuriad"
+      ],
+      [
+        1,
+        "rheolwr"
+      ],
+      [
+        1,
+        "noddwr"
+      ],
+      [
+        1,
+        "perchennog car"
+      ],
+      [
+        2,
+        "id gyrrwr"
+      ],
+      [
+        2,
+        "gyrrwr"
+      ],
+      [
+        2,
+        "gwlad"
+      ],
+      [
+        2,
+        "oedran"
+      ],
+      [
+        2,
+        "car #"
+      ],
+      [
+        2,
+        "gwneuthuriad"
+      ],
+      [
+        2,
+        "pwyntiau"
+      ],
+      [
+        2,
+        "lapiau"
+      ],
+      [
+        2,
+        "enillion"
+      ],
+      [
+        3,
+        "id tîm"
+      ],
+      [
+        3,
+        "id gyrrwr"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_gwlad"
+      ],
+      [
+        0,
+        "gwlad"
+      ],
+      [
+        0,
+        "prifddinas"
+      ],
+      [
+        0,
+        "iaith_frodorol_swyddogol"
+      ],
+      [
+        0,
+        "rhanbarth"
+      ],
+      [
+        1,
+        "id_tim"
+      ],
+      [
+        1,
+        "tim"
+      ],
+      [
+        1,
+        "gwneuthuriad"
+      ],
+      [
+        1,
+        "rheolwr"
+      ],
+      [
+        1,
+        "noddwr"
+      ],
+      [
+        1,
+        "perchennog_car"
+      ],
+      [
+        2,
+        "id_gyrrwr"
+      ],
+      [
+        2,
+        "gyrrwr"
+      ],
+      [
+        2,
+        "gwlad"
+      ],
+      [
+        2,
+        "oedran"
+      ],
+      [
+        2,
+        "car"
+      ],
+      [
+        2,
+        "gwneuthuriad"
+      ],
+      [
+        2,
+        "pwyntiau"
+      ],
+      [
+        2,
+        "lapiau"
+      ],
+      [
+        2,
+        "enillion"
+      ],
+      [
+        3,
+        "id_tim"
+      ],
+      [
+        3,
+        "id_gyrrwr"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "rasio_ceir",
+    "foreign_keys": [
+      [
+        22,
+        12
+      ],
+      [
+        21,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      12,
+      21
+    ],
+    "table_names": [
+      "gwlad",
+      "tîm",
+      "gyrrwr",
+      "gyrrwr tîm"
+    ],
+    "table_names_original": [
+      "gwlad",
+      "tim",
+      "gyrrwr",
+      "gyrrwr_tim"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id staff"
+      ],
+      [
+        0,
+        "manylion staff"
+      ],
+      [
+        1,
+        "cod rôl staff"
+      ],
+      [
+        1,
+        "disgrifiad rôl staff"
+      ],
+      [
+        2,
+        "cod canlyniad proses"
+      ],
+      [
+        2,
+        "disgrifiad canlyniad proses"
+      ],
+      [
+        3,
+        "cod statws proses"
+      ],
+      [
+        3,
+        "disgrifiad statws proses"
+      ],
+      [
+        4,
+        "enw awdur"
+      ],
+      [
+        4,
+        "manylion eraill"
+      ],
+      [
+        5,
+        "id dogfen"
+      ],
+      [
+        5,
+        "enw awdur"
+      ],
+      [
+        5,
+        "enw dogfen"
+      ],
+      [
+        5,
+        "disgrifiad dogfen"
+      ],
+      [
+        5,
+        "manylion eraill"
+      ],
+      [
+        6,
+        "id proses"
+      ],
+      [
+        6,
+        "id proses nesaf"
+      ],
+      [
+        6,
+        "enw proses"
+      ],
+      [
+        6,
+        "disgrifiad proses"
+      ],
+      [
+        6,
+        "manylion eraill"
+      ],
+      [
+        7,
+        "id dogfen"
+      ],
+      [
+        7,
+        "id proses"
+      ],
+      [
+        7,
+        "cod canlyniad proses"
+      ],
+      [
+        7,
+        "cod statws proses"
+      ],
+      [
+        8,
+        "id dogfen"
+      ],
+      [
+        8,
+        "id proses"
+      ],
+      [
+        8,
+        "id staff"
+      ],
+      [
+        8,
+        "cod rôl staff"
+      ],
+      [
+        8,
+        "dyddiad o"
+      ],
+      [
+        8,
+        "dyddiad tan"
+      ],
+      [
+        8,
+        "manylion eraill"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_staff"
+      ],
+      [
+        0,
+        "manylion_staff"
+      ],
+      [
+        1,
+        "cod_rol_staff"
+      ],
+      [
+        1,
+        "disgrifiad_rol_staff"
+      ],
+      [
+        2,
+        "cod_canlyniad_proses"
+      ],
+      [
+        2,
+        "disgrifiad_canlyniad_proses"
+      ],
+      [
+        3,
+        "cod_statws_proses"
+      ],
+      [
+        3,
+        "disgrifiad_statws_proses"
+      ],
+      [
+        4,
+        "enw_awdur"
+      ],
+      [
+        4,
+        "manylion_eraill"
+      ],
+      [
+        5,
+        "id_dogfen"
+      ],
+      [
+        5,
+        "enw_awdur"
+      ],
+      [
+        5,
+        "enw_dogfen"
+      ],
+      [
+        5,
+        "disgrifiad_dogfen"
+      ],
+      [
+        5,
+        "manylion_eraill"
+      ],
+      [
+        6,
+        "id_proses"
+      ],
+      [
+        6,
+        "id_proses_nesaf"
+      ],
+      [
+        6,
+        "enw_proses"
+      ],
+      [
+        6,
+        "disgrifiad_proses"
+      ],
+      [
+        6,
+        "manylion_eraill"
+      ],
+      [
+        7,
+        "id_dogfen"
+      ],
+      [
+        7,
+        "id_proses"
+      ],
+      [
+        7,
+        "cod_canlyniad_proses"
+      ],
+      [
+        7,
+        "cod_statws_proses"
+      ],
+      [
+        8,
+        "id_dogfen"
+      ],
+      [
+        8,
+        "id_proses"
+      ],
+      [
+        8,
+        "id_staff"
+      ],
+      [
+        8,
+        "cod_rol_staff"
+      ],
+      [
+        8,
+        "dyddiad_o"
+      ],
+      [
+        8,
+        "dyddiad_tan"
+      ],
+      [
+        8,
+        "manylion_eraill"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "time",
+      "time",
+      "text"
+    ],
+    "db_id": "cre_llif_gwaith_dogfen",
+    "foreign_keys": [
+      [
+        12,
+        9
+      ],
+      [
+        24,
+        7
+      ],
+      [
+        23,
+        5
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        21,
+        11
+      ],
+      [
+        28,
+        3
+      ],
+      [
+        25,
+        21
+      ],
+      [
+        26,
+        22
+      ],
+      [
+        27,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      16,
+      21,
+      25
+    ],
+    "table_names": [
+      "staff",
+      "rolau staff cyfeirio",
+      "canlyniadau proses",
+      "statws proses",
+      "awduron",
+      "dogfennau",
+      "prosesau busnes",
+      "prosesau dogfennau",
+      "staff mewn prosesau"
+    ],
+    "table_names_original": [
+      "staff",
+      "rolau_staff_cyfeirio",
+      "canlyniadau_proses",
+      "statws_proses",
+      "awduron",
+      "dogfennau",
+      "prosesau_busnes",
+      "prosesau_dogfennau",
+      "staff_mewn_prosesau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id myfyriwr"
+      ],
+      [
+        0,
+        "data bywgraffyddol"
+      ],
+      [
+        0,
+        "manylion myfyriwr"
+      ],
+      [
+        1,
+        "id trawsgrifiad"
+      ],
+      [
+        1,
+        "id myfyriwr"
+      ],
+      [
+        1,
+        "dyddiad trawsgrifiad"
+      ],
+      [
+        1,
+        "manylion trawsgrifiad"
+      ],
+      [
+        2,
+        "id monitro ymddygiad"
+      ],
+      [
+        2,
+        "id myfyriwr"
+      ],
+      [
+        2,
+        "manylion monitro ymddygiad"
+      ],
+      [
+        3,
+        "id cyfeiriad"
+      ],
+      [
+        3,
+        "manylion cyfeiriad"
+      ],
+      [
+        4,
+        "cod math digwyddiad"
+      ],
+      [
+        4,
+        "disgrifiad math digwyddiad"
+      ],
+      [
+        5,
+        "cod math cyflawniad"
+      ],
+      [
+        5,
+        "disgrifiad math cyflawniad"
+      ],
+      [
+        6,
+        "cod math cyfeiriad"
+      ],
+      [
+        6,
+        "disgrifiad math cyfeiriad"
+      ],
+      [
+        7,
+        "cod math cadw'n ôl"
+      ],
+      [
+        7,
+        "disgrifiad math cadw'n ôl"
+      ],
+      [
+        8,
+        "id digwyddiad"
+      ],
+      [
+        8,
+        "cod math digwyddiad"
+      ],
+      [
+        8,
+        "id myfyriwr"
+      ],
+      [
+        8,
+        "dyddiad digwyddiad"
+      ],
+      [
+        8,
+        "manylion eraill"
+      ],
+      [
+        9,
+        "id athro"
+      ],
+      [
+        9,
+        "manylion athro"
+      ],
+      [
+        10,
+        "id benthyciad myfyriwr"
+      ],
+      [
+        10,
+        "id myfyriwr"
+      ],
+      [
+        10,
+        "dyddiad benthyciad"
+      ],
+      [
+        10,
+        "swm benthyciad"
+      ],
+      [
+        10,
+        "manylion eraill"
+      ],
+      [
+        11,
+        "id dosbarth"
+      ],
+      [
+        11,
+        "id myfyriwr"
+      ],
+      [
+        11,
+        "id athro"
+      ],
+      [
+        11,
+        "manylion dosbarth"
+      ],
+      [
+        12,
+        "id cyfeiriad myfyriwr"
+      ],
+      [
+        12,
+        "id cyfeiriad"
+      ],
+      [
+        12,
+        "cod math cyfeiriad"
+      ],
+      [
+        12,
+        "id myfyriwr"
+      ],
+      [
+        12,
+        "dyddiad o"
+      ],
+      [
+        12,
+        "dyddiad tan"
+      ],
+      [
+        13,
+        "id cadw'n ôl"
+      ],
+      [
+        13,
+        "cod math cadw'n ôl"
+      ],
+      [
+        13,
+        "id myfyriwr"
+      ],
+      [
+        13,
+        "dyddiad ac amser dechrau cadw'n ôl"
+      ],
+      [
+        13,
+        "dyddiad ac amser gorffen cadw'n ôl"
+      ],
+      [
+        13,
+        "crynodeb cadw'n ôl"
+      ],
+      [
+        13,
+        "manylion eraill"
+      ],
+      [
+        14,
+        "id cyflawniad"
+      ],
+      [
+        14,
+        "cod math cyflawniad"
+      ],
+      [
+        14,
+        "id myfyriwr"
+      ],
+      [
+        14,
+        "dyddiad cyflawniad"
+      ],
+      [
+        14,
+        "manylion cyflawniad"
+      ],
+      [
+        14,
+        "manylion eraill"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_myfyriwr"
+      ],
+      [
+        0,
+        "data_bywgraffyddol"
+      ],
+      [
+        0,
+        "manylion_myfyriwr"
+      ],
+      [
+        1,
+        "id_trawsgrifiad"
+      ],
+      [
+        1,
+        "id_myfyriwr"
+      ],
+      [
+        1,
+        "dyddiad_trawsgrifiad"
+      ],
+      [
+        1,
+        "manylion_trawsgrifiad"
+      ],
+      [
+        2,
+        "id_monitro_ymddygiad"
+      ],
+      [
+        2,
+        "id_myfyriwr"
+      ],
+      [
+        2,
+        "manylion_monitro_ymddygiad"
+      ],
+      [
+        3,
+        "id_cyfeiriad"
+      ],
+      [
+        3,
+        "manylion_cyfeiriad"
+      ],
+      [
+        4,
+        "cod_math_digwyddiad"
+      ],
+      [
+        4,
+        "disgrifiad_math_digwyddiad"
+      ],
+      [
+        5,
+        "cod_math_cyflawniad"
+      ],
+      [
+        5,
+        "disgrifiad_math_cyflawniad"
+      ],
+      [
+        6,
+        "cod_math_cyfeiriad"
+      ],
+      [
+        6,
+        "disgrifiad_math_cyfeiriad"
+      ],
+      [
+        7,
+        "cod_math_cadwn_ol"
+      ],
+      [
+        7,
+        "disgrifiad_math_cadwn_ol"
+      ],
+      [
+        8,
+        "id_digwyddiad"
+      ],
+      [
+        8,
+        "cod_math_digwyddiad"
+      ],
+      [
+        8,
+        "id_myfyriwr"
+      ],
+      [
+        8,
+        "dyddiad_digwyddiad"
+      ],
+      [
+        8,
+        "manylion_eraill"
+      ],
+      [
+        9,
+        "id_athro"
+      ],
+      [
+        9,
+        "manylion_athro"
+      ],
+      [
+        10,
+        "id_benthyciad_myfyriwr"
+      ],
+      [
+        10,
+        "id_myfyriwr"
+      ],
+      [
+        10,
+        "dyddiad_benthyciad"
+      ],
+      [
+        10,
+        "swm_benthyciad"
+      ],
+      [
+        10,
+        "manylion_eraill"
+      ],
+      [
+        11,
+        "id_dosbarth"
+      ],
+      [
+        11,
+        "id_myfyriwr"
+      ],
+      [
+        11,
+        "id_athro"
+      ],
+      [
+        11,
+        "manylion_dosbarth"
+      ],
+      [
+        12,
+        "id_cyfeiriad_myfyriwr"
+      ],
+      [
+        12,
+        "id_cyfeiriad"
+      ],
+      [
+        12,
+        "cod_math_cyfeiriad"
+      ],
+      [
+        12,
+        "id_myfyriwr"
+      ],
+      [
+        12,
+        "dyddiad_o"
+      ],
+      [
+        12,
+        "dyddiad_tan"
+      ],
+      [
+        13,
+        "id_cadwn_ol"
+      ],
+      [
+        13,
+        "cod_math_cadwn_ol"
+      ],
+      [
+        13,
+        "id_myfyriwr"
+      ],
+      [
+        13,
+        "dyddiad_ac_amser_dechrau_cadwn_ol"
+      ],
+      [
+        13,
+        "dyddiad_ac_amser_gorffen_cadwn_ol"
+      ],
+      [
+        13,
+        "crynodeb_cadwn_ol"
+      ],
+      [
+        13,
+        "manylion_eraill"
+      ],
+      [
+        14,
+        "id_cyflawniad"
+      ],
+      [
+        14,
+        "cod_math_cyflawniad"
+      ],
+      [
+        14,
+        "id_myfyriwr"
+      ],
+      [
+        14,
+        "dyddiad_cyflawniad"
+      ],
+      [
+        14,
+        "manylion_cyflawniad"
+      ],
+      [
+        14,
+        "manylion_eraill"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "time",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "time",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "time",
+      "time",
+      "number",
+      "text",
+      "number",
+      "time",
+      "time",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "time",
+      "text",
+      "text"
+    ],
+    "db_id": "cre_systemau_gwybodaeth_myfyrwyr",
+    "foreign_keys": [
+      [
+        5,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        22,
+        13
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        35,
+        26
+      ],
+      [
+        34,
+        1
+      ],
+      [
+        39,
+        17
+      ],
+      [
+        38,
+        11
+      ],
+      [
+        40,
+        1
+      ],
+      [
+        44,
+        19
+      ],
+      [
+        45,
+        1
+      ],
+      [
+        51,
+        15
+      ],
+      [
+        52,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      8,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      26,
+      28,
+      33,
+      37,
+      43,
+      50
+    ],
+    "table_names": [
+      "myfyrwyr",
+      "trawsgrifiadau",
+      "monitro ymddygiad",
+      "cyfeiriadau",
+      "mathau digwyddiad cyfeirio",
+      "math cyflawniad cyfeirio",
+      "mathau cyfeiriad cyfeirio",
+      "math cadw'n ôl cyfeirio",
+      "digwyddiadau myfyriwr",
+      "athrawon",
+      "benthyciadau myfyriwr",
+      "dosbarthiadau",
+      "cyfeiriadau myfyrwyr",
+      "cadw'n ôl",
+      "cyflawniadau"
+    ],
+    "table_names_original": [
+      "myfyrwyr",
+      "trawsgrifiadau",
+      "monitro_ymddygiad",
+      "cyfeiriadau",
+      "mathau_digwyddiad_cyfeirio",
+      "math_cyflawniad_cyfeirio",
+      "mathau_cyfeiriad_cyfeirio",
+      "math_cadwn_ol_cyfeirio",
+      "digwyddiadau_myfyriwr",
+      "athrawon",
+      "benthyciadau_myfyriwr",
+      "dosbarthiadau",
+      "cyfeiriadau_myfyrwyr",
+      "cadwn_ol",
+      "cyflawniadau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id clwb"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "rheolwr"
+      ],
+      [
+        0,
+        "capten"
+      ],
+      [
+        0,
+        "gwneuthurwr"
+      ],
+      [
+        0,
+        "noddwr"
+      ],
+      [
+        1,
+        "id chwaraewr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "gwlad"
+      ],
+      [
+        1,
+        "enillion"
+      ],
+      [
+        1,
+        "nifer digwyddiadau"
+      ],
+      [
+        1,
+        "nifer buddugoliaethau"
+      ],
+      [
+        1,
+        "id clwb"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_clwb"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "rheolwr"
+      ],
+      [
+        0,
+        "capten"
+      ],
+      [
+        0,
+        "gwneuthurwr"
+      ],
+      [
+        0,
+        "noddwr"
+      ],
+      [
+        1,
+        "id_chwaraewr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "gwlad"
+      ],
+      [
+        1,
+        "enillion"
+      ],
+      [
+        1,
+        "nifer_digwyddiadau"
+      ],
+      [
+        1,
+        "nifer_buddugoliaethau"
+      ],
+      [
+        1,
+        "id_clwb"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "pel_droed_3",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "clwb",
+      "chwaraewr"
+    ],
+    "table_names_original": [
+      "clwb",
+      "chwaraewr"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id aelod"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cenedligrwydd"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "id clwb"
+      ],
+      [
+        1,
+        "safle cyffredinol"
+      ],
+      [
+        1,
+        "arweinydd tîm"
+      ],
+      [
+        1,
+        "enw clwb"
+      ],
+      [
+        2,
+        "id clwb"
+      ],
+      [
+        2,
+        "id aelod"
+      ],
+      [
+        2,
+        "blwyddyn ymuno"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_aelod"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cenedligrwydd"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "id_clwb"
+      ],
+      [
+        1,
+        "safle_cyffredinol"
+      ],
+      [
+        1,
+        "arweinydd_tim"
+      ],
+      [
+        1,
+        "enw_clwb"
+      ],
+      [
+        2,
+        "id_clwb"
+      ],
+      [
+        2,
+        "id_aelod"
+      ],
+      [
+        2,
+        "blwyddyn_ymuno"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "arweinydd_clwb",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9
+    ],
+    "table_names": [
+      "aelod",
+      "clwb",
+      "arweinydd clwb"
+    ],
+    "table_names_original": [
+      "aelod",
+      "clwb",
+      "arweinydd_clwb"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id morwr"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "sgôr"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "id cwch"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "lliw"
+      ],
+      [
+        2,
+        "id morwr"
+      ],
+      [
+        2,
+        "id cwch"
+      ],
+      [
+        2,
+        "diwrnod"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_morwr"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "sgor"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "id_cwch"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "lliw"
+      ],
+      [
+        2,
+        "id_morwr"
+      ],
+      [
+        2,
+        "id_cwch"
+      ],
+      [
+        2,
+        "diwrnod"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "cwch_1",
+    "foreign_keys": [
+      [
+        9,
+        5
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5
+    ],
+    "table_names": [
+      "morwyr",
+      "cychod",
+      "archebion"
+    ],
+    "table_names_original": [
+      "morwyr",
+      "cychod",
+      "archebion"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id gweithiwr"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "swydd"
+      ],
+      [
+        0,
+        "cyflog"
+      ],
+      [
+        0,
+        "sylwadau"
+      ],
+      [
+        1,
+        "id planed"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cyfesurynnau"
+      ],
+      [
+        2,
+        "id llwyth"
+      ],
+      [
+        2,
+        "dyddiad"
+      ],
+      [
+        2,
+        "rheolwr"
+      ],
+      [
+        2,
+        "planed"
+      ],
+      [
+        3,
+        "gweithiwr"
+      ],
+      [
+        3,
+        "planed"
+      ],
+      [
+        3,
+        "lefel"
+      ],
+      [
+        4,
+        "rhif cyfrif"
+      ],
+      [
+        4,
+        "enw"
+      ],
+      [
+        5,
+        "llwyth"
+      ],
+      [
+        5,
+        "rhif pecyn"
+      ],
+      [
+        5,
+        "cynnwys"
+      ],
+      [
+        5,
+        "pwysau"
+      ],
+      [
+        5,
+        "anfonwr"
+      ],
+      [
+        5,
+        "derbynnydd"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_gweithiwr"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "swydd"
+      ],
+      [
+        0,
+        "cyflog"
+      ],
+      [
+        0,
+        "sylwadau"
+      ],
+      [
+        1,
+        "id_planed"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cyfesurynnau"
+      ],
+      [
+        2,
+        "id_llwyth"
+      ],
+      [
+        2,
+        "dyddiad"
+      ],
+      [
+        2,
+        "rheolwr"
+      ],
+      [
+        2,
+        "planed"
+      ],
+      [
+        3,
+        "gweithiwr"
+      ],
+      [
+        3,
+        "planed"
+      ],
+      [
+        3,
+        "lefel"
+      ],
+      [
+        4,
+        "rhif_cyfrif"
+      ],
+      [
+        4,
+        "enw"
+      ],
+      [
+        5,
+        "llwyth"
+      ],
+      [
+        5,
+        "rhif_pecyn"
+      ],
+      [
+        5,
+        "cynnwys"
+      ],
+      [
+        5,
+        "pwysau"
+      ],
+      [
+        5,
+        "anfonwr"
+      ],
+      [
+        5,
+        "derbynnydd"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "time",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "planed_1",
+    "foreign_keys": [
+      [
+        12,
+        6
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        23,
+        16
+      ],
+      [
+        22,
+        16
+      ],
+      [
+        18,
+        9
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9,
+      13,
+      16,
+      18
+    ],
+    "table_names": [
+      "gweithiwr",
+      "planed",
+      "llwyth",
+      "â chliriad",
+      "cleient",
+      "pecyn"
+    ],
+    "table_names_original": [
+      "gweithiwr",
+      "planed",
+      "llwyth",
+      "a_chliriad",
+      "cleient",
+      "pecyn"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id is-set dogfen"
+      ],
+      [
+        0,
+        "enw is-set dogfen"
+      ],
+      [
+        0,
+        "manylion is-set dogfen"
+      ],
+      [
+        1,
+        "id is-set casgliad"
+      ],
+      [
+        1,
+        "enw is-set casgliad"
+      ],
+      [
+        1,
+        "manylion is-set casgliad"
+      ],
+      [
+        2,
+        "id gwrthrych dogfen"
+      ],
+      [
+        2,
+        "id gwrthrych dogfen rhiant"
+      ],
+      [
+        2,
+        "perchennog"
+      ],
+      [
+        2,
+        "disgrifiad"
+      ],
+      [
+        2,
+        "manylion eraill"
+      ],
+      [
+        3,
+        "id casgliad"
+      ],
+      [
+        3,
+        "id casgliad rhiant"
+      ],
+      [
+        3,
+        "enw casgliad"
+      ],
+      [
+        3,
+        "disgrifiad casgliad"
+      ],
+      [
+        4,
+        "id gwrthrych dogfen"
+      ],
+      [
+        4,
+        "id casgliad"
+      ],
+      [
+        5,
+        "id gwrthrych dogfen"
+      ],
+      [
+        5,
+        "id gwrthrych dogfen cysylltiedig"
+      ],
+      [
+        5,
+        "id is-set dogfen"
+      ],
+      [
+        6,
+        "id casgliad"
+      ],
+      [
+        6,
+        "id casgliad cysylltiedig"
+      ],
+      [
+        6,
+        "id is-set casgliad"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_is_set_dogfen"
+      ],
+      [
+        0,
+        "enw_is_set_dogfen"
+      ],
+      [
+        0,
+        "manylion_is_set_dogfen"
+      ],
+      [
+        1,
+        "id_is_set_casgliad"
+      ],
+      [
+        1,
+        "enw_is_set_casgliad"
+      ],
+      [
+        1,
+        "manylion_is_set_casgliad"
+      ],
+      [
+        2,
+        "id_gwrthrych_dogfen"
+      ],
+      [
+        2,
+        "id_gwrthrych_dogfen_rhiant"
+      ],
+      [
+        2,
+        "perchennog"
+      ],
+      [
+        2,
+        "disgrifiad"
+      ],
+      [
+        2,
+        "manylion_eraill"
+      ],
+      [
+        3,
+        "id_casgliad"
+      ],
+      [
+        3,
+        "id_casgliad_rhiant"
+      ],
+      [
+        3,
+        "enw_casgliad"
+      ],
+      [
+        3,
+        "disgrifiad_casgliad"
+      ],
+      [
+        4,
+        "id_gwrthrych_dogfen"
+      ],
+      [
+        4,
+        "id_casgliad"
+      ],
+      [
+        5,
+        "id_gwrthrych_dogfen"
+      ],
+      [
+        5,
+        "id_gwrthrych_dogfen_cysylltiedig"
+      ],
+      [
+        5,
+        "id_is_set_dogfen"
+      ],
+      [
+        6,
+        "id_casgliad"
+      ],
+      [
+        6,
+        "id_casgliad_cysylltiedig"
+      ],
+      [
+        6,
+        "id_is_set_casgliad"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "cre_dogfen_a_chasgliadau",
+    "foreign_keys": [
+      [
+        17,
+        12
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        19,
+        7
+      ],
+      [
+        18,
+        7
+      ],
+      [
+        23,
+        4
+      ],
+      [
+        22,
+        12
+      ],
+      [
+        21,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      7,
+      12,
+      16,
+      18,
+      21
+    ],
+    "table_names": [
+      "is-setiau dogfen",
+      "is-setiau casgliad",
+      "gwrthrychau dogfen",
+      "casgliadau",
+      "dogfennau mewn casgliadau",
+      "aelodau is-set dogfen",
+      "aelodau is-set casgliad"
+    ],
+    "table_names_original": [
+      "is_setiau_dogfen",
+      "is_setiau_casgliad",
+      "gwrthrychau_dogfen",
+      "casgliadau",
+      "dogfennau_mewn_casgliadau",
+      "aelodau_is_set_dogfen",
+      "aelodau_is_set_casgliad"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id prifysgol"
+      ],
+      [
+        0,
+        "enw prifysgol"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "talaith"
+      ],
+      [
+        0,
+        "enw tîm"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        0,
+        "cofrestriad"
+      ],
+      [
+        0,
+        "cynhadledd gartref"
+      ],
+      [
+        1,
+        "safle"
+      ],
+      [
+        1,
+        "id prifysgol"
+      ],
+      [
+        1,
+        "pwynt enw da"
+      ],
+      [
+        1,
+        "pwynt ymchwil"
+      ],
+      [
+        1,
+        "pwynt dyfynnu"
+      ],
+      [
+        1,
+        "cyfanswm"
+      ],
+      [
+        2,
+        "id prif bwnc"
+      ],
+      [
+        2,
+        "enw prif bwnc"
+      ],
+      [
+        2,
+        "cod prif bwnc"
+      ],
+      [
+        3,
+        "safle"
+      ],
+      [
+        3,
+        "id prifysgol"
+      ],
+      [
+        3,
+        "id prif bwnc"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_prifysgol"
+      ],
+      [
+        0,
+        "enw_prifysgol"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "talaith"
+      ],
+      [
+        0,
+        "enw_tim"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        0,
+        "cofrestriad"
+      ],
+      [
+        0,
+        "cynhadledd_gartref"
+      ],
+      [
+        1,
+        "safle"
+      ],
+      [
+        1,
+        "id_prifysgol"
+      ],
+      [
+        1,
+        "pwynt_enw_da"
+      ],
+      [
+        1,
+        "pwynt_ymchwil"
+      ],
+      [
+        1,
+        "pwynt_dyfynnu"
+      ],
+      [
+        1,
+        "cyfanswm"
+      ],
+      [
+        2,
+        "id_prif_bwnc"
+      ],
+      [
+        2,
+        "enw_prif_bwnc"
+      ],
+      [
+        2,
+        "cod_prif_bwnc"
+      ],
+      [
+        3,
+        "safle"
+      ],
+      [
+        3,
+        "id_prifysgol"
+      ],
+      [
+        3,
+        "id_prif_bwnc"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "safle_prifysgol",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        20,
+        15
+      ],
+      [
+        19,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      15,
+      18
+    ],
+    "table_names": [
+      "prifysgol",
+      "safle cyffredinol",
+      "prif bwnc",
+      "safle prif bwnc"
+    ],
+    "table_names_original": [
+      "prifysgol",
+      "safle_cyffredinol",
+      "prif_bwnc",
+      "safle_prif_bwnc"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw cyntaf"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "blas"
+      ],
+      [
+        1,
+        "bwyd"
+      ],
+      [
+        1,
+        "pris"
+      ],
+      [
+        2,
+        "derbynneb"
+      ],
+      [
+        2,
+        "trefnol"
+      ],
+      [
+        2,
+        "eitem"
+      ],
+      [
+        3,
+        "rhif derbynneb"
+      ],
+      [
+        3,
+        "dyddiad"
+      ],
+      [
+        3,
+        "id cwsmer"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw_cyntaf"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "blas"
+      ],
+      [
+        1,
+        "bwyd"
+      ],
+      [
+        1,
+        "pris"
+      ],
+      [
+        2,
+        "derbynneb"
+      ],
+      [
+        2,
+        "trefnol"
+      ],
+      [
+        2,
+        "eitem"
+      ],
+      [
+        3,
+        "rhif_derbynneb"
+      ],
+      [
+        3,
+        "dyddiad"
+      ],
+      [
+        3,
+        "id_cwsmer"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number"
+    ],
+    "db_id": "becws_1",
+    "foreign_keys": [
+      [
+        10,
+        4
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4,
+      8,
+      11
+    ],
+    "table_names": [
+      "cwsmeriaid",
+      "nwyddau",
+      "eitemau",
+      "derbynebau"
+    ],
+    "table_names_original": [
+      "cwsmeriaid",
+      "nwyddau",
+      "eitemau",
+      "derbynebau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id sianel"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "sianel ddaearol analog"
+      ],
+      [
+        0,
+        "sianel ddaearol ddigidol"
+      ],
+      [
+        0,
+        "rhyngrwyd"
+      ],
+      [
+        1,
+        "id cyfarwyddwr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "oedran"
+      ],
+      [
+        2,
+        "id rhaglen"
+      ],
+      [
+        2,
+        "blwyddyn dechrau"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "id cyfarwyddwr"
+      ],
+      [
+        2,
+        "id sianel"
+      ],
+      [
+        3,
+        "id cyfarwyddwr"
+      ],
+      [
+        3,
+        "id sianel"
+      ],
+      [
+        3,
+        "ai'r cyfarwyddwr cyntaf"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_sianel"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "sianel_ddaearol_analog"
+      ],
+      [
+        0,
+        "sianel_ddaearol_ddigidol"
+      ],
+      [
+        0,
+        "rhyngrwyd"
+      ],
+      [
+        1,
+        "id_cyfarwyddwr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "oedran"
+      ],
+      [
+        2,
+        "id_rhaglen"
+      ],
+      [
+        2,
+        "blwyddyn_dechrau"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "id_cyfarwyddwr"
+      ],
+      [
+        2,
+        "id_sianel"
+      ],
+      [
+        3,
+        "id_cyfarwyddwr"
+      ],
+      [
+        3,
+        "id_sianel"
+      ],
+      [
+        3,
+        "air_cyfarwyddwr_cyntaf"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "others"
+    ],
+    "db_id": "sianeli_bbc",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        14,
+        6
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      9,
+      14
+    ],
+    "table_names": [
+      "sianel",
+      "cyfarwyddwr",
+      "rhaglen",
+      "gweinyddiaeth cyfarwyddwr"
+    ],
+    "table_names_original": [
+      "sianel",
+      "cyfarwyddwr",
+      "rhaglen",
+      "gweinyddiaeth_cyfarwyddwr"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "credyd aelodaeth"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "credyd aelodaeth"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        2,
+        "blwyddyn model"
+      ],
+      [
+        2,
+        "math o system yriant"
+      ],
+      [
+        2,
+        "cyfradd economi tanwydd gyfunol"
+      ],
+      [
+        2,
+        "cyfradd economi tanwydd dinas"
+      ],
+      [
+        2,
+        "cyfradd economi tanwydd priffordd"
+      ],
+      [
+        2,
+        "cost fesul 25 milltir"
+      ],
+      [
+        2,
+        "cost flynyddol tanwydd"
+      ],
+      [
+        2,
+        "nodiadau"
+      ],
+      [
+        3,
+        "id"
+      ],
+      [
+        3,
+        "id cwsmer"
+      ],
+      [
+        3,
+        "id gostyngiad"
+      ],
+      [
+        3,
+        "id cerbydau"
+      ],
+      [
+        3,
+        "cyfanswm oriau"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "credyd_aelodaeth"
+      ],
+      [
+        1,
+        "id"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "credyd_aelodaeth"
+      ],
+      [
+        2,
+        "id"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        2,
+        "blwyddyn_model"
+      ],
+      [
+        2,
+        "math_o_system_yriant"
+      ],
+      [
+        2,
+        "cyfradd_economi_tanwydd_gyfunol"
+      ],
+      [
+        2,
+        "cyfradd_economi_tanwydd_dinas"
+      ],
+      [
+        2,
+        "cyfradd_economi_tanwydd_priffordd"
+      ],
+      [
+        2,
+        "cost_fesul_25_milltir"
+      ],
+      [
+        2,
+        "cost_flynyddol_tanwydd"
+      ],
+      [
+        2,
+        "nodiadau"
+      ],
+      [
+        3,
+        "id"
+      ],
+      [
+        3,
+        "id_cwsmer"
+      ],
+      [
+        3,
+        "id_gostyngiad"
+      ],
+      [
+        3,
+        "id_cerbydau"
+      ],
+      [
+        3,
+        "cyfanswm_oriau"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "rhentu_cerbyd",
+    "foreign_keys": [
+      [
+        20,
+        5
+      ],
+      [
+        21,
+        8
+      ],
+      [
+        19,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      8,
+      18
+    ],
+    "table_names": [
+      "cwsmeriaid",
+      "gostyngiad",
+      "cerbydau",
+      "hanes rhentu"
+    ],
+    "table_names_original": [
+      "cwsmeriaid",
+      "gostyngiad",
+      "cerbydau",
+      "hanes_rhentu"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "enw gorsaf"
+      ],
+      [
+        0,
+        "yn eiddo ers"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        1,
+        "id radio"
+      ],
+      [
+        1,
+        "trosglwyddydd"
+      ],
+      [
+        1,
+        "radio mhz"
+      ],
+      [
+        1,
+        "2fm mhz"
+      ],
+      [
+        1,
+        "rnag mhz"
+      ],
+      [
+        1,
+        "lyric fm mhz"
+      ],
+      [
+        1,
+        "erp kw"
+      ],
+      [
+        2,
+        "id sioe deledu"
+      ],
+      [
+        2,
+        "enw sioe deledu"
+      ],
+      [
+        2,
+        "is-deitl"
+      ],
+      [
+        2,
+        "enw sioe nesaf"
+      ],
+      [
+        2,
+        "dyddiad darlledu gwreiddiol"
+      ],
+      [
+        3,
+        "id sianel dinas"
+      ],
+      [
+        3,
+        "id radio"
+      ],
+      [
+        3,
+        "ar-lein"
+      ],
+      [
+        4,
+        "id sianel dinas"
+      ],
+      [
+        4,
+        "id sioe deledu"
+      ],
+      [
+        4,
+        "ar-lein"
+      ],
+      [
+        4,
+        "am ddim"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id"
+      ],
+      [
+        0,
+        "dinas"
+      ],
+      [
+        0,
+        "enw_gorsaf"
+      ],
+      [
+        0,
+        "yn_eiddo_ers"
+      ],
+      [
+        0,
+        "cysylltiad"
+      ],
+      [
+        1,
+        "id_radio"
+      ],
+      [
+        1,
+        "trosglwyddydd"
+      ],
+      [
+        1,
+        "radio_mhz"
+      ],
+      [
+        1,
+        "c_2fm_mhz"
+      ],
+      [
+        1,
+        "rnag_mhz"
+      ],
+      [
+        1,
+        "lyric_fm_mhz"
+      ],
+      [
+        1,
+        "erp_kw"
+      ],
+      [
+        2,
+        "id_sioe_deledu"
+      ],
+      [
+        2,
+        "enw_sioe_deledu"
+      ],
+      [
+        2,
+        "is_deitl"
+      ],
+      [
+        2,
+        "enw_sioe_nesaf"
+      ],
+      [
+        2,
+        "dyddiad_darlledu_gwreiddiol"
+      ],
+      [
+        3,
+        "id_sianel_dinas"
+      ],
+      [
+        3,
+        "id_radio"
+      ],
+      [
+        3,
+        "ar_lein"
+      ],
+      [
+        4,
+        "id_sianel_dinas"
+      ],
+      [
+        4,
+        "id_sioe_deledu"
+      ],
+      [
+        4,
+        "ar_lein"
+      ],
+      [
+        4,
+        "am_ddim"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "others",
+      "number",
+      "number",
+      "others",
+      "others"
+    ],
+    "db_id": "sioeau_teledu",
+    "foreign_keys": [
+      [
+        19,
+        6
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        22,
+        13
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      13,
+      18,
+      21
+    ],
+    "table_names": [
+      "sianel dinas",
+      "radio",
+      "sioe deledu",
+      "radio sianel dinas",
+      "sioe deledu sianel dinas"
+    ],
+    "table_names_original": [
+      "sianel_dinas",
+      "radio",
+      "sioe_deledu",
+      "radio_sianel_dinas",
+      "sioe_deledu_sianel_dinas"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cleient"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cyfeiriad"
+      ],
+      [
+        0,
+        "numcc"
+      ],
+      [
+        1,
+        "id archeb"
+      ],
+      [
+        1,
+        "id cleient"
+      ],
+      [
+        1,
+        "dyddiad archeb"
+      ],
+      [
+        1,
+        "dyddiad dod i ben"
+      ],
+      [
+        2,
+        "id awdur"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        3,
+        "isbn"
+      ],
+      [
+        3,
+        "teitl"
+      ],
+      [
+        3,
+        "awdur"
+      ],
+      [
+        3,
+        "pris prynu"
+      ],
+      [
+        3,
+        "pris gwerthu"
+      ],
+      [
+        4,
+        "isbn"
+      ],
+      [
+        4,
+        "awdur"
+      ],
+      [
+        5,
+        "isbn"
+      ],
+      [
+        5,
+        "id archeb"
+      ],
+      [
+        5,
+        "swm"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cleient"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cyfeiriad"
+      ],
+      [
+        0,
+        "numcc"
+      ],
+      [
+        1,
+        "id_archeb"
+      ],
+      [
+        1,
+        "id_cleient"
+      ],
+      [
+        1,
+        "dyddiad_archeb"
+      ],
+      [
+        1,
+        "dyddiad_dod_i_ben"
+      ],
+      [
+        2,
+        "id_awdur"
+      ],
+      [
+        2,
+        "enw"
+      ],
+      [
+        3,
+        "isbn"
+      ],
+      [
+        3,
+        "teitl"
+      ],
+      [
+        3,
+        "awdur"
+      ],
+      [
+        3,
+        "pris_prynu"
+      ],
+      [
+        3,
+        "pris_gwerthu"
+      ],
+      [
+        4,
+        "isbn"
+      ],
+      [
+        4,
+        "awdur"
+      ],
+      [
+        5,
+        "isbn"
+      ],
+      [
+        5,
+        "id_archeb"
+      ],
+      [
+        5,
+        "swm"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "time",
+      "time",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "llyfr_1",
+    "foreign_keys": [
+      [
+        16,
+        11
+      ],
+      [
+        19,
+        5
+      ],
+      [
+        18,
+        11
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9,
+      11,
+      16,
+      18
+    ],
+    "table_names": [
+      "cleient",
+      "archebion",
+      "awdur",
+      "llyfr",
+      "llyfr awdur",
+      "archeb lyfrau"
+    ],
+    "table_names_original": [
+      "cleient",
+      "archebion",
+      "awdur",
+      "llyfr",
+      "llyfr_awdur",
+      "archeb_lyfrau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id adeilad"
+      ],
+      [
+        0,
+        "id rhanbarth"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cyfeiriad"
+      ],
+      [
+        0,
+        "nifer lloriau"
+      ],
+      [
+        0,
+        "blwyddyn cwblhau"
+      ],
+      [
+        1,
+        "id rhanbarth"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "prifddinas"
+      ],
+      [
+        1,
+        "arwynebedd"
+      ],
+      [
+        1,
+        "poblogaeth"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_adeilad"
+      ],
+      [
+        0,
+        "id_rhanbarth"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "cyfeiriad"
+      ],
+      [
+        0,
+        "nifer_lloriau"
+      ],
+      [
+        0,
+        "blwyddyn_cwblhau"
+      ],
+      [
+        1,
+        "id_rhanbarth"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "prifddinas"
+      ],
+      [
+        1,
+        "arwynebedd"
+      ],
+      [
+        1,
+        "poblogaeth"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "adeilad_rhanbarth",
+    "foreign_keys": [
+      [
+        2,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7
+    ],
+    "table_names": [
+      "adeilad",
+      "rhanbarth"
+    ],
+    "table_names_original": [
+      "adeilad",
+      "rhanbarth"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id gyrrwr"
+      ],
+      [
+        0,
+        "enw gyrrwr"
+      ],
+      [
+        0,
+        "cystadleuydd"
+      ],
+      [
+        0,
+        "gwneuthurwr"
+      ],
+      [
+        0,
+        "siasi"
+      ],
+      [
+        0,
+        "peiriant"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "ffordd"
+      ],
+      [
+        1,
+        "id gyrrwr"
+      ],
+      [
+        1,
+        "enw ras"
+      ],
+      [
+        1,
+        "safle blaen"
+      ],
+      [
+        1,
+        "lap gyflymaf"
+      ],
+      [
+        1,
+        "gyrrwr buddugol"
+      ],
+      [
+        1,
+        "tîm buddugol"
+      ],
+      [
+        1,
+        "adroddiad"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_gyrrwr"
+      ],
+      [
+        0,
+        "enw_gyrrwr"
+      ],
+      [
+        0,
+        "cystadleuydd"
+      ],
+      [
+        0,
+        "gwneuthurwr"
+      ],
+      [
+        0,
+        "siasi"
+      ],
+      [
+        0,
+        "peiriant"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        1,
+        "ffordd"
+      ],
+      [
+        1,
+        "id_gyrrwr"
+      ],
+      [
+        1,
+        "enw_ras"
+      ],
+      [
+        1,
+        "safle_blaen"
+      ],
+      [
+        1,
+        "lap_gyflymaf"
+      ],
+      [
+        1,
+        "gyrrwr_buddugol"
+      ],
+      [
+        1,
+        "tim_buddugol"
+      ],
+      [
+        1,
+        "adroddiad"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "ras_ffordd_ceir",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "gyrrwr",
+      "ras"
+    ],
+    "table_names_original": [
+      "gyrrwr",
+      "ras"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id dosbarth"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "arwynebedd km"
+      ],
+      [
+        0,
+        "poblogaeth"
+      ],
+      [
+        0,
+        "dwysedd km"
+      ],
+      [
+        0,
+        "gwefan llywodraeth"
+      ],
+      [
+        1,
+        "id llefarydd"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "oedran"
+      ],
+      [
+        1,
+        "teitl araith"
+      ],
+      [
+        1,
+        "safle"
+      ],
+      [
+        1,
+        "pwyntiau"
+      ],
+      [
+        2,
+        "id llefarydd"
+      ],
+      [
+        2,
+        "id dosbarth"
+      ],
+      [
+        2,
+        "blwyddyn dechrau"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_dosbarth"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "arwynebedd_km"
+      ],
+      [
+        0,
+        "poblogaeth"
+      ],
+      [
+        0,
+        "dwysedd_km"
+      ],
+      [
+        0,
+        "gwefan_llywodraeth"
+      ],
+      [
+        1,
+        "id_llefarydd"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "oedran"
+      ],
+      [
+        1,
+        "teitl_araith"
+      ],
+      [
+        1,
+        "safle"
+      ],
+      [
+        1,
+        "pwyntiau"
+      ],
+      [
+        2,
+        "id_llefarydd"
+      ],
+      [
+        2,
+        "id_dosbarth"
+      ],
+      [
+        2,
+        "blwyddyn_dechrau"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text"
+    ],
+    "db_id": "llefarydd_dosbarth",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      7,
+      13
+    ],
+    "table_names": [
+      "dosbarth",
+      "llefarydd",
+      "dosbarth llefarydd"
+    ],
+    "table_names_original": [
+      "dosbarth",
+      "llefarydd",
+      "dosbarth_llefarydd"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id platfform"
+      ],
+      [
+        0,
+        "enw platfform"
+      ],
+      [
+        0,
+        "ardal farchnad"
+      ],
+      [
+        0,
+        "safle lawrlwytho"
+      ],
+      [
+        1,
+        "id gêm"
+      ],
+      [
+        1,
+        "teitl"
+      ],
+      [
+        1,
+        "dyddiad rhyddhau"
+      ],
+      [
+        1,
+        "masnachfraint"
+      ],
+      [
+        1,
+        "datblygwyr"
+      ],
+      [
+        1,
+        "id platfform"
+      ],
+      [
+        1,
+        "unedau a werthwyd mewn miliynau"
+      ],
+      [
+        2,
+        "id chwaraewr"
+      ],
+      [
+        2,
+        "safle'r flwyddyn"
+      ],
+      [
+        2,
+        "enw chwaraewr"
+      ],
+      [
+        2,
+        "safle"
+      ],
+      [
+        2,
+        "coleg"
+      ],
+      [
+        3,
+        "id chwaraewr"
+      ],
+      [
+        3,
+        "id gêm"
+      ],
+      [
+        3,
+        "a yw'n weithredol"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_platfform"
+      ],
+      [
+        0,
+        "enw_platfform"
+      ],
+      [
+        0,
+        "ardal_farchnad"
+      ],
+      [
+        0,
+        "safle_lawrlwytho"
+      ],
+      [
+        1,
+        "id_gem"
+      ],
+      [
+        1,
+        "teitl"
+      ],
+      [
+        1,
+        "dyddiad_rhyddhau"
+      ],
+      [
+        1,
+        "masnachfraint"
+      ],
+      [
+        1,
+        "datblygwyr"
+      ],
+      [
+        1,
+        "id_platfform"
+      ],
+      [
+        1,
+        "unedau_a_werthwyd_mewn_miliynau"
+      ],
+      [
+        2,
+        "id_chwaraewr"
+      ],
+      [
+        2,
+        "safler_flwyddyn"
+      ],
+      [
+        2,
+        "enw_chwaraewr"
+      ],
+      [
+        2,
+        "safle"
+      ],
+      [
+        2,
+        "coleg"
+      ],
+      [
+        3,
+        "id_chwaraewr"
+      ],
+      [
+        3,
+        "id_gem"
+      ],
+      [
+        3,
+        "a_ywn_weithredol"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "others"
+    ],
+    "db_id": "gem_fideo",
+    "foreign_keys": [
+      [
+        10,
+        1
+      ],
+      [
+        18,
+        5
+      ],
+      [
+        17,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      12,
+      17
+    ],
+    "table_names": [
+      "platfform",
+      "gêm",
+      "chwaraewr",
+      "chwaraewr gêm"
+    ],
+    "table_names_original": [
+      "platfform",
+      "gem",
+      "chwaraewr",
+      "chwaraewr_gem"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod"
+      ],
+      [
+        0,
+        "lleoliad"
+      ],
+      [
+        0,
+        "capasiti"
+      ],
+      [
+        1,
+        "cod"
+      ],
+      [
+        1,
+        "cynnwys"
+      ],
+      [
+        1,
+        "gwerth"
+      ],
+      [
+        1,
+        "warws"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "cod"
+      ],
+      [
+        0,
+        "lleoliad"
+      ],
+      [
+        0,
+        "capasiti"
+      ],
+      [
+        1,
+        "cod"
+      ],
+      [
+        1,
+        "cynnwys"
+      ],
+      [
+        1,
+        "gwerth"
+      ],
+      [
+        1,
+        "warws"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "warws_1",
+    "foreign_keys": [
+      [
+        7,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      4
+    ],
+    "table_names": [
+      "warysau",
+      "bocsys"
+    ],
+    "table_names_original": [
+      "warysau",
+      "bocsys"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id myfyriwr"
+      ],
+      [
+        0,
+        "enw cyntaf"
+      ],
+      [
+        0,
+        "enw canol"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "rhywedd mfu"
+      ],
+      [
+        0,
+        "cyfeiriad myfyriwr"
+      ],
+      [
+        0,
+        "cyfeiriad e-bost"
+      ],
+      [
+        0,
+        "ffôn symudol"
+      ],
+      [
+        0,
+        "ffôn cartref"
+      ],
+      [
+        1,
+        "id cwestiwn"
+      ],
+      [
+        1,
+        "cod math cwestiwn"
+      ],
+      [
+        1,
+        "testun cwestiwn"
+      ],
+      [
+        2,
+        "id arholiad"
+      ],
+      [
+        2,
+        "cod pwnc"
+      ],
+      [
+        2,
+        "dyddiad arholiad"
+      ],
+      [
+        2,
+        "enw arholiad"
+      ],
+      [
+        3,
+        "id arholiad"
+      ],
+      [
+        3,
+        "id cwestiwn"
+      ],
+      [
+        4,
+        "id ateb dilys"
+      ],
+      [
+        4,
+        "id cwestiwn"
+      ],
+      [
+        4,
+        "testun ateb dilys"
+      ],
+      [
+        5,
+        "id ateb myfyriwr"
+      ],
+      [
+        5,
+        "id arholiad"
+      ],
+      [
+        5,
+        "id cwestiwn"
+      ],
+      [
+        5,
+        "id myfyriwr"
+      ],
+      [
+        5,
+        "dyddiad ateb"
+      ],
+      [
+        5,
+        "sylwadau"
+      ],
+      [
+        5,
+        "boddhaol yn"
+      ],
+      [
+        5,
+        "testun ateb myfyriwr"
+      ],
+      [
+        6,
+        "id ateb myfyriwr"
+      ],
+      [
+        6,
+        "id ateb dilys"
+      ],
+      [
+        6,
+        "testun ateb myfyriwr"
+      ],
+      [
+        6,
+        "boddhaol yn"
+      ],
+      [
+        6,
+        "asesiad"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_myfyriwr"
+      ],
+      [
+        0,
+        "enw_cyntaf"
+      ],
+      [
+        0,
+        "enw_canol"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "rhywedd_mfu"
+      ],
+      [
+        0,
+        "cyfeiriad_myfyriwr"
+      ],
+      [
+        0,
+        "cyfeiriad_e_bost"
+      ],
+      [
+        0,
+        "ffon_symudol"
+      ],
+      [
+        0,
+        "ffon_cartref"
+      ],
+      [
+        1,
+        "id_cwestiwn"
+      ],
+      [
+        1,
+        "cod_math_cwestiwn"
+      ],
+      [
+        1,
+        "testun_cwestiwn"
+      ],
+      [
+        2,
+        "id_arholiad"
+      ],
+      [
+        2,
+        "cod_pwnc"
+      ],
+      [
+        2,
+        "dyddiad_arholiad"
+      ],
+      [
+        2,
+        "enw_arholiad"
+      ],
+      [
+        3,
+        "id_arholiad"
+      ],
+      [
+        3,
+        "id_cwestiwn"
+      ],
+      [
+        4,
+        "id_ateb_dilys"
+      ],
+      [
+        4,
+        "id_cwestiwn"
+      ],
+      [
+        4,
+        "testun_ateb_dilys"
+      ],
+      [
+        5,
+        "id_ateb_myfyriwr"
+      ],
+      [
+        5,
+        "id_arholiad"
+      ],
+      [
+        5,
+        "id_cwestiwn"
+      ],
+      [
+        5,
+        "id_myfyriwr"
+      ],
+      [
+        5,
+        "dyddiad_ateb"
+      ],
+      [
+        5,
+        "sylwadau"
+      ],
+      [
+        5,
+        "boddhaol_yn"
+      ],
+      [
+        5,
+        "testun_ateb_myfyriwr"
+      ],
+      [
+        6,
+        "id_ateb_myfyriwr"
+      ],
+      [
+        6,
+        "id_ateb_dilys"
+      ],
+      [
+        6,
+        "testun_ateb_myfyriwr"
+      ],
+      [
+        6,
+        "boddhaol_yn"
+      ],
+      [
+        6,
+        "asesiad"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "time",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "time",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "arholiadau_ar_lein",
+    "foreign_keys": [
+      [
+        17,
+        13
+      ],
+      [
+        18,
+        10
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        23,
+        17
+      ],
+      [
+        24,
+        18
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        31,
+        19
+      ]
+    ],
+    "primary_keys": [
+      1,
+      10,
+      13,
+      17,
+      19,
+      22,
+      30
+    ],
+    "table_names": [
+      "myfyrwyr",
+      "cwestiynau",
+      "arholiadau",
+      "cwestiynau mewn arholiadau",
+      "atebion dilys",
+      "atebion myfyriwr",
+      "asesiadau myfyriwr"
+    ],
+    "table_names_original": [
+      "myfyrwyr",
+      "cwestiynau",
+      "arholiadau",
+      "cwestiynau_mewn_arholiadau",
+      "atebion_dilys",
+      "atebion_myfyriwr",
+      "asesiadau_myfyriwr"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id gwasanaeth"
+      ],
+      [
+        0,
+        "manylion gwasanaeth"
+      ],
+      [
+        1,
+        "id cwsmer"
+      ],
+      [
+        1,
+        "manylion cwsmer"
+      ],
+      [
+        2,
+        "id sianel"
+      ],
+      [
+        2,
+        "manylion sianel"
+      ],
+      [
+        3,
+        "id cwsmeriaid a gwasanaethau"
+      ],
+      [
+        3,
+        "id cwsmer"
+      ],
+      [
+        3,
+        "id gwasanaeth"
+      ],
+      [
+        3,
+        "manylion cwsmeriaid a gwasanaethau"
+      ],
+      [
+        4,
+        "id rhyngweithiad cwsmer"
+      ],
+      [
+        4,
+        "id sianel"
+      ],
+      [
+        4,
+        "id cwsmer"
+      ],
+      [
+        4,
+        "id gwasanaeth"
+      ],
+      [
+        4,
+        "cod statws"
+      ],
+      [
+        4,
+        "manylion gwasanaethau a sianeli"
+      ],
+      [
+        5,
+        "id platfform integreiddio"
+      ],
+      [
+        5,
+        "id rhyngweithiad cwsmer"
+      ],
+      [
+        5,
+        "manylion platfform integreiddio"
+      ],
+      [
+        6,
+        "id dadansoddol"
+      ],
+      [
+        6,
+        "id cwsmeriaid a gwasanaethau"
+      ],
+      [
+        6,
+        "adnabod patrymau"
+      ],
+      [
+        6,
+        "cod math haen ddadansoddol"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_gwasanaeth"
+      ],
+      [
+        0,
+        "manylion_gwasanaeth"
+      ],
+      [
+        1,
+        "id_cwsmer"
+      ],
+      [
+        1,
+        "manylion_cwsmer"
+      ],
+      [
+        2,
+        "id_sianel"
+      ],
+      [
+        2,
+        "manylion_sianel"
+      ],
+      [
+        3,
+        "id_cwsmeriaid_a_gwasanaethau"
+      ],
+      [
+        3,
+        "id_cwsmer"
+      ],
+      [
+        3,
+        "id_gwasanaeth"
+      ],
+      [
+        3,
+        "manylion_cwsmeriaid_a_gwasanaethau"
+      ],
+      [
+        4,
+        "id_rhyngweithiad_cwsmer"
+      ],
+      [
+        4,
+        "id_sianel"
+      ],
+      [
+        4,
+        "id_cwsmer"
+      ],
+      [
+        4,
+        "id_gwasanaeth"
+      ],
+      [
+        4,
+        "cod_statws"
+      ],
+      [
+        4,
+        "manylion_gwasanaethau_a_sianeli"
+      ],
+      [
+        5,
+        "id_platfform_integreiddio"
+      ],
+      [
+        5,
+        "id_rhyngweithiad_cwsmer"
+      ],
+      [
+        5,
+        "manylion_platfform_integreiddio"
+      ],
+      [
+        6,
+        "id_dadansoddol"
+      ],
+      [
+        6,
+        "id_cwsmeriaid_a_gwasanaethau"
+      ],
+      [
+        6,
+        "adnabod_patrymau"
+      ],
+      [
+        6,
+        "cod_math_haen_ddadansoddol"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text"
+    ],
+    "db_id": "shifft_llywodraeth",
+    "foreign_keys": [
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        18,
+        11
+      ],
+      [
+        21,
+        7
+      ]
+    ],
+    "primary_keys": [
+      1,
+      3,
+      5,
+      7,
+      11,
+      17,
+      20
+    ],
+    "table_names": [
+      "gwasanaethau",
+      "cwsmeriaid",
+      "sianeli",
+      "cwsmeriaid a gwasanaethau",
+      "rhyngweithiadau cwsmer",
+      "platfform integreiddio",
+      "haen ddadansoddol"
+    ],
+    "table_names_original": [
+      "gwasanaethau",
+      "cwsmeriaid",
+      "sianeli",
+      "cwsmeriaid_a_gwasanaethau",
+      "rhyngweithiadau_cwsmer",
+      "platfform_integreiddio",
+      "haen_ddadansoddol"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id artist"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw cyntaf"
+      ],
+      [
+        0,
+        "blwyddyn geni"
+      ],
+      [
+        0,
+        "blwyddyn marwolaeth"
+      ],
+      [
+        1,
+        "id paentiad"
+      ],
+      [
+        1,
+        "teitl"
+      ],
+      [
+        1,
+        "blwyddyn"
+      ],
+      [
+        1,
+        "uchder mm"
+      ],
+      [
+        1,
+        "lled mm"
+      ],
+      [
+        1,
+        "cyfrwng"
+      ],
+      [
+        1,
+        "cyfrwng ar"
+      ],
+      [
+        1,
+        "lleoliad"
+      ],
+      [
+        1,
+        "id peintiwr"
+      ],
+      [
+        2,
+        "id cerflun"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "blwyddyn"
+      ],
+      [
+        2,
+        "cyfrwng"
+      ],
+      [
+        2,
+        "lleoliad"
+      ],
+      [
+        2,
+        "id cerflunydd"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_artist"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw_cyntaf"
+      ],
+      [
+        0,
+        "blwyddyn_geni"
+      ],
+      [
+        0,
+        "blwyddyn_marwolaeth"
+      ],
+      [
+        1,
+        "id_paentiad"
+      ],
+      [
+        1,
+        "teitl"
+      ],
+      [
+        1,
+        "blwyddyn"
+      ],
+      [
+        1,
+        "uchder_mm"
+      ],
+      [
+        1,
+        "lled_mm"
+      ],
+      [
+        1,
+        "cyfrwng"
+      ],
+      [
+        1,
+        "cyfrwng_ar"
+      ],
+      [
+        1,
+        "lleoliad"
+      ],
+      [
+        1,
+        "id_peintiwr"
+      ],
+      [
+        2,
+        "id_cerflun"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "blwyddyn"
+      ],
+      [
+        2,
+        "cyfrwng"
+      ],
+      [
+        2,
+        "lleoliad"
+      ],
+      [
+        2,
+        "id_cerflunydd"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number"
+    ],
+    "db_id": "celf_1",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      6,
+      15
+    ],
+    "table_names": [
+      "artistiaid",
+      "paentiadau",
+      "cerfluniau"
+    ],
+    "table_names_original": [
+      "artistiaid",
+      "paentiadau",
+      "cerfluniau"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id myfyriwr"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw cyntaf"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "rhyw"
+      ],
+      [
+        0,
+        "prif bwnc"
+      ],
+      [
+        0,
+        "cynghorydd"
+      ],
+      [
+        0,
+        "cod dinas"
+      ],
+      [
+        1,
+        "cod dinas1"
+      ],
+      [
+        1,
+        "cod dinas2"
+      ],
+      [
+        1,
+        "pellter"
+      ],
+      [
+        2,
+        "cod dinas"
+      ],
+      [
+        2,
+        "enw dinas"
+      ],
+      [
+        2,
+        "talaith"
+      ],
+      [
+        2,
+        "gwlad"
+      ],
+      [
+        2,
+        "lledred"
+      ],
+      [
+        2,
+        "hydred"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_myfyriwr"
+      ],
+      [
+        0,
+        "cyfenw"
+      ],
+      [
+        0,
+        "enw_cyntaf"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "rhyw"
+      ],
+      [
+        0,
+        "prif_bwnc"
+      ],
+      [
+        0,
+        "cynghorydd"
+      ],
+      [
+        0,
+        "cod_dinas"
+      ],
+      [
+        1,
+        "cod_dinas1"
+      ],
+      [
+        1,
+        "cod_dinas2"
+      ],
+      [
+        1,
+        "pellter"
+      ],
+      [
+        2,
+        "cod_dinas"
+      ],
+      [
+        2,
+        "enw_dinas"
+      ],
+      [
+        2,
+        "talaith"
+      ],
+      [
+        2,
+        "gwlad"
+      ],
+      [
+        2,
+        "lledred"
+      ],
+      [
+        2,
+        "hydred"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "cyfeiriad_1",
+    "foreign_keys": [
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        9,
+        12
+      ]
+    ],
+    "primary_keys": [
+      1,
+      12
+    ],
+    "table_names": [
+      "myfyriwr",
+      "pellter uniongyrchol",
+      "dinas"
+    ],
+    "table_names_original": [
+      "myfyriwr",
+      "pellter_uniongyrchol",
+      "dinas"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id awdur"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "rhyw"
+      ],
+      [
+        1,
+        "id gwasg"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "elw misol biliwn"
+      ],
+      [
+        1,
+        "elw blynyddol biliwn"
+      ],
+      [
+        2,
+        "id llyfr"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "cyfres lyfrau"
+      ],
+      [
+        2,
+        "id awdur"
+      ],
+      [
+        2,
+        "id gwasg"
+      ],
+      [
+        2,
+        "swm gwerthiant"
+      ],
+      [
+        2,
+        "dyddiad rhyddhau"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_awdur"
+      ],
+      [
+        0,
+        "enw"
+      ],
+      [
+        0,
+        "oedran"
+      ],
+      [
+        0,
+        "rhyw"
+      ],
+      [
+        1,
+        "id_gwasg"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "elw_misol_biliwn"
+      ],
+      [
+        1,
+        "elw_blynyddol_biliwn"
+      ],
+      [
+        2,
+        "id_llyfr"
+      ],
+      [
+        2,
+        "teitl"
+      ],
+      [
+        2,
+        "cyfres_lyfrau"
+      ],
+      [
+        2,
+        "id_awdur"
+      ],
+      [
+        2,
+        "id_gwasg"
+      ],
+      [
+        2,
+        "swm_gwerthiant"
+      ],
+      [
+        2,
+        "dyddiad_rhyddhau"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "text",
+      "number",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text"
+    ],
+    "db_id": "gwasg_lyfrau",
+    "foreign_keys": [
+      [
+        13,
+        5
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      5,
+      9
+    ],
+    "table_names": [
+      "awdur",
+      "gwasg",
+      "llyfr"
+    ],
+    "table_names_original": [
+      "awdur",
+      "gwasg",
+      "llyfr"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id cerbyd"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "blwyddyn adeiladu"
+      ],
+      [
+        0,
+        "cyflymder brig"
+      ],
+      [
+        0,
+        "pŵer"
+      ],
+      [
+        0,
+        "adeiladwr"
+      ],
+      [
+        0,
+        "cyfanswm cynhyrchu"
+      ],
+      [
+        1,
+        "id gyrrwr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "dinasyddiaeth"
+      ],
+      [
+        1,
+        "cyfres rasio"
+      ],
+      [
+        2,
+        "id gyrrwr"
+      ],
+      [
+        2,
+        "id cerbyd"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_cerbyd"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "blwyddyn_adeiladu"
+      ],
+      [
+        0,
+        "cyflymder_brig"
+      ],
+      [
+        0,
+        "pwer"
+      ],
+      [
+        0,
+        "adeiladwr"
+      ],
+      [
+        0,
+        "cyfanswm_cynhyrchu"
+      ],
+      [
+        1,
+        "id_gyrrwr"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "dinasyddiaeth"
+      ],
+      [
+        1,
+        "cyfres_rasio"
+      ],
+      [
+        2,
+        "id_gyrrwr"
+      ],
+      [
+        2,
+        "id_cerbyd"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number"
+    ],
+    "db_id": "gyrrwr_cerbyd",
+    "foreign_keys": [
+      [
+        13,
+        1
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      12
+    ],
+    "table_names": [
+      "cerbyd",
+      "gyrrwr",
+      "gyrrwr cerbyd"
+    ],
+    "table_names_original": [
+      "cerbyd",
+      "gyrrwr",
+      "gyrrwr_cerbyd"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id clustffon"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "dosbarth"
+      ],
+      [
+        0,
+        "db gyrrwr-gyfatebol"
+      ],
+      [
+        0,
+        "gwneuthuriad"
+      ],
+      [
+        0,
+        "padiau clust"
+      ],
+      [
+        0,
+        "pris"
+      ],
+      [
+        1,
+        "id siop"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cymdogaeth"
+      ],
+      [
+        1,
+        "parcio"
+      ],
+      [
+        1,
+        "dyddiad agor"
+      ],
+      [
+        2,
+        "id siop"
+      ],
+      [
+        2,
+        "id clustffon"
+      ],
+      [
+        2,
+        "nifer"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_clustffon"
+      ],
+      [
+        0,
+        "model"
+      ],
+      [
+        0,
+        "dosbarth"
+      ],
+      [
+        0,
+        "db_gyrrwr_gyfatebol"
+      ],
+      [
+        0,
+        "gwneuthuriad"
+      ],
+      [
+        0,
+        "padiau_clust"
+      ],
+      [
+        0,
+        "pris"
+      ],
+      [
+        1,
+        "id_siop"
+      ],
+      [
+        1,
+        "enw"
+      ],
+      [
+        1,
+        "cymdogaeth"
+      ],
+      [
+        1,
+        "parcio"
+      ],
+      [
+        1,
+        "dyddiad_agor"
+      ],
+      [
+        2,
+        "id_siop"
+      ],
+      [
+        2,
+        "id_clustffon"
+      ],
+      [
+        2,
+        "nifer"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "siop_glustffonau",
+    "foreign_keys": [
+      [
+        14,
+        1
+      ],
+      [
+        13,
+        8
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8,
+      13
+    ],
+    "table_names": [
+      "clustffon",
+      "siop",
+      "stoc"
+    ],
+    "table_names_original": [
+      "clustffon",
+      "siop",
+      "stoc"
+    ]
+  },
+  {
+    "column_names": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id llyfr"
+      ],
+      [
+        0,
+        "teitl"
+      ],
+      [
+        0,
+        "math"
+      ],
+      [
+        0,
+        "tudalennau"
+      ],
+      [
+        0,
+        "penodau"
+      ],
+      [
+        0,
+        "sain"
+      ],
+      [
+        0,
+        "rhyddhau"
+      ],
+      [
+        1,
+        "id adolygiad"
+      ],
+      [
+        1,
+        "id llyfr"
+      ],
+      [
+        1,
+        "sgôr"
+      ],
+      [
+        1,
+        "darllenwyr mewn miliynau"
+      ],
+      [
+        1,
+        "safle"
+      ]
+    ],
+    "column_names_original": [
+      [
+        -1,
+        "*"
+      ],
+      [
+        0,
+        "id_llyfr"
+      ],
+      [
+        0,
+        "teitl"
+      ],
+      [
+        0,
+        "math"
+      ],
+      [
+        0,
+        "tudalennau"
+      ],
+      [
+        0,
+        "penodau"
+      ],
+      [
+        0,
+        "sain"
+      ],
+      [
+        0,
+        "rhyddhau"
+      ],
+      [
+        1,
+        "id_adolygiad"
+      ],
+      [
+        1,
+        "id_llyfr"
+      ],
+      [
+        1,
+        "sgor"
+      ],
+      [
+        1,
+        "darllenwyr_mewn_miliynau"
+      ],
+      [
+        1,
+        "safle"
+      ]
+    ],
+    "column_types": [
+      "text",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "text",
+      "text",
+      "number",
+      "number",
+      "number",
+      "number",
+      "number"
+    ],
+    "db_id": "adolygiad_llyfrau",
+    "foreign_keys": [
+      [
+        9,
+        1
+      ]
+    ],
+    "primary_keys": [
+      1,
+      8
+    ],
+    "table_names": [
+      "llyfr",
+      "adolygiad"
+    ],
+    "table_names_original": [
+      "llyfr",
+      "adolygiad"
+    ]
+  }
+]

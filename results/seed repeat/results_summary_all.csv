@@ -1,0 +1,2 @@
+run_name,condition,model_id,base_model,is_finetune,train_condition,dose,precision,loader,load_in_4bit,n_items,execution_accuracy,valid_sql_rate,easy,medium,hard,extra,scored_utc,prompt_version,notebook_version,gpu
+Qwen3.5-4B_welsh_full_lf_s3408_welsh,welsh,/content/drive/MyDrive/Syn-SQL Spider train  BIRD train/v2/seed variance/fine tune models/Qwen3.5-4B_welsh_full_lf_s3408/adapter,unsloth/Qwen3.5-4B,True,welsh,full,4bit,unsloth(train-stack),True,2057,0.7297,0.9703,0.8978,0.7426,0.6628,0.5477,2026-08-06T22:46:55.693800+00:00,p1,eval-v3.2+seedvar-v2,NVIDIA L4

@@ -1,0 +1,46 @@
+{
+ "armid": "qwen3_4b_think@think",
+ "key": "qwen3_4b_think",
+ "mode": "think",
+ "repo_used": "unsloth/Qwen3-4B-Thinking-2507",
+ "loader": "unsloth",
+ "params_b": 4.0,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.2 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "anchor's thinking twin",
+ "welsh": {
+  "execution_accuracy": 0.1992,
+  "valid_sql_rate": 0.2739,
+  "accuracy_by_hardness": {
+   "easy": 0.3818,
+   "extra": 0.0,
+   "hard": 0.0392,
+   "medium": 0.2577
+  },
+  "med_tokens": 1280,
+  "p90_tokens": 1280,
+  "med_s_item": 46.577,
+  "truncated": 171,
+  "n": 241,
+  "max_new_tokens": 1280,
+  "batch_size": 4
+ },
+ "scored_utc": "2026-07-23T14:05:27.955556Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.192,
+  "from": "new/baseline_sweep/qwen3_4b_think_think.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

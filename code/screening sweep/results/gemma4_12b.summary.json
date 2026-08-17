@@ -1,0 +1,42 @@
+{
+ "armid": "gemma4_12b",
+ "key": "gemma4_12b",
+ "mode": "direct",
+ "repo_used": "google/gemma-4-12B-it",
+ "loader": "unsloth",
+ "adapter_base": null,
+ "params_b": 12.0,
+ "precision": "4bit",
+ "gpu": "NVIDIA L4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v2.0 (eval-v3.2 harness, oom-backoff, adapter-aware, leak-proof cleanup, v1-data-pin)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.14.1",
+  "unsloth": "2026.7.2"
+ },
+ "note": "newest Gemma 12B (May 2026)",
+ "welsh": {
+  "execution_accuracy": 0.444,
+  "valid_sql_rate": 0.8963,
+  "accuracy_by_hardness": {
+   "easy": 0.5273,
+   "extra": 0.2368,
+   "hard": 0.4314,
+   "medium": 0.4845
+  },
+  "med_tokens": 28,
+  "p90_tokens": 89,
+  "med_s_item": 3.243,
+  "truncated": 7,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 4,
+  "batch_size_start": 4
+ },
+ "scored_utc": "2026-07-31T15:46:36.753749Z"
+}

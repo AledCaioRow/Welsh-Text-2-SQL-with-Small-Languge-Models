@@ -1,0 +1,11 @@
+Why this register holds one retrained arm. Written 10 August 2026, Aled's account.
+
+The seed repeat was planned as a wider reliability check: more than one arm was to be
+retrained on a second seed. The compute budget ran out after the first, so the register
+holds exactly one repeat, Qwen3.5-4B Welsh retrained at seed 3408 against the grid run
+at seed 3407 (0.7297 vs 0.7078, a 2.19 point range).
+
+n = 2 is therefore a budget fact, not a design choice. Anywhere the 2.19 point
+training-seed band is used as an interpretation threshold, it is quoted with that
+imprecision. Nothing further will be retrained: the project's compute ended on
+7 August 2026.

@@ -1,0 +1,31 @@
+{
+  "notebook": "ANALYSIS_tier1.ipynb (analysis-v1)",
+  "run_utc": "2026-08-10T10:38:48.465323+00:00",
+  "root": "/content/drive/MyDrive/Syn-SQL Spider train  BIRD train",
+  "bootstrap": {
+    "seed": 3407,
+    "resamples": 10000
+  },
+  "sample_seed": 3407,
+  "n_spider": 2057,
+  "runs_loaded": 57,
+  "clean_models": [
+    "gemma3_4b",
+    "gemma3_12b",
+    "qwen35_4b",
+    "qwen35_9b"
+  ],
+  "contaminated_adapter_families": [
+    "ministral3"
+  ],
+  "outputs": [
+    "A1_did_penalty_vs_frontier.csv",
+    "A2_frontier_vs_local_leaders.csv",
+    "A3_heterogeneity.csv",
+    "A3_heterogeneity_fit.json",
+    "A4_gain_decomposition.csv",
+    "A5_bird_by_difficulty.csv",
+    "A5_bird_vs_spider_gain.csv",
+    "A6_question_adequacy_sample.csv"
+  ]
+}

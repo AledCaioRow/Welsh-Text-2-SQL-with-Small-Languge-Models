@@ -1,0 +1,22 @@
+loader check - gemma-3-12b-it english base eval, unsloth vs banked transformers fallback
+written 2026-08-03T18:34:44.199508+00:00 by ONEOFF_gemma3_12b_en_unsloth_recheck.ipynb (oneoff-v1)
+
+A (this run)  unsloth_gemma-3-12b-it_english_4bit_uv2
+   loader unsloth, gpu NVIDIA L4, acc 0.7404 (1523/2057), valid 0.9820, scored 2026-08-03T18:34:37.241877+00:00
+B (banked)    unsloth_gemma-3-12b-it_english_4bit
+   loader transformers, gpu NVIDIA L4, acc 0.7453 (1533/2057), valid 0.9815, scored 2026-08-01T10:17:19.104216+00:00
+
+discordant pairs: A right, B wrong = 21   |   A wrong, B right = 31
+exact two-sided McNemar p = 0.21161   (not significant at 0.05)
+
+chat template sha: 7de1c58e208eda46 vs 7de1c58e208eda46 (identical)
+prompt sha: c7e8631a429b9e8e (asserted equal)
+versions A: {'torch': '2.10.0', 'transformers': '5.5.0', 'unsloth': '2026.7.2'}
+versions B: {'torch': '2.10.0', 'transformers': '5.5.0', 'unsloth': '2026.7.2'}
+
+reading: the banked run fell back to plain transformers when unsloth failed to load,
+for a reason lost with the session output (2026-08-01). Renders were identical (same
+prompt sha, same live chat template sha), so the loaders differ only in the
+quantisation/kernel path. A small non-significant delta closes the loader question;
+a significant one means the banked english number carries a loader effect - in that
+case flag it before comparing gemma adapter numbers against the banked base.

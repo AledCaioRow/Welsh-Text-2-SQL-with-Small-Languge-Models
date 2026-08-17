@@ -1,0 +1,46 @@
+{
+ "armid": "ministral3_3b",
+ "key": "ministral3_3b",
+ "mode": "direct",
+ "repo_used": "unsloth/Ministral-3-3B-Instruct-2512",
+ "loader": "unsloth",
+ "params_b": 3.8,
+ "precision": "4bit",
+ "gpu": "Tesla T4",
+ "seed": 3407,
+ "decoding": "greedy",
+ "prompt_version": "p1",
+ "notebook_version": "sweep-v1.2 (eval-v3.2 harness)",
+ "instruction_sha256": "c7e8631a429b9e8e",
+ "subset_n": 250,
+ "versions": {
+  "torch": "2.10.0",
+  "transformers": "5.5.0",
+  "unsloth": "2026.7.2"
+ },
+ "note": "newest small Mistral",
+ "welsh": {
+  "execution_accuracy": 0.3195,
+  "valid_sql_rate": 0.8133,
+  "accuracy_by_hardness": {
+   "easy": 0.5091,
+   "extra": 0.1316,
+   "hard": 0.2549,
+   "medium": 0.3196
+  },
+  "med_tokens": 68,
+  "p90_tokens": 123,
+  "med_s_item": 3.679,
+  "truncated": 3,
+  "n": 241,
+  "max_new_tokens": 256,
+  "batch_size": 8
+ },
+ "scored_utc": "2026-07-23T18:22:58.144210Z",
+ "rescore": {
+  "removed_excluded_db_items": 9,
+  "old_execution_accuracy": 0.324,
+  "from": "new/baseline_sweep/ministral3_3b.summary.json",
+  "utc": "2026-07-29T08:45:20+00:00"
+ }
+}

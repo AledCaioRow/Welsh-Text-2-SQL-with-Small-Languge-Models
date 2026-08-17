@@ -1,0 +1,1066 @@
+db_id,value_en,value_cy,flag
+activity_1,AsstProf,AsstProf,kept_loanword_or_name
+activity_1,Canoeing,Canu,translate
+activity_1,F,F,kept_code
+activity_1,Giuliano,Giuliano,kept_loanword_or_name
+activity_1,Goodrich,Goodrich,kept_loanword_or_name
+activity_1,Instructor,Hyfforddwr,translate
+activity_1,Jerry,Jerry,kept_loanword_or_name
+activity_1,Kayaking,Caiaciad,translate
+activity_1,Linda,Linda,kept_loanword_or_name
+activity_1,M,M,kept_code
+activity_1,Mark,Mark,kept_loanword_or_name
+activity_1,Michael,Michael,kept_loanword_or_name
+activity_1,NEB,NEB,kept_loanword_or_name
+activity_1,Prince,Tywysog,translate
+activity_1,Professor,Athro,translate
+activity_1,Smith,Smith,kept_loanword_or_name
+aircraft,%London%,%London%,kept_like_pattern
+aircraft,Australia,Awstralia,translate
+aircraft,London Gatwick,London Gatwick,kept_like_scanned_column
+aircraft,London Heathrow,London Heathrow,kept_like_scanned_column
+aircraft,Robinson R-22,Robinson R-22,kept_code
+allergy_1,CHI,CHI,kept_loanword_or_name
+allergy_1,Cat,Cat,kept_loanword_or_name
+allergy_1,Eggs,Awyr,translate
+allergy_1,F,F,kept_code
+allergy_1,HKG,HKG,kept_loanword_or_name
+allergy_1,Kim,Kim,kept_loanword_or_name
+allergy_1,Lisa,Lisa,kept_loanword_or_name
+allergy_1,M,M,kept_code
+allergy_1,Milk,Llac,translate
+allergy_1,Soy,Soia,translate
+allergy_1,animal,anifail,translate
+allergy_1,food,bwyd,translate
+apartment_rentals,%court%,%court%,kept_like_pattern
+apartment_rentals,Brenden,Brenden,kept_loanword_or_name
+apartment_rentals,Columbus Square,Columbus Square,kept_like_scanned_column
+apartment_rentals,Confirmed,Wedi'i gadarnhau,translate
+apartment_rentals,Duplex,Dwy-ddwy,translate
+apartment_rentals,Emma,Emma,kept_loanword_or_name
+apartment_rentals,Female,Merched,translate
+apartment_rentals,Flat,Fflat,translate
+apartment_rentals,Gym,Gym,kept_loanword_or_name
+apartment_rentals,Kyle,Kyle,kept_loanword_or_name
+apartment_rentals,Male,Dyn,translate
+apartment_rentals,Provisional,Cynamserol,translate
+apartment_rentals,Studio,Stiwdio,translate
+apartment_rentals,Suite 634,Suite 634,kept_code
+architecture,%Moulin%,%Moulin%,kept_like_pattern
+architecture,American,Americanaidd,translate
+architecture,Canadian,Canadaneaidd,translate
+architecture,Donceel,Donceel,kept_loanword_or_name
+architecture,Grondzeiler,Grondzeiler,kept_loanword_or_name
+architecture,Kolob Arch,Kolob Arch,kept_like_scanned_column
+architecture,Rainbow Bridge,Rainbow Bridge,kept_like_scanned_column
+architecture,female,fenyw,translate
+architecture,male,dynol,translate
+baseball_1,Atlanta,Atlanta,kept_loanword_or_name
+baseball_1,Barker,Barker,kept_loanword_or_name
+baseball_1,Boston Red Stockings,Boston Red Stockings,kept_loanword_or_name
+baseball_1,Columbia Park,Parc Columbia,translate
+baseball_1,Len,Len,kept_loanword_or_name
+baseball_1,NY,NY,kept_loanword_or_name
+baseball_1,R,R,kept_code
+baseball_1,USA,USA,kept_loanword_or_name
+baseball_1,Washington Nationals,Cenedlaetholwyr Washington,translate
+baseball_1,Y,Y,kept_code
+baseball_1,Yale University,Prifysgol Yale,translate
+behavior_monitoring,%man%,%man%,kept_like_pattern
+behavior_monitoring,197,197,kept_code
+behavior_monitoring,918,918,kept_code
+behavior_monitoring,AFTER,Ar ôl,translate
+behavior_monitoring,Emma,Emma,kept_loanword_or_name
+behavior_monitoring,Fahey,Fahey,kept_loanword_or_name
+behavior_monitoring,Fanny,Fanny,kept_loanword_or_name
+behavior_monitoring,Lyla,Lyla,kept_loanword_or_name
+behavior_monitoring,Medhurst,Medhurst,kept_loanword_or_name
+behavior_monitoring,NOISE,SGWIL,translate
+behavior_monitoring,Rohan,Rohan,kept_loanword_or_name
+behavior_monitoring,Schultz,Schultz,kept_loanword_or_name
+behavior_monitoring,Schuster,Schuster,kept_loanword_or_name
+behavior_monitoring,Texas,Texas,kept_loanword_or_name
+behavior_monitoring,VIOLENCE,Trais,translate
+behavior_monitoring,Wisconsin,Wisconsin,kept_loanword_or_name
+bike_1,12/%,12/%,kept_like_pattern
+bike_1,8/%,8/%,kept_like_pattern
+bike_1,Fog,Cwmwl,translate
+bike_1,Mountain View,Mountain View,kept_loanword_or_name
+bike_1,Palo Alto,Palo Alto,kept_loanword_or_name
+bike_1,Rain,Glaw,translate
+bike_1,San Francisco,San Francisco,kept_loanword_or_name
+bike_1,San Jose,San Jose,kept_loanword_or_name
+body_builder,%January%,%January%,kept_like_pattern
+book_2,Elaine Lee,Elaine Lee,kept_loanword_or_name
+book_2,Person,Person,kept_loanword_or_name
+book_2,Wiley,Wiley,kept_loanword_or_name
+browser_web,%Opera%,%Opera%,kept_like_pattern
+browser_web,Broadband,Band eang,translate
+browser_web,CACHEbox,CACHEbox,kept_like_scanned_column
+browser_web,CProxy,CProxy,kept_like_scanned_column
+browser_web,Fasterfox,Fasterfox,kept_like_scanned_column
+browser_web,Internet Explorer,Internet Explorer,kept_like_scanned_column
+browser_web,Opera,Opera,kept_like_scanned_column
+browser_web,Safari,Safari,kept_like_scanned_column
+candidate_poll,F,F,kept_code
+candidate_poll,M,M,kept_code
+chinook_1,%a%,%a%,kept_like_pattern
+chinook_1,%gmail.com%,%gmail.com%,kept_like_pattern
+chinook_1,%you%,%you%,kept_like_pattern
+chinook_1,70174,70174,kept_code
+chinook_1,AAC audio file,AAC audio file,kept_like_scanned_column
+chinook_1,AC/DC,AC/DC,kept_code
+chinook_1,Astrid,Astrid,kept_loanword_or_name
+chinook_1,Balls to the Wall,Balls to the Wall,kept_like_scanned_column
+chinook_1,Brazil,Brasil,translate
+chinook_1,Calgary,Calgary,kept_loanword_or_name
+chinook_1,Edmonton,Edmonton,kept_loanword_or_name
+chinook_1,Germany,Yr Almaen,translate
+chinook_1,Gruber,Gruber,kept_loanword_or_name
+chinook_1,Jazz,Jazz,kept_like_scanned_column
+chinook_1,Latin,Latin,kept_like_scanned_column
+chinook_1,Leonie,Leonie,kept_loanword_or_name
+chinook_1,Metallica,Metallica,kept_like_scanned_column
+chinook_1,NY,NY,kept_loanword_or_name
+chinook_1,Pop,Pop,kept_like_scanned_column
+chinook_1,Reggae,Reggae,kept_like_scanned_column
+chinook_1,Rock,Rock,kept_like_scanned_column
+chinook_1,luisg@embraer.com.br,luisg@embraer.com.br,kept_code
+cinema,%Dummy%,%Dummy%,kept_like_pattern
+city_record,1994 FIFA World Cup qualification,1994 FIFA World Cup qualification,kept_code
+city_record,Nanjing ( Jiangsu ),Nanjing ( Jiangsu ),kept_nonalpha
+city_record,Shanghai,Shanghai,kept_loanword_or_name
+city_record,Taizhou ( Zhejiang ),Taizhou ( Zhejiang ),kept_nonalpha
+climbing,Switzerland,Swistir,translate
+climbing,Uganda,Uganda,kept_loanword_or_name
+climbing,United Kingdom,Prydain,translate
+climbing,West Germany,Gorllewin yr Almaen,translate
+club_1,600,600,kept_code
+club_1,AKW,AKW,kept_loanword_or_name
+club_1,BAL,BAL,kept_loanword_or_name
+club_1,Bootup Baltimore,Cychwyn Baltimore,translate
+club_1,CTO,CTO,kept_loanword_or_name
+club_1,Davis,Davis,kept_loanword_or_name
+club_1,Eric,Eric,kept_loanword_or_name
+club_1,F,F,kept_code
+club_1,HHH,HHH,kept_loanword_or_name
+club_1,HOU,Sut,translate
+club_1,Hopkins Student Enterprises,Busnesau Myfyrwyr Hopkins,translate
+club_1,Kim,Kim,kept_loanword_or_name
+club_1,Linda,Linda,kept_loanword_or_name
+club_1,M,M,kept_code
+club_1,Pen and Paper Gaming,Chwarae Pen a Papur,translate
+club_1,President,Cyfarwyddwr,translate
+club_1,Smith,Smith,kept_loanword_or_name
+club_1,Steven,Steven,kept_loanword_or_name
+club_1,Tai,Tai,kept_loanword_or_name
+club_1,Tennis Club,Clwb Tennis,translate
+club_1,Tracy,Tracy,kept_loanword_or_name
+coffee_shop,Black,Du,translate
+coffee_shop,Harford,Harford,kept_loanword_or_name
+coffee_shop,Hartford,Hartford,kept_loanword_or_name
+coffee_shop,May,Mai,translate
+coffee_shop,Waterbury,Waterbury,kept_loanword_or_name
+college_1,%Statistics%,%Statistics%,kept_like_pattern
+college_1,A,A,kept_code
+college_1,ACCT-211,ACCT-211,kept_code
+college_1,Accounting,Cyfrifiaduriaeth,translate
+college_1,BUS,BUS,kept_loanword_or_name
+college_1,Biology,Biwleg,translate
+college_1,C,C,kept_code
+college_1,CIS-220,CIS-220,kept_code
+college_1,Computer Info. Systems,Gwybodaeth Gyfrifiadurol,translate
+college_1,DRE 102,DRE 102,kept_code
+college_1,Graztevski,Graztevski,kept_loanword_or_name
+college_1,Heffington,Heffington,kept_loanword_or_name
+college_1,History,Hanes,translate
+college_1,KLR209,KLR209,kept_code
+college_1,MA,MA,kept_loanword_or_name
+college_1,PROF,PROF,kept_loanword_or_name
+college_1,Ph.D.,Ph.D,translate
+college_1,QM-261,QM-261,kept_code
+college_1,S%,S%,kept_like_pattern
+college_1,Smithson,Smithson,kept_like_scanned_column
+college_2,%Soisalon%,%Soisalon%,kept_like_pattern
+college_2,%dar%,%dar%,kept_like_pattern
+college_2,Art,Celfyddydau,translate
+college_2,Biology,Biwleg,translate
+college_2,C Programming,C Rhaglunio,translate
+college_2,Chandler,Chandler,kept_loanword_or_name
+college_2,Comp. Sci.,Comp. Gwyddoniaeth,translate
+college_2,Differential Geometry,Geometreg wahaniaethu,translate
+college_2,Fall,Fall,kept_like_scanned_column
+college_2,Finance,Finance,kept_like_scanned_column
+college_2,History,Hanes,translate
+college_2,International Finance,Cyllid Rhyngwladol,translate
+college_2,Lamberton,Lamberton,kept_loanword_or_name
+college_2,Marketing,Marchnata,translate
+college_2,Math,Mathemateg,translate
+college_2,Mobile Computing,Cyfrifiadur symudol,translate
+college_2,Physics,Ffiseg,translate
+college_2,Psychology,Seicoleg,translate
+college_2,Spring,Gwanwyn,translate
+college_2,Statistics,Ystadegau,translate
+college_3,%a%,%a%,kept_like_pattern
+college_3,AS,AS,kept_loanword_or_name
+college_3,B,B,kept_code
+college_3,Barton,Barton,kept_loanword_or_name
+college_3,COMPUTER LITERACY,ADDAILDAD cyfrifiadurol,translate
+college_3,Computer Science,Gwyddoniaeth Gyfrifiadurol,translate
+college_3,EN,EN,kept_mt_failed
+college_3,F,F,kept_code
+college_3,INTRODUCTION TO COMPUTER SCIENCE,Cyflwyniad i Wyddoniaeth cyfrifiadurol,translate
+college_3,M,M,kept_code
+college_3,MTW,MTW,kept_loanword_or_name
+college_3,Mergenthaler,Mergenthaler,kept_loanword_or_name
+college_3,NEB,NEB,kept_loanword_or_name
+college_3,NYC,New York,translate
+college_3,Professor,Athro,translate
+college_3,Smith,Smith,kept_loanword_or_name
+company_1,F,F,kept_code
+company_1,Houston,Houston,kept_loanword_or_name
+company_1,Spouse,Cyfansoddwr,translate
+company_employee,Banking,Bancyddol,translate
+company_employee,Oil and gas,Olew a nwy,translate
+company_employee,Retailing,Manwerthu,translate
+company_employee,USA,USA,kept_loanword_or_name
+company_office,Banking,Bancyddol,translate
+company_office,China,Tsieina,translate
+company_office,Conglomerate,Cynghlwm,translate
+company_office,USA,USA,kept_loanword_or_name
+company_office,on-hold,ar-gwarchod,translate
+county_public_safety,East,Dwyrain,translate
+county_public_safety,West,Gorllewin,translate
+cre_Doc_Control_Systems,ED,ED,kept_loanword_or_name
+cre_Doc_Control_Systems,Koby,Koby,kept_loanword_or_name
+cre_Doc_Control_Systems,Paper,Papur,translate
+cre_Doc_Control_Systems,UPS,UPS,kept_loanword_or_name
+cre_Doc_Control_Systems,USPS,USPS,kept_loanword_or_name
+cre_Doc_Control_Systems,done,wedi ei wneud,translate
+cre_Doc_Control_Systems,working,gweithio,translate
+cre_Doc_Tracking_DB,Armani,Armani,kept_loanword_or_name
+cre_Doc_Tracking_DB,BK,BK,kept_loanword_or_name
+cre_Doc_Tracking_DB,CV,CV,kept_loanword_or_name
+cre_Doc_Tracking_DB,Canada,Canada,kept_loanword_or_name
+cre_Doc_Tracking_DB,Ebba,Ebba,kept_loanword_or_name
+cre_Doc_Tracking_DB,Editor,Golygydd,translate
+cre_Doc_Tracking_DB,HR,HR,kept_loanword_or_name
+cre_Doc_Tracking_DB,How to read a book,How to read a book,kept_long_title
+cre_Doc_Tracking_DB,Human Resource,Cyfoeth Dynol,translate
+cre_Doc_Tracking_DB,MG,MG,kept_loanword_or_name
+cre_Doc_Tracking_DB,Manager,Rheolwr,translate
+cre_Doc_Tracking_DB,Marry CV,Priodi CV,translate
+cre_Doc_Tracking_DB,Paper,Papur,translate
+cre_Doc_Tracking_DB,Proof Reader,Darllenydd prawf,translate
+cre_Doc_Tracking_DB,RV,RV,kept_loanword_or_name
+cre_Doc_Tracking_DB,Robin CV,CV Robin,translate
+cre_Doc_Tracking_DB,x,x,kept_code
+cre_Docs_and_Epenses,%5%,%5%,kept_like_pattern
+cre_Docs_and_Epenses,%s%,%s%,kept_like_pattern
+cre_Docs_and_Epenses,BK,BK,kept_loanword_or_name
+cre_Docs_and_Epenses,CV,CV,kept_loanword_or_name
+cre_Docs_and_Epenses,Film,Ffilm,translate
+cre_Docs_and_Epenses,GV,GV,kept_loanword_or_name
+cre_Docs_and_Epenses,Government,Llywodraeth,translate
+cre_Docs_and_Epenses,Graph Database project,Prosiect Databesi Graff,translate
+cre_Docs_and_Epenses,King Book,King Book,kept_like_scanned_column
+cre_Docs_and_Epenses,Noel CV,Noel CV,kept_like_scanned_column
+cre_Docs_and_Epenses,ORG,ORG,kept_loanword_or_name
+cre_Docs_and_Epenses,Private Project,Prosiect preifat,translate
+cre_Docs_and_Epenses,SF,SF,kept_loanword_or_name
+cre_Drama_Workshop_Groups,Alaska,Alaska,kept_loanword_or_name
+cre_Drama_Workshop_Groups,Ashley,Ashley,kept_loanword_or_name
+cre_Drama_Workshop_Groups,CA,CA,kept_loanword_or_name
+cre_Drama_Workshop_Groups,China,Tsieina,translate
+cre_Drama_Workshop_Groups,FJA Filming,FJA Filming,kept_loanword_or_name
+cre_Drama_Workshop_Groups,Feliciaberg,Feliciaberg,kept_loanword_or_name
+cre_Drama_Workshop_Groups,Harold,Harold,kept_loanword_or_name
+cre_Drama_Workshop_Groups,MasterCard,MasterCard,kept_loanword_or_name
+cre_Drama_Workshop_Groups,Rob Dinning,Rob Dinning,kept_loanword_or_name
+cre_Drama_Workshop_Groups,film,ffilm,translate
+cre_Drama_Workshop_Groups,photo,llun,translate
+cre_Drama_Workshop_Groups,stop,stopio,translate
+cre_Theme_park,%film%,%film%,kept_like_pattern
+cre_Theme_park,254 Ottilie Junction,254 Ottilie Junction,kept_code
+cre_Theme_park,5,5,kept_code
+cre_Theme_park,660 Shea Crescent,660 Shea Crescent,kept_code
+cre_Theme_park,Alison,Alison,kept_loanword_or_name
+cre_Theme_park,Marcelle,Marcelle,kept_loanword_or_name
+cre_Theme_park,Rosalind,Rosalind,kept_loanword_or_name
+cre_Theme_park,UK Gallery,UK Gallery,kept_like_scanned_column
+cre_Theme_park,US museum,Amgueddfa'r Unol Daleithiau,translate
+cre_Theme_park,Vincent,Vincent,kept_loanword_or_name
+cre_Theme_park,Vivian,Vivian,kept_loanword_or_name
+cre_Theme_park,bus,bws,translate
+cre_Theme_park,film festival,ŵyl ffilm,translate
+cre_Theme_park,game1,game1,kept_code
+cre_Theme_park,park,parc,translate
+cre_Theme_park,shopping,siopa,translate
+cre_Theme_park,walk,cerdded,translate
+csu_1,Chico,Chico,kept_loanword_or_name
+csu_1,Long Beach State University,Prifysgol Wladwriaethol Long Beach,translate
+csu_1,Los Angeles,Los Angeles,kept_loanword_or_name
+csu_1,Northridge,Northridge,kept_loanword_or_name
+csu_1,Orange,Orange,kept_loanword_or_name
+csu_1,San Francisco,San Francisco,kept_loanword_or_name
+csu_1,San Francisco State University,Prifysgol Stanol San Francisco,translate
+csu_1,San Jose State University,Prifysgol San Jose,translate
+culture_company,Alyson,Alyson,kept_loanword_or_name
+culture_company,China,Tsieina,translate
+customer_complaints,%wrau%,%wrau%,kept_like_pattern
+customer_complaints,Chocolate,Siocled,translate
+customer_complaints,Good Credit Rating,Rateiddio Credyd Da,translate
+customer_complaints,Product Failure,Mistrwydd Cynnyrch,translate
+customer_complaints,vbogisich@example.org,vbogisich@example.org,kept_code
+customer_deliveries,California,California,kept_loanword_or_name
+customer_deliveries,Success,Llwyddiant,translate
+customer_deliveries,Visa,Visa,kept_loanword_or_name
+customers_and_addresses,%Alex%,%Alex%,kept_like_pattern
+customers_and_addresses,%Americano%,%Americano%,kept_like_pattern
+customers_and_addresses,%Latte%,%Latte%,kept_like_pattern
+customers_and_addresses,2018-03-17 07:13:53,2018-03-17 07:13:53,kept_code
+customers_and_addresses,4%,4%,kept_like_pattern
+customers_and_addresses,Americano,Americano,kept_like_scanned_column
+customers_and_addresses,Arizona,Arizona,kept_loanword_or_name
+customers_and_addresses,Cancelled,Canelwyd,translate
+customers_and_addresses,Cash,Ariannol,translate
+customers_and_addresses,Colorado,Colorado,kept_loanword_or_name
+customers_and_addresses,Delivered,Cyflwynwyd,translate
+customers_and_addresses,East Julianaside,Dwyrain Julianaside,translate
+customers_and_addresses,Email,E-bost,translate
+customers_and_addresses,Gleasonmouth,Gleasonmouth,kept_loanword_or_name
+customers_and_addresses,Lake Geovannyton,Llyn Geovannyton,translate
+customers_and_addresses,Latte,Latte,kept_like_scanned_column
+customers_and_addresses,Maudie Kertzmann,Maudie Kertzmann,kept_like_scanned_column
+customers_and_addresses,Rodrick Heaney,Rodrick Heaney,kept_like_scanned_column
+customers_and_addresses,Second time,Y tro ail,translate
+customers_and_addresses,Texas,Texas,kept_loanword_or_name
+customers_and_addresses,Tillman Ernser,Tillman Ernser,kept_like_scanned_column
+customers_and_invoices,337,337,kept_code
+customers_and_invoices,900,900,kept_code
+customers_and_invoices,Keeling,Cwblhau,translate
+customers_and_invoices,Meaghan,Meaghan,kept_loanword_or_name
+customers_and_products_contacts,Completed,Wedi'i gwblhau,translate
+customers_and_products_contacts,Credit Card,Card Credyd,translate
+customers_and_products_contacts,Part,Rhan,translate
+customers_and_products_contacts,USA,USA,kept_loanword_or_name
+customers_campaigns_ecommerce,Cancelled,Canelwyd,translate
+customers_campaigns_ecommerce,FedEx,FedEx,kept_loanword_or_name
+customers_campaigns_ecommerce,No Response,Dim Ateb,translate
+customers_campaigns_ecommerce,Order,Gorchymyn,translate
+customers_campaigns_ecommerce,Paid,Cyflogedig,translate
+customers_card_transactions,162,162,kept_code
+customers_card_transactions,338,338,kept_code
+customers_card_transactions,4560596484842,4560596484842,kept_code
+customers_card_transactions,Aniyah,Aniyah,kept_loanword_or_name
+customers_card_transactions,Art,Celfyddydau,translate
+customers_card_transactions,Blanche,Blanche,kept_loanword_or_name
+customers_card_transactions,Credit,Credyd,translate
+customers_card_transactions,Debit,Debi,translate
+customers_card_transactions,Feest,Ffesty,translate
+customers_card_transactions,Huels,Huels,kept_loanword_or_name
+customers_card_transactions,Turcotte,Turcotte,kept_loanword_or_name
+decoration_competition,Canada,Canada,kept_loanword_or_name
+decoration_competition,United States,Unol Daleithiau,translate
+department_management,%Ha%,%Ha%,kept_like_pattern
+department_management,Alabama,Alabama,kept_loanword_or_name
+department_management,California,California,kept_loanword_or_name
+department_management,Homeland Security,Homeland Security,kept_like_scanned_column
+department_management,Treasury,Treasury,kept_like_scanned_column
+department_management,Yes,Ie,translate
+department_store,%TN%,%TN%,kept_like_pattern
+department_store,%WY%,%WY%,kept_like_pattern
+department_store,2016%,2016%,kept_like_pattern
+department_store,Cancelled,Canelwyd,translate
+department_store,Clerical Staff,Staff Llyfrgell,translate
+department_store,Clothes,Dillad,translate
+department_store,Credit Card,Card Credyd,translate
+department_store,Department Manager,Rheolwr Adran,translate
+department_store,Hardware,Hardware,kept_loanword_or_name
+department_store,New,Newydd,translate
+department_store,Pending,Yn aros,translate
+department_store,Sales Person,Person gwerthu,translate
+department_store,South,De,translate
+department_store,keyboard,bysellfwrdd,translate
+department_store,managing,rheoli,translate
+department_store,marketing,marchnata,translate
+department_store,red jeans,jeans coch,translate
+device,Android,Android,kept_loanword_or_name
+device,Apple,Apple,kept_loanword_or_name
+document_management,%CV%,%CV%,kept_like_pattern
+document_management,Acknowledgement,Adnabyddiaeth,translate
+document_management,David CV,David CV,kept_like_scanned_column
+dorm_1,%Donor%,%Donor%,kept_like_pattern
+dorm_1,Anonymous Donor Hall,Anonymous Donor Hall,kept_like_scanned_column
+dorm_1,BAL,BAL,kept_loanword_or_name
+dorm_1,F,F,kept_code
+dorm_1,HKG,HKG,kept_loanword_or_name
+dorm_1,M,M,kept_code
+dorm_1,PHL,PHL,kept_loanword_or_name
+dorm_1,Smith,Smith,kept_loanword_or_name
+dorm_1,Smith Hall,Smith Hall,kept_like_scanned_column
+dorm_1,Study Room,Ystafell astudio,translate
+dorm_1,TV Lounge,Lwfan deledu,translate
+dorm_1,X,X,kept_code
+driving_school,%a%,%a%,kept_like_pattern
+driving_school,%s%,%s%,kept_like_pattern
+driving_school,Bernhard,Bernhard,kept_loanword_or_name
+driving_school,Cancelled,Canelwyd,translate
+driving_school,Carole,Carole,kept_like_scanned_column
+driving_school,Completed,Wedi'i gwblhau,translate
+driving_school,Damianfort,Damianfort,kept_loanword_or_name
+driving_school,Georgia,Georgia,kept_loanword_or_name
+driving_school,Good Customer,Cwsmer Da,translate
+driving_school,Goodwin,Goodwin,kept_loanword_or_name
+driving_school,Janessa,Janessa,kept_like_scanned_column
+driving_school,Kohler,Kohler,kept_loanword_or_name
+driving_school,Lockmanfurt,Lockmanfurt,kept_loanword_or_name
+driving_school,Ludie,Ludie,kept_like_scanned_column
+driving_school,Marina,Marina,kept_like_scanned_column
+driving_school,Ray,Ray,kept_like_scanned_column
+driving_school,Rylan,Rylan,kept_like_scanned_column
+driving_school,Sawayn,Sawayn,kept_loanword_or_name
+e_government,%6862 Kaitlyn Knolls%,%6862 Kaitlyn Knolls%,kept_like_pattern
+e_government,%Party%,%Party%,kept_like_pattern
+e_government,Colorado,Colorado,kept_loanword_or_name
+e_government,Labour Party,Labour Party,kept_like_scanned_column
+e_government,enrico09@example.com,enrico09@example.com,kept_code
+e_learning,%son%,%son%,kept_like_pattern
+e_learning,Bernie,Bernie,kept_like_scanned_column
+e_learning,Cathrine,Cathrine,kept_like_scanned_column
+e_learning,Computer Science,Gwyddoniaeth Gyfrifiadurol,translate
+e_learning,Fail,Diystyru,translate
+e_learning,Jaskolski,Jaskolski,kept_loanword_or_name
+e_learning,Julio,Julio,kept_like_scanned_column
+e_learning,Karson,Karson,kept_like_scanned_column
+e_learning,Langosh,Langosh,kept_loanword_or_name
+e_learning,Pass,Mae'n pasio,translate
+e_learning,Spanish,Sbaeneg,translate
+e_learning,Ward,Ward,kept_loanword_or_name
+e_learning,Zieme,Gorllewin,translate
+e_learning,advanced database,gronfa ddata uwch,translate
+e_learning,data structure,strwythur data,translate
+e_learning,database,gronfa ddata,translate
+e_learning,operating system,system weithredu,translate
+election,Appropriations,Troseddau,translate
+election,Democratic,Democratig,translate
+election,Economic Matters,Materion Economaidd,translate
+election,Eliot Spitzer,Eliot Spitzer,kept_loanword_or_name
+election,Howard,Howard,kept_loanword_or_name
+election,Liberal,Rhyddfrydol,translate
+election_representative,Indiana,Indiana,kept_loanword_or_name
+election_representative,New York,Efrog Newydd,translate
+election_representative,Pennsylvania,Pennsylvania,kept_loanword_or_name
+election_representative,Republican,Poblogol,translate
+entertainment_awards,Program Talent Show,Rhaglen Sioe Talent,translate
+entertainment_awards,United States,Unol Daleithiau,translate
+entrepreneur,Peter Jones,Peter Jones,kept_loanword_or_name
+entrepreneur,Rachel Elnaugh,Rachel Elnaugh,kept_loanword_or_name
+entrepreneur,Simon Woodroffe,Simon Woodroffe,kept_loanword_or_name
+epinions_1,orange,o'r porthladdu,translate
+farm,Aliens,Diwydiannau,translate
+farm,Village,Gwledig,translate
+film_rank,%Universal%,%Universal%,kept_like_pattern
+film_rank,China,Tsieina,translate
+film_rank,Japan,Japan,kept_loanword_or_name
+film_rank,Nicholas Meyer,Nicholas Meyer,kept_loanword_or_name
+film_rank,Walter Hill,Walter Hill,kept_loanword_or_name
+flight_1,Airbus A340-300,Airbus A340-300,kept_code
+flight_1,Boeing 737-800,Boeing 737-800,kept_code
+flight_1,Honolulu,Honolulu,kept_loanword_or_name
+flight_1,John Williams,John Williams,kept_loanword_or_name
+flight_1,Los Angeles,Los Angeles,kept_loanword_or_name
+flight_1,Mark Young,Mark Young,kept_loanword_or_name
+flight_4,%International%,%International%,kept_like_pattern
+flight_4,American Airlines,American Airlines,kept_like_scanned_column
+flight_4,Argentina,Arddine,translate
+flight_4,Canada,Canada,kept_loanword_or_name
+flight_4,China,Tsieina,translate
+flight_4,Cuba,Cuba,kept_loanword_or_name
+flight_4,Goroka,Goroka,kept_loanword_or_name
+flight_4,Greenland,Gwlad Groenland,translate
+flight_4,Iceland,Iseldiroedd,translate
+flight_4,Italy,Eidal,translate
+flight_4,John F Kennedy International Airport,John F Kennedy International Airport,kept_long_title
+flight_4,New York,Efrog Newydd,translate
+flight_4,Orbit%,Orbit%,kept_like_pattern
+flight_4,Russia,Rwsia,translate
+flight_4,United States,Unol Daleithiau,translate
+flight_4,Y,Y,kept_code
+flight_company,%international%,%international%,kept_like_pattern
+flight_company,Billund Airport,Billund Airport,kept_like_scanned_column
+flight_company,Cargo,Llawdres,translate
+flight_company,Catering services,Gwasanaethau Catering,translate
+flight_company,Iceland,Iseldiroedd,translate
+flight_company,Thompson,Thompson,kept_loanword_or_name
+flight_company,United States,Unol Daleithiau,translate
+formula_1,09:00:00,09:00:00,kept_code
+formula_1,1,1,kept_code
+formula_1,12:00:00,12:00:00,kept_code
+formula_1,Australian Grand Prix,Grand Prix Awstralia,translate
+formula_1,Belgium,Gwlad Belg,translate
+formula_1,Chinese Grand Prix,Cystadleuaeth Fawr Tsieina,translate
+formula_1,France,Ffrainc,translate
+formula_1,German,Almaeneg,translate
+formula_1,Japanese,Japaneg,translate
+formula_1,Lewis,Lewis,kept_loanword_or_name
+formula_1,Malaysia,Malaysia,kept_loanword_or_name
+formula_1,Monaco Grand Prix,Cystadleuaeth Fawr Monaco,translate
+formula_1,Spain,Sbaen,translate
+formula_1,UK,UK,kept_loanword_or_name
+game_1,CHI,CHI,kept_loanword_or_name
+game_1,Call of Destiny,Galwad y Dyfodol,translate
+game_1,Collectible card game,Gêm cardiau casglu,translate
+game_1,David,Dafydd,translate
+game_1,F,F,kept_code
+game_1,Football,Pêl-droed,translate
+game_1,Lacrosse,Lacrosse,kept_loanword_or_name
+game_1,Linda,Linda,kept_loanword_or_name
+game_1,M,M,kept_code
+game_1,Massively multiplayer online game,Chwaraeon ar-lein aml-chwaraewr enfawr,translate
+game_1,Shieber,Shieber,kept_loanword_or_name
+game_1,Smith,Smith,kept_loanword_or_name
+game_1,Works of Widenius,Gweithredoedd Widenius,translate
+game_1,Y,Y,kept_code
+game_injury,%Bank%,%Bank%,kept_like_pattern
+game_injury,Foot injury,Anafiad troed,translate
+game_injury,Knee problem,Problem o'r genedl,translate
+game_injury,Thiago Motta,Thiago Motta,kept_loanword_or_name
+game_injury,Walter Samuel,Walter Samuel,kept_loanword_or_name
+gas_company,Banking,Bancyddol,translate
+gas_company,ExxonMobil,ExxonMobil,kept_loanword_or_name
+gas_company,Oil and gas,Olew a nwy,translate
+gas_company,USA,USA,kept_loanword_or_name
+gymnast,Santo Domingo,Santo Domingo,kept_loanword_or_name
+hospital_1,%senior%,%senior%,kept_like_pattern
+hospital_1,John Dorian,John Dorian,kept_loanword_or_name
+hospital_1,John Wen,John Wen,kept_loanword_or_name
+hospital_1,Procrastin-X,Procrastin-X,kept_loanword_or_name
+hospital_1,Psychiatry,Seicriaeth,translate
+hospital_1,Surgery,Gyrfa,translate
+hospital_1,Thesisin,Mae hyn yn,translate
+hospital_1,X,X,kept_code
+hr_1,%D%,%D%,kept_like_pattern
+hr_1,%J%,%J%,kept_like_pattern
+hr_1,%M%,%M%,kept_like_pattern
+hr_1,%S%,%S%,kept_like_pattern
+hr_1,%T%,%T%,kept_like_pattern
+hr_1,%m,%m,kept_like_pattern
+hr_1,%z%,%z%,kept_like_pattern
+hr_1,1987-09-07,1987-09-07,kept_code
+hr_1,2002-06-21,2002-06-21,kept_code
+hr_1,2007-11-05,2007-11-05,kept_code
+hr_1,2009-07-05,2009-07-05,kept_code
+hr_1,Clara,Clara,kept_like_scanned_column
+hr_1,Finance,Cyllid,translate
+hr_1,London,Llundain,translate
+hr_1,MK_MAN,MK_MAN,kept_code
+hr_1,Marketing,Marchnata,translate
+hr_1,McEwen,McEwen,kept_loanword_or_name
+hr_1,PU_MAN,PU_MAN,kept_code
+hr_1,Payam,Payam,kept_like_scanned_column
+hr_1,null,null,kept_loanword_or_name
+icfp_1,%Database%,%Database%,kept_like_pattern
+icfp_1,%Functional%,%Functional%,kept_like_pattern
+icfp_1,%ML%,%ML%,kept_like_pattern
+icfp_1,%Monadic%,%Monadic%,kept_like_pattern
+icfp_1,Aaron,Aaron,kept_loanword_or_name
+icfp_1,Amal,Amal,kept_loanword_or_name
+icfp_1,Atsushi,Atsushi,kept_loanword_or_name
+icfp_1,Binders Unbound,Binders Unbound,kept_like_scanned_column
+icfp_1,Blume,Blume,kept_loanword_or_name
+icfp_1,Gibbons,Gibon,translate
+icfp_1,Google,Google,kept_loanword_or_name
+icfp_1,Indiana University,Prifysgol Indiana,translate
+icfp_1,Japan,Japan,kept_loanword_or_name
+icfp_1,Jeremy,Jeremy,kept_loanword_or_name
+icfp_1,Katsuhiro,Katsuhiro,kept_loanword_or_name
+icfp_1,Matthias,Matthias,kept_loanword_or_name
+icfp_1,"Nameless ,  Painless","Heb Enw , Heb Boen",translate
+icfp_1,Ohori,Ohori,kept_loanword_or_name
+icfp_1,Olin,Olin,kept_loanword_or_name
+icfp_1,Shivers,Gwarth,translate
+icfp_1,Stephanie,Stephanie,kept_loanword_or_name
+icfp_1,Tokohu University,Prifysgol Tokohu,translate
+icfp_1,Turon,Turon,kept_loanword_or_name
+icfp_1,USA,USA,kept_loanword_or_name
+icfp_1,Ueno,Ueno,kept_loanword_or_name
+icfp_1,University of Oxford,Prifysgol Caerdydd,translate
+icfp_1,University of Pennsylvania,Prifysgol Pennsylvania,translate
+icfp_1,Weirich,Weirich,kept_loanword_or_name
+inn_1,%ROY%,%ROY%,kept_like_pattern
+inn_1,2010-09-21,2010-09-21,kept_code
+inn_1,2010-10-23,2010-10-23,kept_code
+inn_1,CONRAD,CONRAD,kept_like_scanned_column
+inn_1,DAMIEN,DAMIEN,kept_like_scanned_column
+inn_1,King,Brenin,translate
+inn_1,Queen,Frenhines,translate
+inn_1,ROY,ROY,kept_like_scanned_column
+inn_1,Recluse and defiance,Ynghysgod a gwrthwynebiad,translate
+inn_1,SELBIG,SELBIG,kept_loanword_or_name
+inn_1,SWEAZY,SWEAZY,kept_loanword_or_name
+inn_1,TRACHSEL,TRACHSEL,kept_loanword_or_name
+inn_1,modern,modern,kept_loanword_or_name
+inn_1,traditional,traddodiadol,translate
+insurance_and_eClaims,%Diana%,%Diana%,kept_like_pattern
+insurance_and_eClaims,Dayana Robel,Dayana Robel,kept_like_scanned_column
+insurance_and_eClaims,Deputy,Cynghorydd,translate
+insurance_and_eClaims,Open,Agored,translate
+insurance_and_eClaims,Uniform,Unfform,translate
+insurance_fnol,%Diana%,%Diana%,kept_like_pattern
+insurance_fnol,Close a policy,Gorffen polisi,translate
+insurance_fnol,Dayana Robel,Dayana Robel,kept_like_scanned_column
+insurance_fnol,Life Insurance,Yswiriant Bywyd,translate
+insurance_fnol,New policy application,Defnydd newydd o bolisi,translate
+insurance_fnol,Upgrade a policy,Adnewyddu polisi,translate
+insurance_policies,Visa,Visa,kept_loanword_or_name
+journal_committee,Photo,Lluniau,translate
+loan_1,%a%,%a%,kept_like_pattern
+loan_1,Auto,Auto,kept_loanword_or_name
+loan_1,Business,Busnes,translate
+loan_1,Mortgages,Prynciau morgais,translate
+loan_1,New York,Efrog Newydd,translate
+loan_1,New York City,Dinas Efrog Newydd,translate
+loan_1,Texas,Texas,kept_loanword_or_name
+loan_1,Utah,Utah,kept_loanword_or_name
+loan_1,checking,gwirio,translate
+loan_1,morningside,y bore,translate
+loan_1,saving,arbed,translate
+local_govt_and_lot,%Miss%,%Miss%,kept_like_pattern
+local_govt_and_lot,2017-06-19 02:59:21,2017-06-19 02:59:21,kept_code
+local_govt_and_lot,Close,Agor,translate
+local_govt_and_lot,Denesik and Sons Party,Denesik a Mhlant Parti,translate
+local_govt_and_lot,Unsatisfied,Unsatisfied,kept_like_scanned_column
+local_govt_in_alabama,%Dr.%,%Dr.%,kept_like_pattern
+local_govt_in_alabama,Fail,Diystyru,translate
+local_govt_in_alabama,Kenyatta Kuhn,Kenyatta Kuhn,kept_like_scanned_column
+local_govt_in_alabama,Marriage,Priodas,translate
+local_govt_in_alabama,Organizer,Cynhelir,translate
+local_govt_in_alabama,Success,Llwyddiant,translate
+local_govt_mdm,%en%,%en%,kept_like_pattern
+local_govt_mdm,Electoral,Electoral,kept_like_scanned_column
+local_govt_mdm,"Gottlieb ,  Becker and Wyman","Gottlieb ,  Becker and Wyman",kept_long_title
+local_govt_mdm,"Schmidt ,  Kertzmann and Lubowitz","Schmidt ,  Kertzmann and Lubowitz",kept_long_title
+local_govt_mdm,Tax,Tax,kept_like_scanned_column
+machine_repair,CLE,CLE,kept_loanword_or_name
+machine_repair,CWS,CWS,kept_loanword_or_name
+machine_repair,NYY,NYY,kept_loanword_or_name
+manufactory_1,Andy,Andy,kept_loanword_or_name
+manufactory_1,Austin,Austin,kept_loanword_or_name
+manufactory_1,Beijing,Beijing,kept_loanword_or_name
+manufactory_1,Creative Labs,Creative Labs,kept_like_scanned_column
+manufactory_1,DVD drive,DVD drive,kept_like_scanned_column
+manufactory_1,James,James,kept_loanword_or_name
+manufactory_1,S%,S%,kept_like_pattern
+manufactory_1,Sony,Sony,kept_like_scanned_column
+manufactory_1,Taiwan,Taiwan,kept_loanword_or_name
+manufactory_1,Tokyo,Tokyo,kept_loanword_or_name
+match_season,%English%,%English%,kept_like_pattern
+match_season,Columbus Crew,Crew Columbus,translate
+match_season,Defender,Amddiffynwr,translate
+match_season,Dublin,Dublin,kept_loanword_or_name
+match_season,Duke,Dywysog,translate
+match_season,Forward,Y tu blaen,translate
+match_season,Indonesia,Indonesia,kept_loanword_or_name
+match_season,Maryland,Maryland,kept_loanword_or_name
+match_season,Midfielder,Canolbwyr,translate
+match_season,Ryley Goldner,Ryley Goldner,kept_loanword_or_name
+match_season,UCLA,UCLA,kept_loanword_or_name
+medicine_enzyme_interaction,%ALA%,%ALA%,kept_like_pattern
+medicine_enzyme_interaction,ALA synthase,ALA synthase,kept_like_scanned_column
+medicine_enzyme_interaction,Amisulpride,Amisulpride,kept_like_scanned_column
+medicine_enzyme_interaction,Aripiprazole,Aripiprazole,kept_like_scanned_column
+medicine_enzyme_interaction,Cytosol,Cytosol,kept_loanword_or_name
+medicine_enzyme_interaction,Heme,Heme,kept_loanword_or_name
+medicine_enzyme_interaction,No,Na,translate
+medicine_enzyme_interaction,Protoporphyrinogen IX,Protoporphyrinogen IX,kept_loanword_or_name
+medicine_enzyme_interaction,Yes,Ie,translate
+medicine_enzyme_interaction,activitor,gweithgynhyrchydd,translate
+medicine_enzyme_interaction,inhibitor,cyfyngydd,translate
+mountain_photos,%Digital%,%Digital%,kept_like_pattern
+mountain_photos,Aberdare Range,Aberdare Range,kept_loanword_or_name
+mountain_photos,Ethiopia,Ethiopia,kept_loanword_or_name
+mountain_photos,Lasta Massif,Massif Lasta,translate
+mountain_photos,Morocco,Morocco,kept_loanword_or_name
+mountain_photos,Olympus,Olympus,kept_loanword_or_name
+mountain_photos,Sigma,Sigma,kept_loanword_or_name
+mountain_photos,Toubkal Atlas,Atlas Toubkal,translate
+movie_1,%Mike%,%Mike%,kept_like_pattern
+movie_1,Avatar,Avatar,kept_loanword_or_name
+movie_1,Brittany Harris,Brittany Harris,kept_like_scanned_column
+movie_1,Chris Jackson,Chris Jackson,kept_like_scanned_column
+movie_1,Daniel Lewis,Daniel Lewis,kept_like_scanned_column
+movie_1,Gone with the Wind,Wedi mynd â'r gwynt,translate
+movie_1,James Cameron,James Cameron,kept_like_scanned_column
+movie_1,Sarah Martinez,Sarah Martinez,kept_like_scanned_column
+movie_1,Steven Spielberg,Steven Spielberg,kept_loanword_or_name
+movie_1,null,null,kept_loanword_or_name
+music_1,%Mar%,%Mar%,kept_like_pattern
+music_1,%love%,%love%,kept_like_pattern
+music_1,3:%,3:%,kept_like_pattern
+music_1,4:%,4:%,kept_like_pattern
+music_1,Bangladesh,Bangladesh,kept_loanword_or_name
+music_1,Female,Merched,translate
+music_1,Male,Dyn,translate
+music_1,UK,UK,kept_loanword_or_name
+music_1,bangla,bangla,kept_collision
+music_1,blues,ffliw,translate
+music_1,english,english,kept_collision
+music_1,modern,modern,kept_loanword_or_name
+music_1,mp3,mp3,kept_code
+music_1,mp4,mp4,kept_code
+music_1,pop,pop,kept_loanword_or_name
+music_2,% the %,% the %,kept_like_pattern
+music_2,A Bar In Amsterdam,Bar yn Amsterdam,translate
+music_2,A Kiss Before You Go: Live in Hamburg,A Kiss Before You Go: Live in Hamburg,kept_nonalpha
+music_2,Badlands,Tirwallau,translate
+music_2,Demon Kitty Rag,Gatty Demon Rag,translate
+music_2,Der Kapitan,Der Kapitan,kept_loanword_or_name
+music_2,Flash,Flas,translate
+music_2,Heilo,Heilo,kept_loanword_or_name
+music_2,Le Pop,Le Pop,kept_loanword_or_name
+music_2,Marianne,Marianne,kept_loanword_or_name
+music_2,Solveig,Solveig,kept_loanword_or_name
+music_2,Studio,Stiwdio,translate
+music_2,Universal Music Group,Grŵp Cerddoriaeth Cynhwysol,translate
+music_2,back,yn ôl,translate
+music_2,drums,drwmiau,translate
+music_2,lead,bly,translate
+music_2,shared,rhannu,translate
+music_4,Awarded,Cyfarwyddwyd,translate
+music_4,Best Song,Cân Gorau,translate
+music_4,Gorgoroth,Gorgoroth,kept_loanword_or_name
+music_4,Nominated,Cyflwynwyd,translate
+music_4,Triumfall,Trwmfwl,translate
+musical,Bob Fosse,Bob Fosse,kept_loanword_or_name
+musical,Cleavant Derricks,Cleavant Derricks,kept_loanword_or_name
+musical,Drama Desk Award,Gwobr Drama Desk,translate
+musical,The Phantom of the Opera,The Phantom of the Opera,kept_long_title
+musical,Tony Award,Gwobr Tony,translate
+network_2,Alice,Alice,kept_loanword_or_name
+network_2,Austin,Austin,kept_loanword_or_name
+network_2,Bob,Bob,kept_loanword_or_name
+network_2,Dan,Dan,kept_loanword_or_name
+network_2,Zach,Zach,kept_loanword_or_name
+network_2,doctor,meddyg,translate
+network_2,engineer,peiriannwr,translate
+network_2,female,fenyw,translate
+network_2,male,dynol,translate
+network_2,new york city,dinas Efrog Newydd,translate
+network_2,student,myfyriwr,translate
+news_report,England,Lloegr,translate
+news_report,Wales,Cymru,translate
+party_host,Spring,Gwanwyn,translate
+party_host,Teqnology,Technoleg,translate
+party_people,Annaual Meeting,Cyfarfod Blynyddol,translate
+party_people,Progress Party,Blaid y Cynnydd,translate
+party_people,United Kingdom,Prydain,translate
+performance_attendance,Bell Centre,Canolfan Bell,translate
+performance_attendance,TD Garden,TD Garden,kept_loanword_or_name
+performance_attendance,Violin,Ffiolin,translate
+perpetrator,China,Tsieina,translate
+perpetrator,Japan,Japan,kept_loanword_or_name
+phone_1,Full,Full,kept_like_pattern
+phone_1,Graphics,Graffeg,translate
+phone_1,LG-P760,LG-P760,kept_code
+phone_1,No,Na,translate
+phone_1,Nokia Corporation,Nokia Corporation,kept_loanword_or_name
+phone_1,Provisional,Provisional,kept_like_scanned_column
+phone_1,Text,Text,kept_loanword_or_name
+phone_market,Sprint,Cyflymder,translate
+phone_market,TMobile,TMobile,kept_loanword_or_name
+pilot_record,Bradley,Bradley,kept_loanword_or_name
+pilot_record,Fordham,Fordham,kept_loanword_or_name
+product_catalog,%Murray%,%Murray%,kept_like_pattern
+product_catalog,2%,2%,kept_like_pattern
+product_catalog,8,8,kept_code
+product_catalog,Green,Gwyrdd,translate
+products_for_hire,%Book%,%Book%,kept_like_pattern
+products_for_hire,Book collection A,Book collection A,kept_like_scanned_column
+products_for_hire,Check,Cofiwch,translate
+products_for_hire,Cutlery,Cyfraniad,translate
+products_for_hire,bad,drwg,translate
+products_for_hire,good,da iawn,translate
+products_gen_characteristics,%t%,%t%,kept_like_pattern
+products_gen_characteristics,Grade,Gradd,translate
+products_gen_characteristics,Handful,Llawdâr,translate
+products_gen_characteristics,Herbs,Cnau,translate
+products_gen_characteristics,Seeds,Hynnyn,translate
+products_gen_characteristics,Spices,Arwydd,translate
+products_gen_characteristics,catnip,cŵn cŵn,translate
+products_gen_characteristics,chervil,chwerw,translate
+products_gen_characteristics,cumin,cwmyn,translate
+products_gen_characteristics,fast,yn gyflym,translate
+products_gen_characteristics,flax,llen,translate
+products_gen_characteristics,hot,poeth,translate
+products_gen_characteristics,laurel,lawrel,translate
+products_gen_characteristics,red,coch,translate
+products_gen_characteristics,sesame,sesam,translate
+products_gen_characteristics,slow,araf,translate
+products_gen_characteristics,warm,cynnes,translate
+products_gen_characteristics,white,gwyn,translate
+products_gen_characteristics,yellow,melyn,translate
+program_share,Beijing,Beijing,kept_loanword_or_name
+program_share,CCTV,Gwmni CCTV,translate
+program_share,HBS,HBS,kept_loanword_or_name
+program_share,Morning,Dydd Llun,translate
+program_share,Night,Noson,translate
+protein_institute,Private,Rhif,translate
+race_track,GT,GT,kept_loanword_or_name
+railway,Andaman Exp,Andaman Exp,kept_loanword_or_name
+railway,Australia	,Australia	,kept_nonalpha
+restaurant_1,F,F,kept_code
+restaurant_1,Linda,Linda,kept_loanword_or_name
+restaurant_1,Sandwich,Sandwich,kept_loanword_or_name
+restaurant_1,Smith,Smith,kept_loanword_or_name
+restaurant_1,Subway,Subway,kept_loanword_or_name
+riding_club,Birtle,Birtle,kept_loanword_or_name
+riding_club,Brandon,Brandon,kept_loanword_or_name
+riding_club,F,F,kept_code
+riding_club,M,M,kept_code
+riding_club,Researcher,Ymchwilydd,translate
+roller_coaster,German,Almaeneg,translate
+sakila_1,%Deleted Scenes%,%Deleted Scenes%,kept_like_pattern
+sakila_1,1,1,kept_code
+sakila_1,1031 Daugavpils Parkway,1031 Daugavpils Parkway,kept_code
+sakila_1,2005-08-23 02:06:01,2005-08-23 02:06:01,kept_code
+sakila_1,AIRPORT POLLOCK,LLAFADROD POLLOCK,translate
+sakila_1,APRIL,ADRIL,translate
+sakila_1,Australia,Awstralia,translate
+sakila_1,BURNS,Llosg,translate
+sakila_1,California,California,kept_loanword_or_name
+sakila_1,Elsa,Elsa,kept_loanword_or_name
+sakila_1,HUNGER ROOF,TABLON BLAD,translate
+sakila_1,LINDA,LINDA,kept_loanword_or_name
+sakila_1,PG,PG,kept_loanword_or_name
+sakila_1,R,R,kept_code
+school_bus,Hartford,Hartford,kept_loanword_or_name
+school_finance,Glenn,Glenn,kept_loanword_or_name
+school_finance,Triton,Triton,kept_loanword_or_name
+school_player,Catholic,Gatholig,translate
+school_player,Division 1,Division 1,kept_code
+scientist_1,%Smith%,%Smith%,kept_like_pattern
+scientist_1,A Puzzling Parallax,A Puzzling Parallax,kept_like_scanned_column
+scientist_1,Carol Smith,Carol Smith,kept_like_scanned_column
+scientist_1,Matter of Time,Mae'n fater o amser,translate
+scientist_1,Michael Rogers,Michael Rogers,kept_like_scanned_column
+ship_1,Armed schooner,Cyflwr arfog,translate
+ship_1,Cutter,Cytgwr,translate
+ship_1,Lieutenant,Cynghorydd,translate
+ship_1,Malta,Malta,kept_loanword_or_name
+ship_1,Midshipman,Cyfarwyddwr,translate
+ship_1,Panama,Panama,kept_loanword_or_name
+ship_1,Third-rate ship of the line,Third-rate ship of the line,kept_long_title
+ship_mission,United Kingdom,Prydain,translate
+ship_mission,United States,Unol Daleithiau,translate
+shop_membership,%Kentucky%,%Kentucky%,kept_like_pattern
+shop_membership,"Hiram ,  Georgia","Hiram , Georgia",translate
+shop_membership,London,Llundain,translate
+shop_membership,"Louisville ,  Kentucky","Louisville , Kentucky",translate
+small_bank_1,%ee%,%ee%,kept_like_pattern
+small_bank_1,Brown,Brown,kept_like_scanned_column
+soccer_1,England,Lloegr,translate
+soccer_1,left,chwith,translate
+soccer_1,right,iawn,translate
+soccer_2,%a%,%a%,kept_like_pattern
+soccer_2,AZ,AZ,kept_loanword_or_name
+soccer_2,Charles,Charles,kept_like_scanned_column
+soccer_2,D%,D%,kept_like_pattern
+soccer_2,FL,FL,kept_loanword_or_name
+soccer_2,LA,LA,kept_loanword_or_name
+soccer_2,goalie,golly,translate
+soccer_2,mid,canol,translate
+soccer_2,no,dim,translate
+soccer_2,striker,ymosodwr,translate
+soccer_2,yes,ie,translate
+solvency_ii,Dining,Bwydo,translate
+solvency_ii,Trading Policy,Polisi Masnachol,translate
+sports_competition,AIB,AIB,kept_loanword_or_name
+sports_competition,Friendly,Cyd-ddyfeisgar,translate
+sports_competition,Right Wing,Arfordir De,translate
+sports_competition,Tournament,Torfforaeth,translate
+station_weather,%Express%,%Express%,kept_like_pattern
+station_weather,Amersham,Amersham,kept_loanword_or_name
+station_weather,Chennai,Chennai,kept_loanword_or_name
+station_weather,Chiltern,Chiltern,kept_loanword_or_name
+station_weather,Guruvayur,Guruvayur,kept_loanword_or_name
+store_1,%Led%,%Led%,kept_like_pattern
+store_1,A%,A%,kept_like_pattern
+store_1,Aerosmith,Aerosmith,kept_like_scanned_column
+store_1,Almeida,Almeida,kept_loanword_or_name
+store_1,Astrid,Astrid,kept_loanword_or_name
+store_1,Balls to the Wall,Balls to the Wall,kept_like_scanned_column
+store_1,Billy Cobham,Billy Cobham,kept_like_scanned_column
+store_1,CA,CA,kept_loanword_or_name
+store_1,Canada,Canada,kept_loanword_or_name
+store_1,Chicago,Chicago,kept_loanword_or_name
+store_1,Daan,Daan,kept_loanword_or_name
+store_1,Eduardo,Eduardo,kept_loanword_or_name
+store_1,Edwards,Edwards,kept_loanword_or_name
+store_1,Fast As a Shark,Fast As a Shark,kept_like_scanned_column
+store_1,Gruber,Gruber,kept_loanword_or_name
+store_1,IL,IL,kept_loanword_or_name
+store_1,IT Staff,IT Staff,kept_like_scanned_column
+store_1,Jazz,Jazz,kept_like_scanned_column
+store_1,Johnson,Johnson,kept_loanword_or_name
+store_1,Lucas,Lucas,kept_loanword_or_name
+store_1,MPEG audio file,MPEG audio file,kept_like_scanned_column
+store_1,Mancini,Mancini,kept_loanword_or_name
+store_1,Martins,Martins,kept_loanword_or_name
+store_1,Movies,Movies,kept_like_scanned_column
+store_1,Music,Music,kept_like_scanned_column
+store_1,Nancy,Nancy,kept_loanword_or_name
+store_1,Peeters,Peeters,kept_loanword_or_name
+store_1,Prague,Prague,kept_loanword_or_name
+store_1,Roberto,Roberto,kept_loanword_or_name
+store_1,Rock,Rock,kept_like_scanned_column
+store_1,Steve,Steve,kept_loanword_or_name
+store_1,USA,USA,kept_loanword_or_name
+store_product,%Scanner%,%Scanner%,kept_like_pattern
+store_product,A4,A4,kept_code
+store_product,Blackville,Blackville,kept_loanword_or_name
+store_product,City Mall,Mall y Ddinas,translate
+store_product,Khanewal District,Sir Khanewal,translate
+store_product,Miramichi,Miramichi,kept_loanword_or_name
+store_product,Village Store,Bwrdd y Dref,translate
+storm_record,Afghanistan,Afghanistan,kept_loanword_or_name
+storm_record,Albania,Albania,kept_loanword_or_name
+storm_record,Denmark,Dania,translate
+student_1,0,0,kept_code
+student_1,4,4,kept_code
+student_1,BROMLEY,Bromley,translate
+student_1,CHRISSY,CHRISSY,kept_loanword_or_name
+student_1,COVIN,COVIN,kept_loanword_or_name
+student_1,EVELINA,EVELINA,kept_loanword_or_name
+student_1,GELL,GELL,kept_loanword_or_name
+student_1,GORDON,GORDON,kept_loanword_or_name
+student_1,JEROME,JEROME,kept_loanword_or_name
+student_1,KAWA,Kawa,translate
+student_1,KIRK,KIRK,kept_loanword_or_name
+student_1,LEIA,LEIA,kept_loanword_or_name
+student_1,LORIA,LORIA,kept_loanword_or_name
+student_1,MADLOCK,MADLOCK,kept_loanword_or_name
+student_1,MARROTTE,MARROTTE,kept_loanword_or_name
+student_1,MOYER,MOYER,kept_loanword_or_name
+student_1,NABOZNY,NABOZNY,kept_loanword_or_name
+student_1,ONDERSMA,Ondersma,translate
+student_1,OTHA,OTHA,kept_loanword_or_name
+student_1,RAY,RAY,kept_loanword_or_name
+student_1,TAMI,TAMI,kept_loanword_or_name
+student_1,TARRING,Gwarchod,translate
+student_assessment,English,Saesneg,translate
+student_assessment,Fail,Diystyru,translate
+student_assessment,Pass,Mae'n pasio,translate
+student_assessment,stanley.monahan@example.org,stanley.monahan@example.org,kept_code
+student_assessment,statistics,ystadegau,translate
+swimming,Australia,Awstralia,translate
+swimming,Loss,Colled,translate
+swimming,Russia,Rwsia,translate
+swimming,Win,Enill,translate
+swimming,World Junior,World Junior,kept_loanword_or_name
+theme_gallery,United States,Unol Daleithiau,translate
+tracking_grants_for_research,%Published%,%Published%,kept_like_pattern
+tracking_grants_for_research,1986-08-26 20:49:27,1986-08-26 20:49:27,kept_code
+tracking_grants_for_research,1989-03-16 18:27:16,1989-03-16 18:27:16,kept_code
+tracking_grants_for_research,1989-04-24 23:51:54,1989-04-24 23:51:54,kept_code
+tracking_grants_for_research,2003-04-19 15:06:20,2003-04-19 15:06:20,kept_code
+tracking_grants_for_research,2016-03-15 00:33:18,2016-03-15 00:33:18,kept_code
+tracking_grants_for_research,Initial Application,Initial Application,kept_like_scanned_column
+tracking_grants_for_research,Initial%,Initial%,kept_like_pattern
+tracking_grants_for_research,Paper,Papur,translate
+tracking_grants_for_research,Patent,Patent,kept_loanword_or_name
+tracking_grants_for_research,Regular,Regular,kept_like_scanned_column
+tracking_grants_for_research,Research,Ymchwil,translate
+tracking_grants_for_research,Sponsor,Cynnalwr,translate
+tracking_grants_for_research,leader,arweinydd,translate
+tracking_grants_for_research,omnis,amni,translate
+tracking_grants_for_research,quo,quo,kept_loanword_or_name
+tracking_grants_for_research,researcher,ymchwilydd,translate
+tracking_grants_for_research,sint,synt,translate
+tracking_orders,1975-01-01,1975-01-01,kept_code
+tracking_orders,1976-01-01,1976-01-01,kept_code
+tracking_orders,1989-09-03,1989-09-03,kept_code
+tracking_orders,2000-01-01,2000-01-01,kept_code
+tracking_orders,2007-12-25,2007-12-25,kept_code
+tracking_orders,2009-01-01,2009-01-01,kept_code
+tracking_orders,2010-01-01,2010-01-01,kept_code
+tracking_orders,3452,3452,kept_code
+tracking_orders,Cancel,Gwrthod,translate
+tracking_orders,Jeramie,Jeramie,kept_loanword_or_name
+tracking_orders,On Road,Ar y ffordd,translate
+tracking_orders,Packing,Pacio,translate
+tracking_orders,Shipped,Wedi'i hanfon,translate
+tracking_orders,food,bwyd,translate
+tracking_share_transactions,PUR,PUR,kept_loanword_or_name
+tracking_share_transactions,SALE,Gwerthuso,translate
+tracking_share_transactions,l,l,kept_code
+tracking_software_problems,1978-06-26,1978-06-26,kept_code
+tracking_software_problems,1986-11-13,1986-11-13,kept_code
+tracking_software_problems,1995,1995,kept_code
+tracking_software_problems,Ashley,Ashley,kept_loanword_or_name
+tracking_software_problems,Berge,Berge,kept_loanword_or_name
+tracking_software_problems,Bosco,Bosco,kept_loanword_or_name
+tracking_software_problems,Champlin,Champlin,kept_loanword_or_name
+tracking_software_problems,Christop,Christop,kept_loanword_or_name
+tracking_software_problems,Dameon,Dameon,kept_loanword_or_name
+tracking_software_problems,Frami,Frami,kept_loanword_or_name
+tracking_software_problems,Homenick,Homenick,kept_loanword_or_name
+tracking_software_problems,Jolie,Jolie,kept_loanword_or_name
+tracking_software_problems,Kenton,Kenton,kept_loanword_or_name
+tracking_software_problems,Lacey,Lacey,kept_loanword_or_name
+tracking_software_problems,Lysanne,Lysanne,kept_loanword_or_name
+tracking_software_problems,Medhurst,Medhurst,kept_loanword_or_name
+tracking_software_problems,Rylan,Rylan,kept_loanword_or_name
+tracking_software_problems,Turcotte,Turcotte,kept_loanword_or_name
+tracking_software_problems,Weber,Weber,kept_loanword_or_name
+tracking_software_problems,aut,aut,kept_loanword_or_name
+tracking_software_problems,rem,rem,kept_loanword_or_name
+tracking_software_problems,voluptatem,ffoloptatem,translate
+train_station,Ananthapuri Express,Ananthapuri Express,kept_loanword_or_name
+train_station,Glasgow,Glasgow,kept_loanword_or_name
+train_station,Guruvayur Express,Gurvayur Express,translate
+train_station,London,Llundain,translate
+twitter_1,%Swift%,%Swift%,kept_like_pattern
+twitter_1,%edu%,%edu%,kept_like_pattern
+twitter_1,%intern%,%intern%,kept_like_pattern
+twitter_1,%superstar%,%superstar%,kept_like_pattern
+twitter_1,Iron Man,Iron Man,kept_like_scanned_column
+twitter_1,Mary,Mary,kept_like_scanned_column
+twitter_1,Susan,Susan,kept_like_scanned_column
+twitter_1,Tyler Swift,Tyler Swift,kept_like_scanned_column
+university_basketball,%NY%,%NY%,kept_like_pattern
+university_basketball,Clemson,Clemson,kept_loanword_or_name
+university_basketball,Public,Cyhoeddus,translate
+voter_2,08/30/2015,08/30/2015,kept_code
+voter_2,2192,2192,kept_code
+voter_2,8741,8741,kept_code
+voter_2,BAL,BAL,kept_loanword_or_name
+voter_2,F,F,kept_code
+voter_2,Fall,Tân,translate
+voter_2,M,M,kept_code
+voter_2,NYC,New York,translate
+voter_2,PIT,PIT,kept_loanword_or_name
+voter_2,Spring,Gwanwyn,translate
+wedding,Canada,Canada,kept_loanword_or_name
+wedding,F,F,kept_code
+wedding,T,T,kept_code
+wine_1,2008,2008,kept_code
+wine_1,Brander,Brander,kept_loanword_or_name
+wine_1,Central Coast,Côr Canol,translate
+wine_1,John Anthony,John Anthony,kept_loanword_or_name
+wine_1,Monterey,Monterey,kept_loanword_or_name
+wine_1,Napa,Napa,kept_loanword_or_name
+wine_1,North Coast,Arfordir y Gogledd,translate
+wine_1,Red,Coch,translate
+wine_1,Robert Biale,Robert Biale,kept_loanword_or_name
+wine_1,Sonoma,Sonoma,kept_loanword_or_name
+wine_1,St. Helena,Sant Helena,translate
+wine_1,White,Gwyn,translate
+wine_1,Zinfandel,Zinfandel,kept_loanword_or_name
+workshop_paper,Florida,Florida,kept_loanword_or_name
+workshop_paper,Temple,Tempel,translate
+wrestler,Benjamin,Benjamin,kept_loanword_or_name
+wrestler,Orton,Orton,kept_loanword_or_name
+wrestler,Punk,Punk,kept_loanword_or_name
+wrestler,Team Orton,Tîm Orton,translate
+wrestler,"Tokyo , Japan","Tokyo , Japan",kept_loanword_or_name
