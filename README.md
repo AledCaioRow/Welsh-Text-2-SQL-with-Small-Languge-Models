@@ -3,6 +3,9 @@
 Aled Rowlands, aledcrowlands@gmail.com
 
 This is everything behind my MSc dissertation of the same name (Wrexham University, 2026): the Welsh benchmark I built, the training data, the notebooks that trained and scored the models, every result file, and the analysis and figures. The trained adapters (the small files of extra weights that training adds on top of a downloaded model, leaving the model itself unchanged) are too big for GitHub, so they live on Hugging Face (see = https://huggingface.co/Aled-caio/welsh-text2sql-slms-adapters), and the "verify evals" folder here says how to get one and check it.
+This is everything behind my MSc dissertation of the same name (Wrexham University, 2026): the Welsh benchmark I built, the training data, the notebooks that trained and scored the models, every result file, and the analysis and figures. The trained adapters (the small files of extra weights that training adds on top of a downloaded model, leaving the model itself unchanged) are too big for GitHub, so they live on Hugging Face (see = https://huggingface.co/Aled-caio/welsh-text2sql-slms-adapters), and the "verify evals" folder here says how to get one and check it.
+
+The dissertation itself is not in here yet; it will be linked here in due course. The main results are further down under "The main numbers", and every score behind them is in results/.
 
 
 ## How the study ran
