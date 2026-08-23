@@ -2,9 +2,7 @@
 
 Aled Rowlands, aledcrowlands@gmail.com
 
-This is everything behind my MSc dissertation of the same name (Wrexham University, 2026): the Welsh benchmark I built, the training data, the notebooks that trained and scored the models, every result file, and the analysis and figures. The trained adapters (the small files of extra weights that training adds on top of a downloaded model, leaving the model itself unchanged) are too big for GitHub, so they live on Hugging Face, and the "verify evals" folder here says how to get one and check it.
-
-The dissertation itself is not in here yet; it will be linked here in due course. The main results are further down under "The main numbers", and every score behind them is in results/.
+This is everything behind my MSc dissertation of the same name (Wrexham University, 2026): the Welsh benchmark I built, the training data, the notebooks that trained and scored the models, every result file, and the analysis and figures. The trained adapters (the small files of extra weights that training adds on top of a downloaded model, leaving the model itself unchanged) are too big for GitHub, so they live on Hugging Face (see = https://huggingface.co/Aled-caio/welsh-text2sql-slms-adapters), and the "verify evals" folder here says how to get one and check it.
 
 
 ## How the study ran
@@ -51,6 +49,10 @@ This is how I would check one of them. Five steps, the first two need no GPU.
 
 
 ## What is where
+
+analysis/ is for short, readable explanations of the results, including the baseline sweep, statistical findings, and question-level comparisons. Raw results belong in results/, while the notebooks and scripts used to produce the analyses belong in code/.
+
+dissertation/ is for the final public dissertation. dissertation/figures/ is for the final rendered figures used in the dissertation. The data behind the figures belongs in results/, while the scripts used to create them belong in code/.
 
 benchmark/ is the Spider test set in English and in Welsh, 2,057 questions and 39 SQLite databases each (the English one is Spider's own test split with the dropped database already removed, so it is ready to use as is). It also holds the links to download the publicly available Spider and BIRD Mini-Dev, and, as an archive, two cross-language test sets that were built but never run.
 
